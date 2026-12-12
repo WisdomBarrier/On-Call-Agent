@@ -1,0 +1,198 @@
+{
+  "_comment": "Scenario 1 (DB choking), captured after the on-call confirmed MITIGATED. Mock data. See docs/contract/contract.md.",
+  "incident": {
+    "id": "inc_0001",
+    "title": "ה-DB הראשי נחנק: חיבורים מוצו ושגיאות 5xx בכמה שירותים",
+    "state": "MITIGATED",
+    "opened_at": "2026-11-20T02:14:05Z",
+    "updated_at": "2026-11-20T02:26:40Z",
+    "alert_ids": ["alr_0001", "alr_0002", "alr_0003", "alr_0004"],
+    "verdict": "REAL",
+    "classification_confidence": {
+      "level": "HIGH",
+      "evidence": [
+        {
+          "type": "CORROBORATING_SIGNAL",
+          "description": "ארבע התראות משלושה שירותים שונים התחילו בתוך 40 שניות",
+          "source_ref": "alr_0001, alr_0002, alr_0003, alr_0004"
+        },
+        {
+          "type": "RUNBOOK_MATCH",
+          "description": "התסמינים תואמים ל-Runbook של מיצוי חיבורים ב-DB",
+          "source_ref": "DB Connection Exhaustion"
+        }
+      ]
+    },
+    "suspected_fp": false,
+    "noise_pattern_id": null,
+    "repeat_count": 0,
+    "severity": "P1",
+    "impact": {
+      "scope": "ALL_CUSTOMERS",
+      "customers_affected": null,
+      "description": "כל הלקוחות מקבלים שגיאות או זמני תגובה ארוכים מה-API"
+    },
+    "team": "BACKEND",
+    "routing": "PAGE",
+    "paged_at": "2026-11-20T02:14:50Z",
+    "acked_at": "2026-11-20T02:17:10Z",
+    "rca": {
+      "status": "READY",
+      "what_happened": "מאגר החיבורים של ה-DB הראשי מוצה, ושירותים שתלויים בו התחילו להחזיר 5xx",
+      "how": "סשן אחד מחזיק נעילה על טבלה שלמה, וכל שאר השאילתות ממתינות מאחוריו",
+      "root_cause": "שאילתה חדשה שנכנסה ב-Deploy של שירות ה-orders, 20 דקות לפני התקלה, נועלת את כל הטבלה",
+      "confidence": {
+        "level": "HIGH",
+        "evidence": [
+          {
+            "type": "RECENT_DEPLOY",
+            "description": "גרסה 4.12.0 של orders-service עלתה ב-01:54, 20 דקות לפני ההתראה הראשונה",
+            "source_ref": "deploy orders-service 4.12.0"
+          },
+          {
+            "type": "CORROBORATING_SIGNAL",
+            "description": "לוג ה-DB מראה שסשן 88213 מחזיק נעילה מאז 02:13, והשאילתה שלו מופיעה רק בגרסה החדשה",
+            "source_ref": "db-primary slow query log"
+          },
+          {
+            "type": "RUNBOOK_MATCH",
+            "description": "ה-Runbook מתאר סשן חוסם כגורם נפוץ למיצוי חיבורים",
+            "source_ref": "DB Connection Exhaustion"
+          }
+        ]
+      },
+      "uncertainties": [
+        "לא נבדק אם יש ב-Deploy שאילתות נוספות שנועלות טבלאות אחרות"
+      ],
+      "runbook_ref": "DB Connection Exhaustion"
+    },
+    "proposals": [
+      {
+        "id": "prp_0001",
+        "kind": "HOTFIX",
+        "actions": [
+          {
+            "type": "KILL_DB_SESSION",
+            "params": { "database": "db-primary", "session_id": "88213" }
+          }
+        ],
+        "summary": "ביטול הסשן החוסם ב-DB הראשי",
+        "reasoning": "הסשן הזה מחזיק את הנעילה שכל שאר החיבורים ממתינים לה. ביטול שלו משחרר את המאגר מיד, וזו הפעולה המינימלית שמחזירה את השירות",
+        "confidence": {
+          "level": "HIGH",
+          "evidence": [
+            {
+              "type": "RUNBOOK_MATCH",
+              "description": "זו הפעולה הראשונה שה-Runbook ממליץ עליה במצב הזה",
+              "source_ref": "DB Connection Exhaustion"
+            },
+            {
+              "type": "CORROBORATING_SIGNAL",
+              "description": "כל החיבורים הממתינים חסומים על אותה נעילה של סשן 88213",
+              "source_ref": "db-primary lock table"
+            }
+          ]
+        },
+        "low_confidence_flag": false,
+        "uncertainty_gaps": [
+          "כל עוד ה-Deploy באוויר, השאילתה עלולה לרוץ שוב ולנעול מחדש"
+        ],
+        "risk": "LOW",
+        "reversible": false,
+        "if_it_fails": "המאגר יישאר מלא. הצעד הבא יהיה Rollback ל-Deploy",
+        "status": "EXECUTED",
+        "attempt": 1,
+        "decided_by": "דנה כהן",
+        "decided_at": "2026-11-20T02:19:30Z",
+        "rejection_reason": null
+      }
+    ],
+    "manual_required": false,
+    "timeline": [
+      { "at": "2026-11-20T02:14:05Z", "actor_type": "AGENT", "actor_name": null, "event": "ALERT_RECEIVED", "detail": "CPU של db-primary ב-98%" },
+      { "at": "2026-11-20T02:14:20Z", "actor_type": "AGENT", "actor_name": null, "event": "ALERT_GROUPED", "detail": "שלוש התראות נוספות צורפו לאירוע: מיצוי חיבורים, שאילתות איטיות ו-5xx" },
+      { "at": "2026-11-20T02:14:35Z", "actor_type": "AGENT", "actor_name": null, "event": "CLASSIFIED", "detail": "אירוע אמיתי, ביטחון גבוה" },
+      { "at": "2026-11-20T02:14:40Z", "actor_type": "AGENT", "actor_name": null, "event": "SEVERITY_SET", "detail": "P1: כל הלקוחות מושפעים. צוות: Backend" },
+      { "at": "2026-11-20T02:14:50Z", "actor_type": "AGENT", "actor_name": null, "event": "ONCALL_PAGED", "detail": "התורן הועיר" },
+      { "at": "2026-11-20T02:16:15Z", "actor_type": "AGENT", "actor_name": null, "event": "RCA_READY", "detail": "שורש הבעיה: שאילתה מ-Deploy של orders-service נועלת טבלה" },
+      { "at": "2026-11-20T02:16:30Z", "actor_type": "AGENT", "actor_name": null, "event": "PROPOSAL_CREATED", "detail": "הצעת Hotfix: ביטול הסשן החוסם" },
+      { "at": "2026-11-20T02:17:10Z", "actor_type": "ONCALL", "actor_name": "דנה כהן", "event": "ONCALL_ACKED", "detail": "התורנית אישרה קבלה" },
+      { "at": "2026-11-20T02:19:30Z", "actor_type": "ONCALL", "actor_name": "דנה כהן", "event": "PROPOSAL_APPROVED", "detail": "ההצעה אושרה" },
+      { "at": "2026-11-20T02:19:35Z", "actor_type": "AGENT", "actor_name": null, "event": "ACTION_EXECUTED", "detail": "סשן 88213 בוטל" },
+      { "at": "2026-11-20T02:23:00Z", "actor_type": "AGENT", "actor_name": null, "event": "VERIFICATION_PASSED", "detail": "מאגר החיבורים ירד ל-35%, ושיעור ה-5xx חזר לנורמה" },
+      { "at": "2026-11-20T02:26:40Z", "actor_type": "ONCALL", "actor_name": "דנה כהן", "event": "MITIGATED", "detail": "התורנית אישרה שהאירוע יוצב" }
+    ],
+    "report_id": "rep_0001"
+  },
+  "alerts": [
+    { "id": "alr_0001", "source": "grafana", "service": "db-primary", "received_at": "2026-11-20T02:14:05Z", "symptom": "CPU גבוה", "metric": "cpu_percent", "value": 98, "threshold": 85, "customer": null, "incident_id": "inc_0001" },
+    { "id": "alr_0002", "source": "datadog", "service": "db-primary", "received_at": "2026-11-20T02:14:12Z", "symptom": "מאגר החיבורים מוצה", "metric": "connection_pool_used_percent", "value": 100, "threshold": 90, "customer": null, "incident_id": "inc_0001" },
+    { "id": "alr_0003", "source": "datadog", "service": "orders-service", "received_at": "2026-11-20T02:14:18Z", "symptom": "שאילתות איטיות", "metric": "query_p95_ms", "value": 31000, "threshold": 2000, "customer": null, "incident_id": "inc_0001" },
+    { "id": "alr_0004", "source": "grafana", "service": "api-gateway", "received_at": "2026-11-20T02:14:20Z", "symptom": "עלייה בשגיאות 5xx", "metric": "http_5xx_rate_percent", "value": 42, "threshold": 2, "customer": null, "incident_id": "inc_0001" }
+  ],
+  "report": {
+    "id": "rep_0001",
+    "incident_id": "inc_0001",
+    "location": "REQUIRED_INTERVENTION",
+    "narrative": "ב-02:14 ה-DB הראשי הפסיק לקבל חיבורים חדשים, וכל הלקוחות קיבלו שגיאות מה-API במשך כתשע דקות. הסיבה: שאילתה חדשה מ-Deploy של orders-service נעלה טבלה שלמה. התורנית אישרה ביטול של הסשן החוסם, והשירות חזר לנורמה ב-02:23. זה תיקון זמני: כל עוד ה-Deploy באוויר, השאילתה עלולה לחזור. פתרון הקבע נדחה לבוקר ועובר לצוות Backend.",
+    "identification": {
+      "date": "2026-11-20",
+      "alert_sources": ["grafana", "datadog"],
+      "alerts_grouped": 4
+    },
+    "classification": {
+      "verdict": "REAL",
+      "confidence_level": "HIGH",
+      "severity": "P1",
+      "team": "BACKEND",
+      "service": "db-primary"
+    },
+    "impact": {
+      "scope": "ALL_CUSTOMERS",
+      "customers_affected": null,
+      "description": "כל הלקוחות קיבלו שגיאות או זמני תגובה ארוכים מה-API",
+      "duration_minutes": 9
+    },
+    "times": {
+      "opened_at": "2026-11-20T02:14:05Z",
+      "paged_at": "2026-11-20T02:14:50Z",
+      "acked_at": "2026-11-20T02:17:10Z",
+      "proposal_shown_at": "2026-11-20T02:16:30Z",
+      "approved_at": "2026-11-20T02:19:30Z",
+      "recovered_at": "2026-11-20T02:23:00Z",
+      "closed_at": null
+    },
+    "treatment": {
+      "hotfix_summary": "ביטול הסשן החוסם ב-DB הראשי",
+      "hotfix_confidence_level": "HIGH",
+      "low_confidence_flag": false,
+      "approved_by": "דנה כהן",
+      "attempts": 1,
+      "outcome": "MITIGATED",
+      "rejected_proposals": []
+    },
+    "root_cause": {
+      "summary": "שאילתה מ-Deploy 4.12.0 של orders-service נועלת טבלה שלמה",
+      "confidence_level": "HIGH",
+      "uncertainties": ["לא נבדק אם יש ב-Deploy שאילתות נוספות שנועלות טבלאות אחרות"],
+      "full_remediation_done": false,
+      "full_remediation_summary": null
+    },
+    "oncall_involvement": {
+      "was_paged": true,
+      "minutes_awake": 12,
+      "approval_only": true
+    },
+    "follow_up": {
+      "final_state": "MITIGATED",
+      "permanent_fix_status": "DEFERRED_TO_MORNING",
+      "follow_up_task": "צוות Backend: לתקן את השאילתה שנועלת את הטבלה, או להחזיר את Deploy 4.12.0, לפני שעת העומס"
+    }
+  },
+  "noise_counter": {
+    "alerts_received": 6,
+    "incidents_opened": 3,
+    "auto_closed": 2,
+    "pages": 1
+  }
+}

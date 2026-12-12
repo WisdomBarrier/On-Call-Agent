@@ -1,0 +1,123 @@
+{
+  "_comment": "Scenario 3a (latency spike inside a maintenance window), auto-closed as noise. The on-call is never woken. Shows the shortened noise report. Mock data. See docs/contract/contract.md.",
+  "incident": {
+    "id": "inc_0201",
+    "title": "קפיצת Latency קצרה בזמן הגיבוי הלילי",
+    "state": "AUTO_CLOSED",
+    "opened_at": "2026-11-22T01:02:10Z",
+    "updated_at": "2026-11-22T01:02:40Z",
+    "alert_ids": ["alr_0201"],
+    "verdict": "FALSE_POSITIVE",
+    "classification_confidence": {
+      "level": "HIGH",
+      "evidence": [
+        {
+          "type": "MAINTENANCE_WINDOW",
+          "description": "ההתראה נפלה בתוך חלון הגיבוי הלילי המתוזמן, 01:00 עד 01:30",
+          "source_ref": "maintenance window nightly-backup"
+        },
+        {
+          "type": "KB_PATTERN_MATCH",
+          "description": "הדפוס מוגדר כרעש בבסיס הידע: קפיצת Latency קצרה בזמן גיבוי, בלי עלייה בשגיאות",
+          "source_ref": "noise_latency_spike_during_backup"
+        },
+        {
+          "type": "MISSING_SIGNAL",
+          "description": "אין עלייה בשיעור השגיאות, ואין התראה נוספת מאף שירות",
+          "source_ref": null
+        }
+      ]
+    },
+    "suspected_fp": false,
+    "noise_pattern_id": "noise_latency_spike_during_backup",
+    "repeat_count": 0,
+    "severity": "P4",
+    "impact": {
+      "scope": "INTERNAL",
+      "customers_affected": 0,
+      "description": "אין השפעה על לקוחות"
+    },
+    "team": null,
+    "routing": "AUTO_CLOSE",
+    "paged_at": null,
+    "acked_at": null,
+    "rca": null,
+    "proposals": [],
+    "manual_required": false,
+    "timeline": [
+      { "at": "2026-11-22T01:02:10Z", "actor_type": "AGENT", "actor_name": null, "event": "ALERT_RECEIVED", "detail": "זמן התגובה p95 של ה-API קפץ ל-900ms" },
+      { "at": "2026-11-22T01:02:25Z", "actor_type": "AGENT", "actor_name": null, "event": "CLASSIFIED", "detail": "רעש, ביטחון גבוה: חלון גיבוי מתוזמן, דפוס מוכר, ואין עלייה בשגיאות" },
+      { "at": "2026-11-22T01:02:30Z", "actor_type": "AGENT", "actor_name": null, "event": "SEVERITY_SET", "detail": "P4: אין השפעה על לקוחות" },
+      { "at": "2026-11-22T01:02:40Z", "actor_type": "AGENT", "actor_name": null, "event": "AUTO_CLOSED", "detail": "נסגר אוטומטית: רעש בביטחון גבוה, חומרה נמוכה, דפוס שמוגדר בבסיס הידע" }
+    ],
+    "report_id": "rep_0201"
+  },
+  "alerts": [
+    { "id": "alr_0201", "source": "grafana", "service": "api-gateway", "received_at": "2026-11-22T01:02:10Z", "symptom": "זמן תגובה גבוה", "metric": "latency_p95_ms", "value": 900, "threshold": 500, "customer": null, "incident_id": "inc_0201" }
+  ],
+  "report": {
+    "id": "rep_0201",
+    "incident_id": "inc_0201",
+    "location": "NOISE_ARCHIVE",
+    "narrative": "ב-01:02 זמן התגובה של ה-API עלה ל-900ms למשך כשתי דקות. ההתראה נפלה בתוך חלון הגיבוי הלילי, לא לוותה בעלייה בשגיאות, ותואמת לדפוס שמוגדר כרעש בבסיס הידע. הסוכן סגר אותה לבד, והתורן לא הועיר.",
+    "identification": {
+      "date": "2026-11-22",
+      "alert_sources": ["grafana"],
+      "alerts_grouped": 1
+    },
+    "classification": {
+      "verdict": "FALSE_POSITIVE",
+      "confidence_level": "HIGH",
+      "severity": "P4",
+      "team": null,
+      "service": "api-gateway"
+    },
+    "impact": {
+      "scope": "INTERNAL",
+      "customers_affected": 0,
+      "description": "אין השפעה על לקוחות",
+      "duration_minutes": 2
+    },
+    "times": {
+      "opened_at": "2026-11-22T01:02:10Z",
+      "paged_at": null,
+      "acked_at": null,
+      "proposal_shown_at": null,
+      "approved_at": null,
+      "recovered_at": null,
+      "closed_at": "2026-11-22T01:02:40Z"
+    },
+    "treatment": {
+      "hotfix_summary": null,
+      "hotfix_confidence_level": null,
+      "low_confidence_flag": false,
+      "approved_by": null,
+      "attempts": 0,
+      "outcome": "NONE",
+      "rejected_proposals": []
+    },
+    "root_cause": {
+      "summary": null,
+      "confidence_level": null,
+      "uncertainties": [],
+      "full_remediation_done": false,
+      "full_remediation_summary": null
+    },
+    "oncall_involvement": {
+      "was_paged": false,
+      "minutes_awake": 0,
+      "approval_only": false
+    },
+    "follow_up": {
+      "final_state": "AUTO_CLOSED",
+      "permanent_fix_status": "NOT_NEEDED",
+      "follow_up_task": null
+    }
+  },
+  "noise_counter": {
+    "alerts_received": 1,
+    "incidents_opened": 1,
+    "auto_closed": 1,
+    "pages": 0
+  }
+}

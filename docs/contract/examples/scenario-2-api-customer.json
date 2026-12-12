@@ -1,0 +1,233 @@
+{
+  "_comment": "Scenario 2 (API errors for a single customer), captured after the on-call confirmed MITIGATED. Shows a regular proposal next to a red-flag proposal that was rejected. Mock data. See docs/contract/contract.md.",
+  "incident": {
+    "id": "inc_0101",
+    "title": "שגיאות API מרוכזות אצל לקוח אחד (Tenant X)",
+    "state": "MITIGATED",
+    "opened_at": "2026-11-21T03:40:10Z",
+    "updated_at": "2026-11-21T03:58:20Z",
+    "alert_ids": ["alr_0101", "alr_0102"],
+    "verdict": "REAL",
+    "classification_confidence": {
+      "level": "HIGH",
+      "evidence": [
+        {
+          "type": "CORROBORATING_SIGNAL",
+          "description": "שתי התראות נפרדות, על 4xx ועל 5xx, מצביעות על אותו לקוח באותן דקות",
+          "source_ref": "alr_0101, alr_0102"
+        },
+        {
+          "type": "ALERT_HISTORY",
+          "description": "ללקוח הזה לא הייתה התראה דומה ב-30 הימים האחרונים, ואין חלון תחזוקה פעיל",
+          "source_ref": "alert history tenant-x"
+        }
+      ]
+    },
+    "suspected_fp": false,
+    "noise_pattern_id": null,
+    "repeat_count": 0,
+    "severity": "P2",
+    "impact": {
+      "scope": "SINGLE_CUSTOMER",
+      "customers_affected": 1,
+      "description": "המכונות של Tenant X לא מצליחות לדווח ל-API, ולכן תמונת המצב שלו לא מתעדכנת"
+    },
+    "team": "ENDPOINT_AGENT",
+    "routing": "PAGE",
+    "paged_at": "2026-11-21T03:40:55Z",
+    "acked_at": "2026-11-21T03:44:00Z",
+    "rca": {
+      "status": "READY",
+      "what_happened": "שיעור השגיאות ב-API של Tenant X קפץ מ-0.5% ל-38%",
+      "how": "ה-API דוחה את הדיווחים שמגיעים מהמכונות של הלקוח, כי הוא לא מזהה את מבנה ה-Payload",
+      "root_cause": "גרסה 7.3.0 של ה-Endpoint Agent, שהופצה ללקוח בלילה, שולחת Payload בפורמט חדש שה-API עוד לא תומך בו",
+      "confidence": {
+        "level": "HIGH",
+        "evidence": [
+          {
+            "type": "RECENT_DEPLOY",
+            "description": "הפצת גרסה 7.3.0 ל-Tenant X התחילה ב-03:25, רבע שעה לפני ההתראה הראשונה",
+            "source_ref": "rollout endpoint-agent 7.3.0 tenant-x"
+          },
+          {
+            "type": "CORROBORATING_SIGNAL",
+            "description": "כל הבקשות שנכשלות מגיעות ממכונות בגרסה 7.3.0. מכונות בגרסה 7.2.4 ממשיכות לדווח בלי שגיאות",
+            "source_ref": "api-gateway access log"
+          }
+        ]
+      },
+      "uncertainties": [
+        "ה-Rate Limit של הלקוח שונה לפני יומיים, ולא נשלל שגם הוא תורם לחלק מהשגיאות"
+      ],
+      "runbook_ref": "API Errors Per Tenant"
+    },
+    "proposals": [
+      {
+        "id": "prp_0101",
+        "kind": "HOTFIX",
+        "actions": [
+          {
+            "type": "SET_FEATURE_FLAG",
+            "params": { "flag": "api_payload_backward_compat", "value": true, "customer": "tenant-x" }
+          }
+        ],
+        "summary": "הדלקת תאימות לאחור ב-API עבור Tenant X",
+        "reasoning": "השגיאות נובעות מכך שה-API דוחה את הפורמט החדש. הדגל גורם ל-API לקבל את שני הפורמטים עבור הלקוח הזה בלבד, בלי לגעת במכונות שלו",
+        "confidence": {
+          "level": "HIGH",
+          "evidence": [
+            {
+              "type": "RUNBOOK_MATCH",
+              "description": "ה-Runbook ממליץ על הדגל הזה כשגרסת Agent חדשה שולחת פורמט שה-API דוחה",
+              "source_ref": "API Errors Per Tenant"
+            },
+            {
+              "type": "CORROBORATING_SIGNAL",
+              "description": "הודעת השגיאה בלוג היא על שדה לא מוכר ב-Payload, בדיוק המקרה שהדגל מטפל בו",
+              "source_ref": "api-gateway error log"
+            }
+          ]
+        },
+        "low_confidence_flag": false,
+        "uncertainty_gaps": [
+          "הדגל לא נבדק עם גרסה 7.3.0 בסביבת הבדיקות"
+        ],
+        "risk": "LOW",
+        "reversible": true,
+        "if_it_fails": "השגיאות יימשכו. הצעד הבא יהיה לבדוק את ה-Rate Limit",
+        "status": "EXECUTED",
+        "attempt": 1,
+        "decided_by": "יואב לוי",
+        "decided_at": "2026-11-21T03:49:40Z",
+        "rejection_reason": null
+      },
+      {
+        "id": "prp_0102",
+        "kind": "HOTFIX",
+        "actions": [
+          {
+            "type": "SET_CONFIG_VALUE",
+            "params": { "key": "rate_limit_per_minute", "value": 6000, "customer": "tenant-x" }
+          }
+        ],
+        "summary": "החזרת ה-Rate Limit של Tenant X לערך הקודם",
+        "reasoning": "ה-Rate Limit של הלקוח הורד לפני יומיים. אם חלק מהשגיאות נובעות מחריגה ממנו, החזרה לערך הקודם תפחית אותן",
+        "confidence": {
+          "level": "MEDIUM",
+          "evidence": [
+            {
+              "type": "RECENT_DEPLOY",
+              "description": "ה-Rate Limit של הלקוח שונה מ-6000 ל-3000 בקשות בדקה לפני יומיים",
+              "source_ref": "config change tenant-x rate_limit_per_minute"
+            }
+          ]
+        },
+        "low_confidence_flag": true,
+        "uncertainty_gaps": [
+          "לא נמצא קשר ישיר בין השינוי לבין השגיאות",
+          "השגיאות התחילו יומיים אחרי השינוי, ולא מיד אחריו"
+        ],
+        "risk": "LOW",
+        "reversible": true,
+        "if_it_fails": "לא צפוי נזק, אבל גם לא שיפור",
+        "status": "REJECTED",
+        "attempt": 1,
+        "decided_by": "יואב לוי",
+        "decided_at": "2026-11-21T03:48:50Z",
+        "rejection_reason": "השגיאות הן 400 על Payload לא תקין ולא 429, כך שזו לא חריגה מה-Rate Limit"
+      }
+    ],
+    "manual_required": false,
+    "timeline": [
+      { "at": "2026-11-21T03:40:10Z", "actor_type": "AGENT", "actor_name": null, "event": "ALERT_RECEIVED", "detail": "קפיצה בשגיאות 4xx ב-API, מרוכזת ב-Tenant X" },
+      { "at": "2026-11-21T03:40:25Z", "actor_type": "AGENT", "actor_name": null, "event": "ALERT_GROUPED", "detail": "התראה על שגיאות 5xx לאותו לקוח צורפה לאירוע" },
+      { "at": "2026-11-21T03:40:40Z", "actor_type": "AGENT", "actor_name": null, "event": "CLASSIFIED", "detail": "אירוע אמיתי, ביטחון גבוה" },
+      { "at": "2026-11-21T03:40:45Z", "actor_type": "AGENT", "actor_name": null, "event": "SEVERITY_SET", "detail": "P2: לקוח אחד מושפע. צוות: Endpoint Agent" },
+      { "at": "2026-11-21T03:40:55Z", "actor_type": "AGENT", "actor_name": null, "event": "ONCALL_PAGED", "detail": "התורן הועיר" },
+      { "at": "2026-11-21T03:42:30Z", "actor_type": "AGENT", "actor_name": null, "event": "RCA_READY", "detail": "שורש הבעיה: גרסה 7.3.0 של ה-Endpoint Agent שולחת Payload בפורמט שה-API דוחה" },
+      { "at": "2026-11-21T03:42:50Z", "actor_type": "AGENT", "actor_name": null, "event": "PROPOSAL_CREATED", "detail": "הצעת Hotfix: הדלקת תאימות לאחור ב-API עבור הלקוח" },
+      { "at": "2026-11-21T03:42:55Z", "actor_type": "AGENT", "actor_name": null, "event": "PROPOSAL_CREATED", "detail": "הצעת Hotfix בדגל אדום: החזרת ה-Rate Limit לערך הקודם" },
+      { "at": "2026-11-21T03:44:00Z", "actor_type": "ONCALL", "actor_name": "יואב לוי", "event": "ONCALL_ACKED", "detail": "התורן אישר קבלה" },
+      { "at": "2026-11-21T03:48:50Z", "actor_type": "ONCALL", "actor_name": "יואב לוי", "event": "PROPOSAL_REJECTED", "detail": "ההצעה על ה-Rate Limit נפסלה: השגיאות הן 400 ולא 429" },
+      { "at": "2026-11-21T03:49:40Z", "actor_type": "ONCALL", "actor_name": "יואב לוי", "event": "PROPOSAL_APPROVED", "detail": "ההצעה על תאימות לאחור אושרה" },
+      { "at": "2026-11-21T03:49:45Z", "actor_type": "AGENT", "actor_name": null, "event": "ACTION_EXECUTED", "detail": "הדגל api_payload_backward_compat הודלק עבור Tenant X" },
+      { "at": "2026-11-21T03:54:30Z", "actor_type": "AGENT", "actor_name": null, "event": "VERIFICATION_PASSED", "detail": "שיעור השגיאות של הלקוח ירד ל-0.6%" },
+      { "at": "2026-11-21T03:58:20Z", "actor_type": "ONCALL", "actor_name": "יואב לוי", "event": "MITIGATED", "detail": "התורן אישר שהאירוע יוצב" }
+    ],
+    "report_id": "rep_0101"
+  },
+  "alerts": [
+    { "id": "alr_0101", "source": "datadog", "service": "api-gateway", "received_at": "2026-11-21T03:40:10Z", "symptom": "עלייה בשגיאות 4xx ללקוח אחד", "metric": "http_4xx_rate_percent", "value": 38, "threshold": 5, "customer": "tenant-x", "incident_id": "inc_0101" },
+    { "id": "alr_0102", "source": "grafana", "service": "api-gateway", "received_at": "2026-11-21T03:40:25Z", "symptom": "עלייה בשגיאות 5xx ללקוח אחד", "metric": "http_5xx_rate_percent", "value": 4, "threshold": 2, "customer": "tenant-x", "incident_id": "inc_0101" }
+  ],
+  "report": {
+    "id": "rep_0101",
+    "incident_id": "inc_0101",
+    "location": "REQUIRED_INTERVENTION",
+    "narrative": "ב-03:40 המכונות של Tenant X הפסיקו להצליח לדווח ל-API, ושיעור השגיאות שלו עלה ל-38%. הסיבה: גרסה 7.3.0 של ה-Endpoint Agent, שהופצה ללקוח בלילה, שולחת Payload בפורמט שה-API עוד לא תומך בו. התורן אישר הדלקה של תאימות לאחור ב-API עבור הלקוח, והשגיאות ירדו ב-03:54. הצעה שנייה, על ה-Rate Limit, סומנה בדגל אדום ונפסלה. זה תיקון זמני: פתרון הקבע דורש שינוי בגרסה עצמה, והוא נדחה לבוקר ועובר לצוות Endpoint Agent.",
+    "identification": {
+      "date": "2026-11-21",
+      "alert_sources": ["datadog", "grafana"],
+      "alerts_grouped": 2
+    },
+    "classification": {
+      "verdict": "REAL",
+      "confidence_level": "HIGH",
+      "severity": "P2",
+      "team": "ENDPOINT_AGENT",
+      "service": "api-gateway"
+    },
+    "impact": {
+      "scope": "SINGLE_CUSTOMER",
+      "customers_affected": 1,
+      "description": "המכונות של Tenant X לא דיווחו ל-API, ותמונת המצב שלו לא התעדכנה",
+      "duration_minutes": 14
+    },
+    "times": {
+      "opened_at": "2026-11-21T03:40:10Z",
+      "paged_at": "2026-11-21T03:40:55Z",
+      "acked_at": "2026-11-21T03:44:00Z",
+      "proposal_shown_at": "2026-11-21T03:42:50Z",
+      "approved_at": "2026-11-21T03:49:40Z",
+      "recovered_at": "2026-11-21T03:54:30Z",
+      "closed_at": null
+    },
+    "treatment": {
+      "hotfix_summary": "הדלקת תאימות לאחור ב-API עבור Tenant X",
+      "hotfix_confidence_level": "HIGH",
+      "low_confidence_flag": false,
+      "approved_by": "יואב לוי",
+      "attempts": 1,
+      "outcome": "MITIGATED",
+      "rejected_proposals": [
+        {
+          "summary": "החזרת ה-Rate Limit של Tenant X לערך הקודם",
+          "rejection_reason": "השגיאות הן 400 על Payload לא תקין ולא 429, כך שזו לא חריגה מה-Rate Limit"
+        }
+      ]
+    },
+    "root_cause": {
+      "summary": "גרסה 7.3.0 של ה-Endpoint Agent שולחת Payload בפורמט שה-API לא תומך בו",
+      "confidence_level": "HIGH",
+      "uncertainties": ["ה-Rate Limit של הלקוח שונה לפני יומיים, ולא נשלל שגם הוא תורם לחלק מהשגיאות"],
+      "full_remediation_done": false,
+      "full_remediation_summary": null
+    },
+    "oncall_involvement": {
+      "was_paged": true,
+      "minutes_awake": 17,
+      "approval_only": true
+    },
+    "follow_up": {
+      "final_state": "MITIGATED",
+      "permanent_fix_status": "DEFERRED_TO_MORNING",
+      "follow_up_task": "צוות Endpoint Agent: לתקן את פורמט ה-Payload בגרסה 7.3.0 או להוסיף תמיכה בו ב-API, ולעצור את הפצת הגרסה ללקוחות נוספים עד אז"
+    }
+  },
+  "noise_counter": {
+    "alerts_received": 3,
+    "incidents_opened": 2,
+    "auto_closed": 1,
+    "pages": 1
+  }
+}

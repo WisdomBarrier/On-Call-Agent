@@ -1,0 +1,187 @@
+{
+  "_comment": "Scenario 3b (sustained slow page load after a frontend deploy). P3: waits on the dashboard with RCA and a Hotfix ready, nobody is woken, and the on-call approves in the morning. For a DASHBOARD-routed incident, acked_at is the moment the on-call opened it. Mock data. See docs/contract/contract.md.",
+  "incident": {
+    "id": "inc_0301",
+    "title": "טעינה איטית של הדשבורד של המוצר אחרי Deploy של Frontend",
+    "state": "MITIGATED",
+    "opened_at": "2026-11-23T01:20:00Z",
+    "updated_at": "2026-11-23T07:16:30Z",
+    "alert_ids": ["alr_0301"],
+    "verdict": "REAL",
+    "classification_confidence": {
+      "level": "HIGH",
+      "evidence": [
+        {
+          "type": "ALERT_HISTORY",
+          "description": "זמן הטעינה גבוה ברציפות כבר 40 דקות, ולא קפיצה רגעית",
+          "source_ref": "alr_0301"
+        },
+        {
+          "type": "RECENT_DEPLOY",
+          "description": "ההאטה התחילה מיד אחרי Deploy של Frontend, ואין חלון תחזוקה פעיל",
+          "source_ref": "deploy web-app 2.8.0"
+        }
+      ]
+    },
+    "suspected_fp": false,
+    "noise_pattern_id": null,
+    "repeat_count": 0,
+    "severity": "P3",
+    "impact": {
+      "scope": "ALL_CUSTOMERS",
+      "customers_affected": null,
+      "description": "הדשבורד של המוצר נטען לאט לכל הלקוחות, אבל עובד"
+    },
+    "team": "FRONTEND",
+    "routing": "DASHBOARD",
+    "paged_at": null,
+    "acked_at": "2026-11-23T07:05:00Z",
+    "rca": {
+      "status": "READY",
+      "what_happened": "זמן הטעינה של הדשבורד עלה מ-1.2 שניות ל-4.5 שניות ונשאר גבוה",
+      "how": "הדפדפן מוריד קובץ JavaScript גדול פי שניים לפני שהעמוד מוצג",
+      "root_cause": "גרסה 2.8.0 של web-app הכפילה את גודל ה-Bundle, כי ספרייה גדולה נכנסה לקובץ הראשי",
+      "confidence": {
+        "level": "HIGH",
+        "evidence": [
+          {
+            "type": "RECENT_DEPLOY",
+            "description": "גרסה 2.8.0 עלתה ב-00:38, ו-2 דקות אחר כך זמן הטעינה התחיל לעלות",
+            "source_ref": "deploy web-app 2.8.0"
+          },
+          {
+            "type": "CORROBORATING_SIGNAL",
+            "description": "גודל ה-Bundle הראשי עלה מ-1.1MB ל-2.3MB בין שתי הגרסאות",
+            "source_ref": "web-app build report"
+          }
+        ]
+      },
+      "uncertainties": [],
+      "runbook_ref": "Frontend Slow Load"
+    },
+    "proposals": [
+      {
+        "id": "prp_0301",
+        "kind": "HOTFIX",
+        "actions": [
+          {
+            "type": "ROLLBACK_DEPLOY",
+            "params": { "service": "web-app", "from_version": "2.8.0", "to_version": "2.7.3" }
+          }
+        ],
+        "summary": "החזרת web-app לגרסה 2.7.3",
+        "reasoning": "ההאטה התחילה עם גרסה 2.8.0 ונובעת מגודל ה-Bundle שלה. חזרה לגרסה הקודמת מחזירה את זמן הטעינה מיד, בלי לחכות לתיקון בקוד",
+        "confidence": {
+          "level": "HIGH",
+          "evidence": [
+            {
+              "type": "RUNBOOK_MATCH",
+              "description": "ה-Runbook ממליץ על Rollback כשהאטה מתחילה מיד אחרי Deploy של Frontend",
+              "source_ref": "Frontend Slow Load"
+            },
+            {
+              "type": "ALERT_HISTORY",
+              "description": "גרסה 2.7.3 רצה שבועיים עם זמן טעינה של 1.2 שניות",
+              "source_ref": "web-app load time history"
+            }
+          ]
+        },
+        "low_confidence_flag": false,
+        "uncertainty_gaps": [
+          "הפיצ'רים שנכנסו בגרסה 2.8.0 לא יהיו זמינים עד שהיא תעלה שוב"
+        ],
+        "risk": "MEDIUM",
+        "reversible": true,
+        "if_it_fails": "זמן הטעינה יישאר גבוה, והאירוע יעבור לטיפול ידני של צוות Frontend",
+        "status": "EXECUTED",
+        "attempt": 1,
+        "decided_by": "דנה כהן",
+        "decided_at": "2026-11-23T07:10:00Z",
+        "rejection_reason": null
+      }
+    ],
+    "manual_required": false,
+    "timeline": [
+      { "at": "2026-11-23T01:20:00Z", "actor_type": "AGENT", "actor_name": null, "event": "ALERT_RECEIVED", "detail": "זמן הטעינה של הדשבורד 4.5 שניות, כבר 40 דקות ברציפות" },
+      { "at": "2026-11-23T01:20:20Z", "actor_type": "AGENT", "actor_name": null, "event": "CLASSIFIED", "detail": "אירוע אמיתי, ביטחון גבוה" },
+      { "at": "2026-11-23T01:20:25Z", "actor_type": "AGENT", "actor_name": null, "event": "SEVERITY_SET", "detail": "P3: איטי אבל עובד. צוות: Frontend" },
+      { "at": "2026-11-23T01:20:30Z", "actor_type": "AGENT", "actor_name": null, "event": "ROUTED", "detail": "ממתין בדשבורד, בלי השכמה" },
+      { "at": "2026-11-23T01:22:10Z", "actor_type": "AGENT", "actor_name": null, "event": "RCA_READY", "detail": "שורש הבעיה: גרסה 2.8.0 הכפילה את גודל ה-Bundle" },
+      { "at": "2026-11-23T01:22:30Z", "actor_type": "AGENT", "actor_name": null, "event": "PROPOSAL_CREATED", "detail": "הצעת Hotfix: Rollback לגרסה 2.7.3" },
+      { "at": "2026-11-23T07:05:00Z", "actor_type": "ONCALL", "actor_name": "דנה כהן", "event": "ONCALL_ACKED", "detail": "התורנית פתחה את האירוע בדשבורד בבוקר" },
+      { "at": "2026-11-23T07:10:00Z", "actor_type": "ONCALL", "actor_name": "דנה כהן", "event": "PROPOSAL_APPROVED", "detail": "ההצעה אושרה" },
+      { "at": "2026-11-23T07:10:10Z", "actor_type": "AGENT", "actor_name": null, "event": "ACTION_EXECUTED", "detail": "web-app הוחזר לגרסה 2.7.3" },
+      { "at": "2026-11-23T07:14:00Z", "actor_type": "AGENT", "actor_name": null, "event": "VERIFICATION_PASSED", "detail": "זמן הטעינה חזר ל-1.3 שניות" },
+      { "at": "2026-11-23T07:16:30Z", "actor_type": "ONCALL", "actor_name": "דנה כהן", "event": "MITIGATED", "detail": "התורנית אישרה שהאירוע יוצב" }
+    ],
+    "report_id": "rep_0301"
+  },
+  "alerts": [
+    { "id": "alr_0301", "source": "datadog", "service": "web-app", "received_at": "2026-11-23T01:20:00Z", "symptom": "זמן טעינה גבוה ומתמשך", "metric": "page_load_seconds", "value": 4.5, "threshold": 2.5, "customer": null, "incident_id": "inc_0301" }
+  ],
+  "report": {
+    "id": "rep_0301",
+    "incident_id": "inc_0301",
+    "location": "NO_PAGE",
+    "narrative": "מאז 00:40 הדשבורד של המוצר נטען ב-4.5 שניות במקום 1.2. הסיבה: גרסה 2.8.0 של web-app הכפילה את גודל ה-Bundle. האירוע סווג כ-P3, איטי אבל עובד, ולכן חיכה בדשבורד בלי להעיר אף אחד. בבוקר התורנית אישרה Rollback לגרסה 2.7.3, וזמן הטעינה חזר ל-1.3 שניות. זה תיקון זמני: פתרון הקבע הוא צמצום ה-Bundle, והוא עובר לצוות Frontend.",
+    "identification": {
+      "date": "2026-11-23",
+      "alert_sources": ["datadog"],
+      "alerts_grouped": 1
+    },
+    "classification": {
+      "verdict": "REAL",
+      "confidence_level": "HIGH",
+      "severity": "P3",
+      "team": "FRONTEND",
+      "service": "web-app"
+    },
+    "impact": {
+      "scope": "ALL_CUSTOMERS",
+      "customers_affected": null,
+      "description": "הדשבורד של המוצר נטען לאט לכל הלקוחות, אבל עבד",
+      "duration_minutes": 394
+    },
+    "times": {
+      "opened_at": "2026-11-23T01:20:00Z",
+      "paged_at": null,
+      "acked_at": "2026-11-23T07:05:00Z",
+      "proposal_shown_at": "2026-11-23T01:22:30Z",
+      "approved_at": "2026-11-23T07:10:00Z",
+      "recovered_at": "2026-11-23T07:14:00Z",
+      "closed_at": null
+    },
+    "treatment": {
+      "hotfix_summary": "החזרת web-app לגרסה 2.7.3",
+      "hotfix_confidence_level": "HIGH",
+      "low_confidence_flag": false,
+      "approved_by": "דנה כהן",
+      "attempts": 1,
+      "outcome": "MITIGATED",
+      "rejected_proposals": []
+    },
+    "root_cause": {
+      "summary": "גרסה 2.8.0 של web-app הכפילה את גודל ה-Bundle",
+      "confidence_level": "HIGH",
+      "uncertainties": [],
+      "full_remediation_done": false,
+      "full_remediation_summary": null
+    },
+    "oncall_involvement": {
+      "was_paged": false,
+      "minutes_awake": 0,
+      "approval_only": true
+    },
+    "follow_up": {
+      "final_state": "MITIGATED",
+      "permanent_fix_status": "DEFERRED_TO_MORNING",
+      "follow_up_task": "צוות Frontend: לצמצם את ה-Bundle של גרסה 2.8.0, למשל בטעינה נפרדת של הספרייה הגדולה, לפני שהגרסה עולה שוב"
+    }
+  },
+  "noise_counter": {
+    "alerts_received": 2,
+    "incidents_opened": 2,
+    "auto_closed": 1,
+    "pages": 0
+  }
+}
