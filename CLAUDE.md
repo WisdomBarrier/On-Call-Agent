@@ -1,11 +1,11 @@
 # On-Call Triage Agent
 
-AI agent that sits between monitoring tools and the on-call engineer: filters noise, runs RCA, proposes a fix the on-call approves in one click, and documents every incident. Student project (HIT entrepreneurship program) with Vicarius's CTO as mentor. Team of 4, splitting into a dashboard pair and an agent pair. Demo in about two months from 2026-11-14.
+AI agent that sits between monitoring tools and the on-call engineer: filters noise, runs RCA, proposes a fix the on-call approves in one click, and documents every incident. Student project (HIT entrepreneurship program) with Vicarius's CTO as mentor. Team of 4, not split into pairs and with no fixed roles (decided 2026-12-12). Demo in about two months from 2026-11-14.
 
 ## Read these first
 - `docs/plan/user-flow-plan.md` — the plan and source of truth: decisions, flow, scenarios, build order. Read it before proposing or changing anything.
 - `docs/contract/contract.md` — the shared contract between agent and dashboard (entities, states, action catalog, report). Draft, not yet approved by the team.
-- `docs/contract/examples/` — example JSON files the dashboard pair builds against.
+- `docs/contract/examples/` — example JSON files the dashboard is built against.
 - `docs/intent/on-call-agent.md` — the original intent statement, updated to match the plan.
 - `docs/team/simulation-guide.md` — what the simulation is and a hands-on walkthrough, for someone new.
 - `mock-data/scenarios/README.md` and `simulator/README.md` — the unified scenario set, and the simulator and scorer that run on it.
