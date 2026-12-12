@@ -1,0 +1,8 @@
+[
+ {
+  "at": "2026-12-06T22:11:19.824Z",
+  "type": "CONFIG",
+  "service": "flagd",
+  "summary": "flagd: productCatalogFailure -> on"
+ }
+]

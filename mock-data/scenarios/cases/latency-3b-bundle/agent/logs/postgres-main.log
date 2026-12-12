@@ -1,0 +1,265 @@
+2026-11-22 23:00:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-22 23:02:19.000 UTC [61] LOG:  checkpoint complete: wrote 1871 buffers (1.9%); write=22.640 s
+2026-11-22 23:03:23.351 UTC [27647] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-22 23:05:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-22 23:06:27.000 UTC [61] LOG:  checkpoint complete: wrote 3706 buffers (0.9%); write=137.899 s
+2026-11-22 23:10:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-22 23:10:54.000 UTC [61] LOG:  checkpoint complete: wrote 2981 buffers (1.3%); write=138.972 s
+2026-11-22 23:13:17.909 UTC [22893] LOG:  automatic vacuum of table "vrx.public.agent_checkins": index scans: 1
+2026-11-22 23:15:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-22 23:15:43.000 UTC [61] LOG:  checkpoint complete: wrote 1729 buffers (0.7%); write=83.429 s
+2026-11-22 23:16:58.711 UTC [27660] LOG:  automatic vacuum of table "vrx.public.agent_checkins": index scans: 1
+2026-11-22 23:17:41.560 UTC [28282] LOG:  automatic vacuum of table "vrx.public.assets": index scans: 1
+2026-11-22 23:20:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-22 23:21:15.000 UTC [61] LOG:  checkpoint complete: wrote 3187 buffers (0.5%); write=90.212 s
+2026-11-22 23:25:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-22 23:27:27.000 UTC [61] LOG:  checkpoint complete: wrote 1465 buffers (2.1%); write=125.385 s
+2026-11-22 23:30:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-22 23:30:57.000 UTC [61] LOG:  checkpoint complete: wrote 1265 buffers (1.5%); write=57.394 s
+2026-11-22 23:35:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-22 23:35:48.000 UTC [61] LOG:  checkpoint complete: wrote 3204 buffers (0.5%); write=118.578 s
+2026-11-22 23:40:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-22 23:41:14.000 UTC [61] LOG:  checkpoint complete: wrote 1164 buffers (1.8%); write=39.072 s
+2026-11-22 23:45:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-22 23:46:06.000 UTC [61] LOG:  checkpoint complete: wrote 1509 buffers (1.6%); write=72.489 s
+2026-11-22 23:50:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-22 23:51:51.000 UTC [61] LOG:  checkpoint complete: wrote 3273 buffers (0.8%); write=63.810 s
+2026-11-22 23:55:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-22 23:57:13.000 UTC [61] LOG:  checkpoint complete: wrote 4089 buffers (1.4%); write=14.997 s
+2026-11-23 00:00:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 00:00:57.000 UTC [61] LOG:  checkpoint complete: wrote 3674 buffers (1.1%); write=71.921 s
+2026-11-23 00:05:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 00:06:52.000 UTC [61] LOG:  checkpoint complete: wrote 3289 buffers (0.6%); write=60.496 s
+2026-11-23 00:10:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 00:11:01.000 UTC [61] LOG:  checkpoint complete: wrote 2840 buffers (0.9%); write=131.680 s
+2026-11-23 00:15:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 00:16:10.000 UTC [61] LOG:  checkpoint complete: wrote 3808 buffers (1.2%); write=40.419 s
+2026-11-23 00:20:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 00:20:20.000 UTC [61] LOG:  checkpoint complete: wrote 1958 buffers (0.8%); write=84.382 s
+2026-11-23 00:25:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 00:27:08.000 UTC [61] LOG:  checkpoint complete: wrote 1796 buffers (0.4%); write=106.156 s
+2026-11-23 00:28:09.408 UTC [21041] LOG:  automatic vacuum of table "vrx.public.assets": index scans: 1
+2026-11-23 00:30:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 00:32:22.000 UTC [61] LOG:  checkpoint complete: wrote 965 buffers (1.4%); write=59.730 s
+2026-11-23 00:35:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 00:37:21.000 UTC [61] LOG:  checkpoint complete: wrote 1538 buffers (1.5%); write=87.132 s
+2026-11-23 00:40:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 00:42:27.000 UTC [61] LOG:  checkpoint complete: wrote 2845 buffers (1.1%); write=125.045 s
+2026-11-23 00:45:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 00:45:30.000 UTC [61] LOG:  checkpoint complete: wrote 2794 buffers (1.2%); write=92.623 s
+2026-11-23 00:50:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 00:51:44.000 UTC [61] LOG:  checkpoint complete: wrote 3522 buffers (1.2%); write=54.185 s
+2026-11-23 00:55:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 00:55:36.000 UTC [61] LOG:  checkpoint complete: wrote 4157 buffers (0.5%); write=67.634 s
+2026-11-23 01:00:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 01:00:03.000 UTC [31877] LOG:  replication connection authorized: user=backup application_name=pg_basebackup
+2026-11-23 01:01:28.650 UTC [21529] LOG:  duration: 1286.239 ms  execute <unnamed>: SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = $1 ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:01:43.282 UTC [25885] LOG:  duration: 1434.077 ms  execute <unnamed>: SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = $1 ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:01:50.116 UTC [20960] LOG:  duration: 1420.638 ms  execute <unnamed>: SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = $1 ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:01:53.000 UTC [61] LOG:  checkpoint complete: wrote 1061 buffers (1.0%); write=72.896 s
+2026-11-23 01:01:16.680 UTC [20141] LOG:  duration: 1427.294 ms  execute <unnamed>: SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = $1 ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:02:09.085 UTC [29260] LOG:  duration: 1661.036 ms  execute <unnamed>: SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = $1 ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:02:11.137 UTC [20403] LOG:  duration: 1305.267 ms  execute <unnamed>: SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = $1 ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:02:21.417 UTC [29920] LOG:  duration: 1008.927 ms  execute <unnamed>: SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = $1 ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:03:07.345 UTC [21013] LOG:  duration: 2057.233 ms  execute <unnamed>: SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = $1 ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:03:13.037 UTC [29303] LOG:  duration: 1439.413 ms  execute <unnamed>: SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = $1 ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:03:13.713 UTC [23541] LOG:  duration: 1085.922 ms  execute <unnamed>: SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = $1 ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:03:36.153 UTC [29423] LOG:  duration: 2488.434 ms  execute <unnamed>: SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = $1 ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:05:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 01:05:55.000 UTC [61] LOG:  checkpoint complete: wrote 3273 buffers (0.8%); write=73.949 s
+2026-11-23 01:06:17.614 UTC [24772] LOG:  duration: 1598.033 ms  execute <unnamed>: SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = $1 ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:08:02.060 UTC [28397] LOG:  duration: 1889.627 ms  execute <unnamed>: SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = $1 ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:08:11.319 UTC [28008] LOG:  duration: 1671.617 ms  execute <unnamed>: SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = $1 ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:08:27.610 UTC [26363] LOG:  duration: 1863.956 ms  execute <unnamed>: SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = $1 ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:10:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 01:10:14.070 UTC [21827] LOG:  automatic vacuum of table "vrx.public.agent_checkins": index scans: 1
+2026-11-23 01:11:23.089 UTC [21932] LOG:  automatic vacuum of table "vrx.public.assets": index scans: 1
+2026-11-23 01:12:03.000 UTC [61] LOG:  checkpoint complete: wrote 2349 buffers (1.0%); write=90.008 s
+2026-11-23 01:15:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 01:16:49.000 UTC [61] LOG:  checkpoint complete: wrote 2249 buffers (1.4%); write=17.049 s
+2026-11-23 01:20:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 01:20:18.202 UTC [25884] LOG:  duration: 2208.591 ms  execute <unnamed>: SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = $1 ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:21:14.144 UTC [22086] LOG:  duration: 1405.596 ms  execute <unnamed>: SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = $1 ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:21:44.000 UTC [61] LOG:  checkpoint complete: wrote 1469 buffers (1.6%); write=85.336 s
+2026-11-23 01:22:05.350 UTC [22858] LOG:  duration: 1247.219 ms  execute <unnamed>: SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = $1 ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:22:17.643 UTC [21149] LOG:  duration: 1148.874 ms  execute <unnamed>: SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = $1 ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:25:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 01:25:50.000 UTC [61] LOG:  checkpoint complete: wrote 877 buffers (2.1%); write=15.575 s
+2026-11-23 01:26:31.830 UTC [23833] LOG:  duration: 1670.131 ms  execute <unnamed>: SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = $1 ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:27:23.563 UTC [20118] LOG:  duration: 1553.980 ms  execute <unnamed>: SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = $1 ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:30:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 01:30:52.000 UTC [61] LOG:  checkpoint complete: wrote 3850 buffers (0.4%); write=37.900 s
+2026-11-23 01:35:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 01:37:19.000 UTC [61] LOG:  checkpoint complete: wrote 3787 buffers (1.6%); write=74.199 s
+2026-11-23 01:40:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 01:41:29.000 UTC [61] LOG:  checkpoint complete: wrote 1142 buffers (1.1%); write=122.499 s
+2026-11-23 01:45:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 01:46:59.000 UTC [61] LOG:  checkpoint complete: wrote 3343 buffers (1.2%); write=128.765 s
+2026-11-23 01:47:22.074 UTC [21169] LOG:  automatic vacuum of table "vrx.public.assets": index scans: 1
+2026-11-23 01:49:45.445 UTC [22471] LOG:  automatic vacuum of table "vrx.public.assets": index scans: 1
+2026-11-23 01:50:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 01:51:21.000 UTC [61] LOG:  checkpoint complete: wrote 1401 buffers (2.1%); write=129.446 s
+2026-11-23 01:55:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 01:55:40.000 UTC [61] LOG:  checkpoint complete: wrote 3398 buffers (1.7%); write=37.198 s
+2026-11-23 02:00:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 02:01:41.000 UTC [61] LOG:  checkpoint complete: wrote 4058 buffers (1.3%); write=27.988 s
+2026-11-23 02:04:26.120 UTC [20672] LOG:  automatic vacuum of table "vrx.public.agent_checkins": index scans: 1
+2026-11-23 02:05:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 02:05:50.000 UTC [61] LOG:  checkpoint complete: wrote 1948 buffers (0.6%); write=10.061 s
+2026-11-23 02:06:00.563 UTC [22869] LOG:  automatic vacuum of table "vrx.public.assets": index scans: 1
+2026-11-23 02:10:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 02:12:05.000 UTC [61] LOG:  checkpoint complete: wrote 1905 buffers (1.3%); write=91.042 s
+2026-11-23 02:14:58.233 UTC [21434] LOG:  automatic vacuum of table "vrx.public.agent_checkins": index scans: 1
+2026-11-23 02:15:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 02:15:37.000 UTC [61] LOG:  checkpoint complete: wrote 859 buffers (1.6%); write=92.412 s
+2026-11-23 02:19:28.041 UTC [23658] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-23 02:20:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 02:21:00.000 UTC [61] LOG:  checkpoint complete: wrote 2688 buffers (0.7%); write=22.628 s
+2026-11-23 02:21:11.069 UTC [21017] LOG:  automatic vacuum of table "vrx.public.agent_checkins": index scans: 1
+2026-11-23 02:24:34.033 UTC [25373] LOG:  automatic vacuum of table "vrx.public.assets": index scans: 1
+2026-11-23 02:25:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 02:27:00.000 UTC [61] LOG:  checkpoint complete: wrote 2371 buffers (1.8%); write=81.841 s
+2026-11-23 02:30:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 02:30:49.000 UTC [61] LOG:  checkpoint complete: wrote 2235 buffers (1.3%); write=123.123 s
+2026-11-23 02:34:34.550 UTC [28575] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-23 02:35:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 02:36:10.000 UTC [61] LOG:  checkpoint complete: wrote 1726 buffers (0.4%); write=109.872 s
+2026-11-23 02:40:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 02:42:24.000 UTC [61] LOG:  checkpoint complete: wrote 2696 buffers (1.5%); write=100.871 s
+2026-11-23 02:45:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 02:45:35.000 UTC [61] LOG:  checkpoint complete: wrote 3268 buffers (0.8%); write=72.637 s
+2026-11-23 02:50:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 02:50:40.561 UTC [27882] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-23 02:51:10.129 UTC [24271] LOG:  automatic vacuum of table "vrx.public.agent_checkins": index scans: 1
+2026-11-23 02:51:10.129 UTC [24271] LOG:  automatic vacuum of table "vrx.public.agent_checkins": index scans: 1
+2026-11-23 02:51:44.000 UTC [61] LOG:  checkpoint complete: wrote 1775 buffers (1.8%); write=84.888 s
+2026-11-23 02:54:36.110 UTC [27797] LOG:  automatic vacuum of table "vrx.public.assets": index scans: 1
+2026-11-23 02:55:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 02:55:32.000 UTC [61] LOG:  checkpoint complete: wrote 2134 buffers (0.6%); write=55.816 s
+2026-11-23 03:00:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 03:02:17.000 UTC [61] LOG:  checkpoint complete: wrote 2362 buffers (0.9%); write=32.601 s
+2026-11-23 03:05:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 03:05:40.000 UTC [61] LOG:  checkpoint complete: wrote 1203 buffers (2.0%); write=87.872 s
+2026-11-23 03:10:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 03:10:06.152 UTC [25184] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-23 03:11:57.000 UTC [61] LOG:  checkpoint complete: wrote 3596 buffers (1.2%); write=110.013 s
+2026-11-23 03:15:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 03:15:11.538 UTC [20059] LOG:  automatic vacuum of table "vrx.public.assets": index scans: 1
+2026-11-23 03:16:15.000 UTC [61] LOG:  checkpoint complete: wrote 3668 buffers (1.8%); write=19.039 s
+2026-11-23 03:20:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 03:22:08.000 UTC [61] LOG:  checkpoint complete: wrote 2660 buffers (1.5%); write=132.479 s
+2026-11-23 03:25:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 03:25:24.000 UTC [61] LOG:  checkpoint complete: wrote 2785 buffers (1.6%); write=12.280 s
+2026-11-23 03:27:46.521 UTC [24645] LOG:  automatic vacuum of table "vrx.public.agent_checkins": index scans: 1
+2026-11-23 03:28:16.889 UTC [23074] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-23 03:30:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 03:30:44.320 UTC [28350] LOG:  automatic vacuum of table "vrx.public.agent_checkins": index scans: 1
+2026-11-23 03:31:54.000 UTC [61] LOG:  checkpoint complete: wrote 4138 buffers (1.5%); write=64.098 s
+2026-11-23 03:32:27.591 UTC [28996] LOG:  automatic vacuum of table "vrx.public.assets": index scans: 1
+2026-11-23 03:35:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 03:40:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 03:40:25.958 UTC [21644] LOG:  automatic vacuum of table "vrx.public.assets": index scans: 1
+2026-11-23 03:41:47.000 UTC [61] LOG:  checkpoint complete: wrote 2010 buffers (1.2%); write=115.427 s
+2026-11-23 03:45:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 03:37:27.000 UTC [61] LOG:  checkpoint complete: wrote 4011 buffers (1.8%); write=107.137 s
+2026-11-23 03:46:23.305 UTC [23823] LOG:  automatic vacuum of table "vrx.public.agent_checkins": index scans: 1
+2026-11-23 03:47:08.000 UTC [61] LOG:  checkpoint complete: wrote 2018 buffers (1.8%); write=24.517 s
+2026-11-23 03:50:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 03:50:52.971 UTC [26578] LOG:  automatic vacuum of table "vrx.public.agent_checkins": index scans: 1
+2026-11-23 03:51:59.000 UTC [61] LOG:  checkpoint complete: wrote 3611 buffers (0.5%); write=97.455 s
+2026-11-23 03:55:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 03:56:35.000 UTC [61] LOG:  checkpoint complete: wrote 1891 buffers (2.0%); write=108.272 s
+2026-11-23 04:00:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 04:00:56.000 UTC [61] LOG:  checkpoint complete: wrote 2498 buffers (1.7%); write=51.666 s
+2026-11-23 04:02:23.016 UTC [26064] LOG:  automatic vacuum of table "vrx.public.agent_checkins": index scans: 1
+2026-11-23 04:05:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 04:07:17.000 UTC [61] LOG:  checkpoint complete: wrote 2721 buffers (1.0%); write=60.588 s
+2026-11-23 04:10:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 04:11:44.926 UTC [28427] LOG:  automatic vacuum of table "vrx.public.assets": index scans: 1
+2026-11-23 04:11:45.000 UTC [61] LOG:  checkpoint complete: wrote 1271 buffers (1.9%); write=77.622 s
+2026-11-23 04:15:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 04:15:28.546 UTC [24937] LOG:  automatic vacuum of table "vrx.public.assets": index scans: 1
+2026-11-23 04:15:54.000 UTC [61] LOG:  checkpoint complete: wrote 1704 buffers (1.0%); write=114.922 s
+2026-11-23 04:18:16.977 UTC [29660] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-23 04:19:50.017 UTC [21671] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-23 04:20:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 04:20:59.000 UTC [61] LOG:  checkpoint complete: wrote 1341 buffers (1.4%); write=15.608 s
+2026-11-23 04:25:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 04:27:26.000 UTC [61] LOG:  checkpoint complete: wrote 1754 buffers (0.4%); write=36.349 s
+2026-11-23 04:30:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 04:31:08.000 UTC [61] LOG:  checkpoint complete: wrote 2810 buffers (1.6%); write=72.281 s
+2026-11-23 04:33:30.625 UTC [29578] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-23 04:35:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 04:36:46.000 UTC [61] LOG:  checkpoint complete: wrote 1834 buffers (0.4%); write=88.912 s
+2026-11-23 04:40:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 04:41:03.000 UTC [61] LOG:  checkpoint complete: wrote 3376 buffers (1.0%); write=47.719 s
+2026-11-23 04:45:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 04:46:53.000 UTC [61] LOG:  checkpoint complete: wrote 1290 buffers (0.8%); write=66.926 s
+2026-11-23 04:50:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 04:52:28.000 UTC [61] LOG:  checkpoint complete: wrote 2161 buffers (1.2%); write=92.208 s
+2026-11-23 04:55:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 04:55:31.824 UTC [21009] LOG:  automatic vacuum of table "vrx.public.agent_checkins": index scans: 1
+2026-11-23 04:56:39.000 UTC [61] LOG:  checkpoint complete: wrote 3063 buffers (1.8%); write=104.277 s
+2026-11-23 04:59:47.347 UTC [21905] LOG:  automatic vacuum of table "vrx.public.assets": index scans: 1
+2026-11-23 05:00:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 05:00:21.000 UTC [61] LOG:  checkpoint complete: wrote 3804 buffers (1.3%); write=24.135 s
+2026-11-23 05:00:44.101 UTC [21479] LOG:  automatic vacuum of table "vrx.public.assets": index scans: 1
+2026-11-23 05:04:19.250 UTC [28772] LOG:  automatic vacuum of table "vrx.public.agent_checkins": index scans: 1
+2026-11-23 05:05:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 05:06:34.629 UTC [25694] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-23 05:07:12.000 UTC [61] LOG:  checkpoint complete: wrote 2033 buffers (0.3%); write=15.594 s
+2026-11-23 05:10:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 05:11:15.000 UTC [61] LOG:  checkpoint complete: wrote 987 buffers (0.6%); write=54.845 s
+2026-11-23 05:15:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 05:16:51.000 UTC [61] LOG:  checkpoint complete: wrote 3355 buffers (1.6%); write=54.178 s
+2026-11-23 05:20:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 05:21:08.000 UTC [61] LOG:  checkpoint complete: wrote 2288 buffers (0.7%); write=14.006 s
+2026-11-23 05:25:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 05:25:27.000 UTC [61] LOG:  checkpoint complete: wrote 3110 buffers (1.4%); write=103.973 s
+2026-11-23 05:30:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 05:31:52.000 UTC [61] LOG:  checkpoint complete: wrote 2108 buffers (0.7%); write=35.769 s
+2026-11-23 05:34:52.330 UTC [20542] LOG:  automatic vacuum of table "vrx.public.agent_checkins": index scans: 1
+2026-11-23 05:35:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 05:35:21.275 UTC [24335] LOG:  automatic vacuum of table "vrx.public.assets": index scans: 1
+2026-11-23 05:35:40.000 UTC [61] LOG:  checkpoint complete: wrote 1297 buffers (1.4%); write=63.002 s
+2026-11-23 05:40:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 05:41:49.000 UTC [61] LOG:  checkpoint complete: wrote 916 buffers (2.0%); write=76.382 s
+2026-11-23 05:45:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 05:46:38.000 UTC [61] LOG:  checkpoint complete: wrote 1486 buffers (1.7%); write=45.569 s
+2026-11-23 05:50:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 05:50:42.000 UTC [61] LOG:  checkpoint complete: wrote 3416 buffers (1.6%); write=103.921 s
+2026-11-23 05:55:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 05:56:25.593 UTC [25863] LOG:  automatic vacuum of table "vrx.public.assets": index scans: 1
+2026-11-23 05:57:19.000 UTC [61] LOG:  checkpoint complete: wrote 2031 buffers (0.4%); write=107.626 s
+2026-11-23 06:00:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 06:01:08.000 UTC [61] LOG:  checkpoint complete: wrote 1633 buffers (2.0%); write=29.054 s
+2026-11-23 06:05:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 06:06:33.000 UTC [61] LOG:  checkpoint complete: wrote 1193 buffers (0.3%); write=56.631 s
+2026-11-23 06:10:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 06:10:57.857 UTC [28004] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-23 06:11:57.000 UTC [61] LOG:  checkpoint complete: wrote 990 buffers (1.7%); write=83.437 s
+2026-11-23 06:15:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 06:17:18.000 UTC [61] LOG:  checkpoint complete: wrote 1783 buffers (1.3%); write=31.945 s
+2026-11-23 06:20:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 06:22:07.000 UTC [61] LOG:  checkpoint complete: wrote 3367 buffers (0.3%); write=84.585 s
+2026-11-23 06:25:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 06:27:20.000 UTC [61] LOG:  checkpoint complete: wrote 2328 buffers (1.5%); write=67.799 s
+2026-11-23 06:27:27.458 UTC [20612] LOG:  automatic vacuum of table "vrx.public.agent_checkins": index scans: 1
+2026-11-23 06:27:28.822 UTC [22246] LOG:  automatic vacuum of table "vrx.public.assets": index scans: 1
+2026-11-23 06:28:17.705 UTC [26313] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-23 06:30:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 06:32:15.000 UTC [61] LOG:  checkpoint complete: wrote 2734 buffers (0.8%); write=34.267 s
+2026-11-23 06:35:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 06:36:50.000 UTC [61] LOG:  checkpoint complete: wrote 3986 buffers (0.9%); write=30.642 s
+2026-11-23 06:40:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 06:41:02.000 UTC [61] LOG:  checkpoint complete: wrote 2457 buffers (0.9%); write=130.076 s
+2026-11-23 06:45:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 06:46:37.000 UTC [61] LOG:  checkpoint complete: wrote 2024 buffers (1.5%); write=94.425 s
+2026-11-23 06:50:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 06:50:41.000 UTC [61] LOG:  checkpoint complete: wrote 3220 buffers (1.9%); write=98.871 s
+2026-11-23 06:55:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 06:56:43.698 UTC [29402] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-23 06:56:47.000 UTC [61] LOG:  checkpoint complete: wrote 3603 buffers (0.8%); write=20.239 s
+2026-11-23 06:59:04.716 UTC [25235] LOG:  automatic vacuum of table "vrx.public.agent_checkins": index scans: 1
+2026-11-23 07:00:00.000 UTC [61] LOG:  checkpoint starting: time
+2026-11-23 07:02:23.000 UTC [61] LOG:  checkpoint complete: wrote 2623 buffers (1.7%); write=39.442 s

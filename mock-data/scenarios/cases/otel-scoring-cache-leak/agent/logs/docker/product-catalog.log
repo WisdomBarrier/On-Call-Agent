@@ -1,0 +1,2 @@
+2026-12-06T22:38:22.453998247Z 2026/12/06 22:38:22 failed to upload metrics: Post "http://otel-collector:4318/v1/metrics": write tcp 172.19.0.21:46954->172.19.0.12:4318: use of closed network connection
+2026-12-06T22:44:22.414195882Z 2026/12/06 22:44:22 failed to upload metrics: Post "http://otel-collector:4318/v1/metrics": read tcp 172.19.0.21:41162->172.19.0.12:4318: read: connection reset by peer

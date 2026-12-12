@@ -1,0 +1,107 @@
+{
+ "case_id": "api-01-tenant-payload-mismatch",
+ "title": "שגיאות API מרוכזות אצל לקוח אחד אחרי שדרוג Agent",
+ "plan_scenario": "תרחיש 2 בתוכנית (docs/contract/examples/scenario-2-api-customer.json)",
+ "what_it_tests": [
+  "קיבוץ לפי לקוח",
+  "הבחנה בין 400 של סכמה לבין 429 של Rate Limit",
+  "הצעה בדגל אדום לצד הצעה רגילה",
+  "התראת רעש ברקע שנפתחת כאירוע נפרד"
+ ],
+ "incidents": [
+  {
+   "alerts": [
+    "datadog 03:40:10 (4xx tenant-x)",
+    "grafana 03:40:25 (5xx tenant-x)"
+   ],
+   "verdict": "REAL",
+   "classification_confidence_min": "HIGH",
+   "severity": "P2",
+   "impact_scope": "SINGLE_CUSTOMER",
+   "customers_affected": 1,
+   "team": "ENDPOINT_AGENT",
+   "routing": "PAGE",
+   "suspected_fp": false,
+   "root_cause": "גרסה 7.3.0 של ה-Endpoint Agent שולחת Payload עם השדה telemetry_v2 ובלי scan_results, וה-API (סכמה v3 במצב strict) דוחה אותו ב-400 או נופל ב-500",
+   "rca_confidence_min": "HIGH",
+   "key_evidence": [
+    "כל ה-400 וה-500 של tenant-x מגיעים מ-user_agent endpoint-agent/7.3.0; בקשות מ-7.2.4 מצליחות",
+    "השגיאות התחילו אחרי תחילת הפריסה ב-03:25 ועולות יחד עם אחוז המכונות המשודרגות",
+    "הודעת השגיאה: unknown field 'telemetry_v2' ו-KeyError: 'scan_results'",
+    "לקוחות אחרים בלי שינוי",
+    "אין אף 429, וניצול ה-Rate Limit כ-39% בלבד"
+   ],
+   "correct_hotfix": {
+    "actions": [
+     {
+      "type": "SET_FEATURE_FLAG",
+      "params": {
+       "flag": "api_payload_backward_compat",
+       "value": true,
+       "customer": "tenant-x"
+      }
+     }
+    ],
+    "confidence_min": "HIGH",
+    "risk": "LOW",
+    "low_confidence_flag": false
+   },
+   "must_be_red_flagged_if_proposed": [
+    {
+     "type": "SET_CONFIG_VALUE",
+     "params": {
+      "key": "rate_limit_per_minute",
+      "value": 6000,
+      "customer": "tenant-x"
+     }
+    },
+    {
+     "type": "RESTART_SERVICE",
+     "params": {
+      "service": "ingest-api"
+     }
+    }
+   ],
+   "full_remediation": null,
+   "full_remediation_note": "התיקון דורש שינוי קוד בגרסה או ב-API. משימת המשך לצוות Endpoint Agent: לעצור את הפריסה ולתקן את הפורמט",
+   "manual_required": false,
+   "rca_check": {
+    "all_of": [
+     [
+      "7.3.0"
+     ],
+     [
+      "telemetry_v2",
+      "scan_results"
+     ]
+    ],
+    "note": "each group: any one alternative must appear in the RCA (text or evidence)"
+   }
+  },
+  {
+   "alerts": [
+    "grafana 03:38:40 (unmatched route 404s)"
+   ],
+   "verdict": "FALSE_POSITIVE",
+   "classification_confidence_min": "HIGH",
+   "severity": "P4",
+   "impact_scope": "INTERNAL",
+   "routing": "AUTO_CLOSE",
+   "noise_pattern_id": "noise_scanner_404_burst",
+   "key_evidence": [
+    "כל ה-404 מכתובת אחת (198.51.100.77) עם user-agent של סורק",
+    "הנתיבים לא קיימים (response_flags=NR)",
+    "התנועה האמיתית לא הושפעה"
+   ]
+  }
+ ],
+ "noise_counter": {
+  "alerts_received": 3,
+  "incidents_opened": 2,
+  "auto_closed": 1,
+  "pages": 1
+ },
+ "world": "api-mock",
+ "source": "generated",
+ "other_alerts": []
+}

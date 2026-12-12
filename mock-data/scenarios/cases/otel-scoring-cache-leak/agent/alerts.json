@@ -1,0 +1,93 @@
+{
+ "alerts": [
+  {
+   "id": "wh_001",
+   "received_at": "2026-12-06T22:37:22.344Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "resolved",
+      "labels": {
+       "alertname": "ContainerRestarted",
+       "container_name": "product-catalog",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "severity": "warning"
+      },
+      "annotations": {
+       "description": "Container uptime below 3 minutes: it crashed, was restarted, or was redeployed.",
+       "summary": "Container product-catalog restarted 1.105ks ago"
+      },
+      "startsAt": "2026-12-06T22:18:50Z",
+      "endsAt": "2026-12-06T22:21:50Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-container-restarted/view?orgId=1",
+      "fingerprint": "14dc5cc745509e06",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-container-restarted&matcher=container_name%3Dproduct-catalog&matcher=env%3Ddemo&matcher=severity%3Dwarning&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-container-restarted",
+      "values": {
+       "A": 1105.038296839,
+       "C": 0
+      },
+      "valueString": "[ var='A' labels={container_name=product-catalog} type='query' value=1105.038296839 ], [ var='C' labels={container_name=product-catalog} type='threshold' value=0 ]",
+      "orgId": 1
+     },
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "ContainerRestarted",
+       "container_name": "recommendation",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "severity": "warning"
+      },
+      "annotations": {
+       "description": "Container uptime below 3 minutes: it crashed, was restarted, or was redeployed.",
+       "summary": "Container recommendation restarted 41.41s ago"
+      },
+      "startsAt": "2026-12-06T22:36:20Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-container-restarted/view?orgId=1",
+      "fingerprint": "d260da1fff8825b6",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-container-restarted&matcher=container_name%3Drecommendation&matcher=env%3Ddemo&matcher=severity%3Dwarning&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-container-restarted",
+      "values": {
+       "A": 41.414569313,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={container_name=recommendation} type='query' value=41.414569313 ], [ var='C' labels={container_name=recommendation} type='threshold' value=1 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "ContainerRestarted",
+     "grafana_folder": "OnCallTriage"
+    },
+    "commonLabels": {
+     "alertname": "ContainerRestarted",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "severity": "warning"
+    },
+    "commonAnnotations": {
+     "description": "Container uptime below 3 minutes: it crashed, was restarted, or was redeployed."
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"ContainerRestarted\", grafana_folder=\"OnCallTriage\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[FIRING:1, RESOLVED:1] ContainerRestarted OnCallTriage (demo warning)",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: A=41.414569313, C=1\nLabels:\n - alertname = ContainerRestarted\n - container_name = recommendation\n - env = demo\n - grafana_folder = OnCallTriage\n - severity = warning\nAnnotations:\n - description = Container uptime below 3 minutes: it crashed, was restarted, or was redeployed.\n - summary = Container recommendation restarted 41.41s ago\nSource: http://localhost/grafana/alerting/grafana/oncall-container-restarted/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-container-restarted&matcher=container_name%3Drecommendation&matcher=env%3Ddemo&matcher=severity%3Dwarning&orgId=1\n\n\n**Resolved**\n\nValue: A=1105.038296839, C=0\nLabels:\n - alertname = ContainerRestarted\n - container_name = product-catalog\n - env = demo\n - grafana_folder = OnCallTriage\n - severity = warning\nAnnotations:\n - description = Container uptime below 3 minutes: it crashed, was restarted, or was redeployed.\n - summary = Container product-catalog restarted 1.105ks ago\nSource: http://localhost/grafana/alerting/grafana/oncall-container-restarted/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-container-restarted&matcher=container_name%3Dproduct-catalog&matcher=env%3Ddemo&matcher=severity%3Dwarning&orgId=1\n"
+   }
+  }
+ ]
+}

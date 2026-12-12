@@ -1,0 +1,14 @@
+{
+ "id": "otel-scoring-cache-leak",
+ "title": "דליפת זיכרון במנוע הדירוג: קריסה על OOM כל כ-2.5 דקות",
+ "world": "otel-demo",
+ "source": "recorded",
+ "role": "test",
+ "plan_scenario": "תרחיש דליפת זיכרון (Hotfix מול Remediation)",
+ "origin": "mock-data/sources/otel/cases/scoring-cache-leak",
+ "window": {
+  "from": "2026-12-06T22:30:43.335Z",
+  "to": "2026-12-06T22:50:44.690Z"
+ },
+ "agent_view_cutoff": "2026-12-06T22:50:44.690Z"
+}

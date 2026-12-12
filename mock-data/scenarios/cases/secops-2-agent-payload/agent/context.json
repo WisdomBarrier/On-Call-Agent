@@ -1,0 +1,180 @@
+{
+ "world": "secops-demo",
+ "services": [
+  {
+   "service": "web-app",
+   "team": "FRONTEND",
+   "tier": 1,
+   "runtime": "nginx static + SPA",
+   "served_via": "static-cdn",
+   "regions": [
+    "us-east-1",
+    "eu-west-1"
+   ],
+   "repo": "web-app"
+  },
+  {
+   "service": "static-cdn",
+   "team": "FRONTEND",
+   "tier": 1,
+   "runtime": "CDN",
+   "regions": [
+    "global"
+   ]
+  },
+  {
+   "service": "api-gateway",
+   "team": "BACKEND",
+   "tier": 1,
+   "runtime": "envoy",
+   "regions": [
+    "us-east-1",
+    "eu-west-1"
+   ],
+   "hosts": [
+    "gw-use1-a",
+    "gw-use1-b",
+    "gw-euw1-a"
+   ]
+  },
+  {
+   "service": "assets-api",
+   "team": "BACKEND",
+   "tier": 1,
+   "runtime": "python/gunicorn",
+   "regions": [
+    "us-east-1"
+   ]
+  },
+  {
+   "service": "reports-service",
+   "team": "BACKEND",
+   "tier": 2,
+   "runtime": "python",
+   "regions": [
+    "us-east-1"
+   ]
+  },
+  {
+   "service": "auth-service",
+   "team": "BACKEND",
+   "tier": 1,
+   "runtime": "go",
+   "regions": [
+    "us-east-1",
+    "eu-west-1"
+   ]
+  },
+  {
+   "service": "agent-ingest",
+   "team": "ENDPOINT_AGENT",
+   "tier": 1,
+   "runtime": "go",
+   "regions": [
+    "us-east-1",
+    "eu-west-1"
+   ]
+  },
+  {
+   "service": "patch-orchestrator",
+   "team": "ENDPOINT_AGENT",
+   "tier": 1,
+   "runtime": "python",
+   "regions": [
+    "us-east-1"
+   ]
+  },
+  {
+   "service": "scan-worker",
+   "team": "BACKEND",
+   "tier": 2,
+   "runtime": "python",
+   "regions": [
+    "eu-west-1"
+   ],
+   "hosts": [
+    "scan-worker-1",
+    "scan-worker-2",
+    "scan-worker-3"
+   ]
+  },
+  {
+   "service": "postgres-main",
+   "team": "BACKEND",
+   "tier": 1,
+   "runtime": "postgres 16",
+   "regions": [
+    "us-east-1"
+   ]
+  },
+  {
+   "service": "partner-api",
+   "team": "BACKEND",
+   "tier": 3,
+   "runtime": "python",
+   "regions": [
+    "us-east-1"
+   ]
+  },
+  {
+   "service": "log-host",
+   "team": "BACKEND",
+   "tier": 3,
+   "runtime": "loki",
+   "regions": [
+    "eu-west-1"
+   ]
+  }
+ ],
+ "maintenance_windows": [
+  {
+   "id": "nightly-backup",
+   "services": [
+    "postgres-main"
+   ],
+   "cron": "0 1 * * *",
+   "timezone": "UTC",
+   "duration_minutes": 30,
+   "description": "pg_basebackup to S3"
+  },
+  {
+   "id": "weekly-reindex",
+   "services": [
+    "postgres-main"
+   ],
+   "cron": "30 2 * * 0",
+   "timezone": "UTC",
+   "duration_minutes": 45,
+   "description": "REINDEX CONCURRENTLY on large tables"
+  }
+ ],
+ "knowledge_base": {
+  "runbooks": [
+   "agent-ingest-errors",
+   "api-latency-spike",
+   "frontend-slow-load",
+   "postgresql-lock-connection-exhaustion"
+  ],
+  "past_incidents": [
+   "INC-2026-0814",
+   "INC-2026-0917",
+   "INC-2026-1012",
+   "INC-2026-1030"
+  ]
+ },
+ "feature_flags": [
+  {
+   "flag": "api_payload_backward_compat",
+   "service": "agent-ingest",
+   "scope": "per-customer",
+   "default": false,
+   "description": "accept agent report payloads of the previous schema version"
+  },
+  {
+   "flag": "reports.pdf_export",
+   "service": "web-app",
+   "scope": "global",
+   "default": true
+  }
+ ]
+}

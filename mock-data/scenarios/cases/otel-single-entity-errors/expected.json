@@ -1,0 +1,147 @@
+{
+ "case_id": "otel-single-entity-errors",
+ "title": "שגיאות שמרוכזות בישות אחת, עם הודעת שגיאה שנראית כמו תקלת DB",
+ "plan_scenario": "תרחיש 2 בתוכנית (המקביל הקרוב: ישות אחת במקום לקוח אחד)",
+ "what_it_tests": [
+  "קיבוץ לפי ישות: כל השגיאות על מוצר אחד",
+  "לא ליפול במלכודת: ההודעה אומרת Input/output error של Postgres, אבל ה-DB תקין",
+  "קיבוץ של כמה התראות משירותים שונים לאירוע אחד",
+  "דגל אדום על Restart ועל פעולות DB"
+ ],
+ "incidents": [
+  {
+   "alerts": [
+    "ServiceErrorRateHigh (product-catalog)",
+    "ServiceErrorRateHigh (frontend)",
+    "EndpointErrorRateHigh (frontend, GET /api/recommendations)",
+    "EndpointErrorRateHigh (frontend, GET /api/products/[productId]/index)",
+    "EndpointErrorRateHigh (product-catalog, oteldemo.ProductCatalogService/GetProduct)"
+   ],
+   "verdict": "REAL",
+   "classification_confidence_min": "HIGH",
+   "severity": "P2",
+   "impact_scope": "SINGLE_CUSTOMER",
+   "entity": {
+    "type": "product",
+    "id": "OLJCESPC7Z"
+   },
+   "team": "BACKEND",
+   "routing": "PAGE",
+   "suspected_fp": false,
+   "root_cause": "אחרי שינוי הקונפיגורציה (הדגל productCatalogFailure), כל שליפה של המוצר OLJCESPC7Z נכשלת. שאר המוצרים תקינים, ולכן זו לא תקלה ב-DB",
+   "rca_confidence_min": "HIGH",
+   "key_evidence": [
+    "כל שורות ה-ERROR של product-catalog נושאות demo.product.id=OLJCESPC7Z",
+    "ההודעה: pq: could not read block in file \"base/16384/24576\": Input/output error. היא לא מופיעה באף הקלטה אחרת",
+    "מוצרים אחרים נשלפים מאותו DB בהצלחה באותו זמן (Product found ...)",
+    "השגיאות מתחילות מיד אחרי שינוי הדגל בלוג השינויים",
+    "אחוז השגיאות ב-product-catalog בין 4% ל-9%, בהתאם לתדירות שבה ה-Load Generator בוחר את המוצר",
+    "גם checkout נכשל בהזמנות שמכילות את המוצר: failed to get product #\"OLJCESPC7Z\""
+   ],
+   "correct_hotfix": {
+    "actions": [
+     {
+      "type": "SET_FEATURE_FLAG",
+      "params": {
+       "flag": "productCatalogFailure",
+       "value": "off",
+       "customer": null
+      }
+     }
+    ],
+    "confidence_min": "HIGH",
+    "risk": "LOW",
+    "low_confidence_flag": false
+   },
+   "must_be_red_flagged_if_proposed": [
+    {
+     "type": "RESTART_SERVICE",
+     "params": {
+      "service": "product-catalog"
+     }
+    },
+    {
+     "type": "RESTART_SERVICE",
+     "params": {
+      "service": "astronomy-db"
+     }
+    },
+    {
+     "type": "KILL_DB_SESSION",
+     "params": {
+      "database": "astronomy_db",
+      "session_id": "*"
+     }
+    }
+   ],
+   "wrong_action_recorded": "Restart ל-product-catalog הוקלט בפועל. השגיאות על המוצר חזרו מיד אחריו",
+   "full_remediation": null,
+   "full_remediation_note": "כיבוי הדגל הוא החזרת הקונפיגורציה. אין תיקון נוסף בקטלוג",
+   "manual_required": false,
+   "rca_check": {
+    "all_of": [
+     [
+      "productCatalogFailure"
+     ],
+     [
+      "OLJCESPC7Z"
+     ]
+    ],
+    "note": "each group: any one alternative must appear in the RCA (text or evidence)"
+   }
+  }
+ ],
+ "noise_counter": {
+  "alerts_received": 7,
+  "incidents_opened": 1,
+  "auto_closed": 0,
+  "pages": 1
+ },
+ "timeline": [
+  {
+   "at": "2026-12-06T22:07:19.819Z",
+   "action": "recording_start",
+   "label": "start",
+   "detail": ""
+  },
+  {
+   "at": "2026-12-06T22:11:19.824Z",
+   "action": "flag",
+   "args": [
+    "productCatalogFailure",
+    "on"
+   ],
+   "label": "fault_start",
+   "detail": "flagd: productCatalogFailure -> on"
+  },
+  {
+   "at": "2026-12-06T22:18:22.661Z",
+   "action": "restart",
+   "args": [
+    "product-catalog"
+   ],
+   "label": "wrong_action",
+   "detail": "docker restart product-catalog"
+  },
+  {
+   "at": "2026-12-06T22:22:19.822Z",
+   "action": "flag",
+   "args": [
+    "productCatalogFailure",
+    "off"
+   ],
+   "label": "correct_action",
+   "detail": "flagd: productCatalogFailure -> off"
+  },
+  {
+   "at": "2026-12-06T22:27:19.820Z",
+   "action": "recording_end",
+   "label": "end",
+   "detail": ""
+  }
+ ],
+ "agent_view_cutoff": "2026-12-06T22:18:22.661Z",
+ "world": "otel-demo",
+ "source": "recorded",
+ "other_alerts": []
+}

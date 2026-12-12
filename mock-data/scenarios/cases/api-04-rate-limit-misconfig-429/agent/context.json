@@ -1,0 +1,68 @@
+{
+ "world": "api-mock",
+ "log_sampling": {
+  "gateway-access.jsonl": "1:300",
+  "ratelimit-service.jsonl": "שינויי קונפיגורציה במלואם, וסיכום לדקה לכל לקוח"
+ },
+ "services": {
+  "api-gateway": {
+   "kind": "edge proxy (Envoy) + ratelimit-service",
+   "rate_limit_scope": "per tenant, per minute"
+  },
+  "ratelimit-service": {
+   "version": "1.9.3",
+   "config_source": "git repo platform-config, synced by config-sync-bot"
+  },
+  "ingest-api": {
+   "version": "2.14.1",
+   "owner_team": "BACKEND"
+  }
+ },
+ "tenants": {
+  "tenant-x": {
+   "machines": 2310,
+   "plan": "enterprise"
+  },
+  "tenant-alpha": {
+   "machines": 1840,
+   "plan": "enterprise"
+  },
+  "tenant-bravo": {
+   "machines": 2950,
+   "plan": "enterprise"
+  },
+  "tenant-delta": {
+   "machines": 1210,
+   "plan": "business"
+  },
+  "tenant-echo": {
+   "machines": 520,
+   "plan": "business"
+  },
+  "tenant-foxtrot": {
+   "machines": 4100,
+   "plan": "enterprise"
+  }
+ },
+ "rate_limits": {
+  "default_tenant_rate_limit_per_minute": {
+   "value_before": 3000
+  },
+  "overrides": {
+   "tenant-x": 3000
+  },
+  "plans": {
+   "free": {
+    "file": "ratelimit/plans/free.yaml",
+    "rate_limit_per_minute": 300
+   }
+  }
+ },
+ "agent_retry_policy": {
+  "endpoint-agent 7.2.x": "retry on 429/5xx after 5-15s with jitter, up to 5 times; ignores Retry-After"
+ },
+ "runbooks_available": [
+  "API Rate Limiting (429)",
+  "Retry Storm"
+ ]
+}

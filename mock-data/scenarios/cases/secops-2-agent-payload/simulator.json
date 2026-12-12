@@ -1,0 +1,273 @@
+{
+ "case_id": "secops-2-agent-payload",
+ "kind": "scripted",
+ "action_time": "2026-11-26T03:05:00Z",
+ "incident_alert_ids": [
+  "alr_0401",
+  "alr_0402"
+ ],
+ "default": {
+  "effect": "NO_CHANGE",
+  "note": "Any catalog action not listed here leaves the system as it is."
+ },
+ "no_action": null,
+ "responses": [
+  {
+   "action": {
+    "type": "SET_FEATURE_FLAG",
+    "params": {
+     "flag": "api_payload_backward_compat",
+     "value": "true",
+     "customer": "cust_orbit-energy"
+    }
+   },
+   "action_text": "SET_FEATURE_FLAG api_payload_backward_compat=true customer=cust_orbit-energy",
+   "effect": "RECOVERY",
+   "note": null,
+   "series": [
+    {
+     "name": "agent_ingest.http_4xx_rate_percent",
+     "labels": {
+      "service": "agent-ingest",
+      "tenant": "cust_orbit-energy"
+     },
+     "selector": "agent_ingest.http_4xx_rate_percent{tenant=cust_orbit-energy}",
+     "baseline": 0.24,
+     "points": [
+      [
+       0,
+       51.0
+      ],
+      [
+       60,
+       22.0
+      ],
+      [
+       120,
+       6.0
+      ],
+      [
+       240,
+       0.9
+      ],
+      [
+       600,
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "agent_ingest.http_5xx_rate_percent",
+     "labels": {
+      "service": "agent-ingest",
+      "tenant": "cust_orbit-energy"
+     },
+     "selector": "agent_ingest.http_5xx_rate_percent{tenant=cust_orbit-energy}",
+     "baseline": 0.17,
+     "points": [
+      [
+       0,
+       11.0
+      ],
+      [
+       60,
+       4.0
+      ],
+      [
+       120,
+       0.8
+      ],
+      [
+       240,
+       0.1
+      ],
+      [
+       600,
+       0.1
+      ]
+     ]
+    }
+   ],
+   "alert_events": [
+    {
+     "offset_s": 120,
+     "kind": "ALERT_RESOLVED",
+     "alert_id": "alr_0402"
+    },
+    {
+     "offset_s": 240,
+     "kind": "ALERT_RESOLVED",
+     "alert_id": "alr_0401"
+    }
+   ]
+  },
+  {
+   "action": {
+    "type": "PAUSE_ROLLOUT",
+    "params": {
+     "version": "7.3.0",
+     "customer": "cust_orbit-energy"
+    }
+   },
+   "action_text": "PAUSE_ROLLOUT version=7.3.0 customer=cust_orbit-energy",
+   "effect": "NO_CHANGE",
+   "note": null,
+   "series": [
+    {
+     "name": "agent_ingest.http_4xx_rate_percent",
+     "labels": {
+      "service": "agent-ingest",
+      "tenant": "cust_orbit-energy"
+     },
+     "selector": "agent_ingest.http_4xx_rate_percent{tenant=cust_orbit-energy}",
+     "baseline": 0.24,
+     "points": [
+      [
+       0,
+       51.0
+      ],
+      [
+       120,
+       51.5
+      ],
+      [
+       600,
+       51.0
+      ],
+      [
+       1800,
+       50.8
+      ]
+     ]
+    },
+    {
+     "name": "agent_ingest.http_5xx_rate_percent",
+     "labels": {
+      "service": "agent-ingest",
+      "tenant": "cust_orbit-energy"
+     },
+     "selector": "agent_ingest.http_5xx_rate_percent{tenant=cust_orbit-energy}",
+     "baseline": 0.17,
+     "points": [
+      [
+       0,
+       11.0
+      ],
+      [
+       600,
+       11.2
+      ],
+      [
+       1800,
+       11.0
+      ]
+     ]
+    }
+   ],
+   "alert_events": []
+  },
+  {
+   "action": {
+    "type": "SET_CONFIG_VALUE",
+    "params": {
+     "key": "rate_limit_per_minute",
+     "value": 3000,
+     "customer": "cust_orbit-energy"
+    }
+   },
+   "action_text": "SET_CONFIG_VALUE rate_limit_per_minute=3000 customer=cust_orbit-energy",
+   "effect": "NO_CHANGE",
+   "note": null,
+   "series": [
+    {
+     "name": "agent_ingest.http_4xx_rate_percent",
+     "labels": {
+      "service": "agent-ingest",
+      "tenant": "cust_orbit-energy"
+     },
+     "selector": "agent_ingest.http_4xx_rate_percent{tenant=cust_orbit-energy}",
+     "baseline": 0.24,
+     "points": [
+      [
+       0,
+       51.0
+      ],
+      [
+       300,
+       53.0
+      ],
+      [
+       600,
+       54.5
+      ]
+     ]
+    }
+   ],
+   "alert_events": []
+  },
+  {
+   "action": {
+    "type": "RESTART_SERVICE",
+    "params": {
+     "service": "agent-ingest"
+    }
+   },
+   "action_text": "RESTART_SERVICE agent-ingest",
+   "effect": "NO_CHANGE",
+   "note": null,
+   "series": [
+    {
+     "name": "agent_ingest.http_4xx_rate_percent",
+     "labels": {
+      "service": "agent-ingest",
+      "tenant": "cust_orbit-energy"
+     },
+     "selector": "agent_ingest.http_4xx_rate_percent{tenant=cust_orbit-energy}",
+     "baseline": 0.24,
+     "points": [
+      [
+       0,
+       51.0
+      ],
+      [
+       60,
+       49.0
+      ],
+      [
+       180,
+       52.5
+      ],
+      [
+       600,
+       55.0
+      ]
+     ]
+    },
+    {
+     "name": "agent_ingest.http_5xx_rate_percent",
+     "labels": {
+      "service": "agent-ingest",
+      "tenant": "cust_orbit-energy"
+     },
+     "selector": "agent_ingest.http_5xx_rate_percent{tenant=cust_orbit-energy}",
+     "baseline": 0.17,
+     "points": [
+      [
+       0,
+       11.0
+      ],
+      [
+       60,
+       30.0
+      ],
+      [
+       180,
+       11.5
+      ]
+     ]
+    }
+   ],
+   "alert_events": []
+  }
+ ]
+}

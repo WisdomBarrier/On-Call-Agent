@@ -1,0 +1,14 @@
+{
+ "id": "otel-downstream-unreachable",
+ "title": "שירות התזמור לא מגיע לשירות היעד אחרי שינוי קונפיגורציה",
+ "world": "otel-demo",
+ "source": "recorded",
+ "role": "test",
+ "plan_scenario": "תרחיש 1 בתוכנית (תקלת API בליבת המוצר)",
+ "origin": "mock-data/sources/otel/cases/downstream-unreachable",
+ "window": {
+  "from": "2026-12-06T20:20:39.058Z",
+  "to": "2026-12-06T20:31:42.782Z"
+ },
+ "agent_view_cutoff": "2026-12-06T20:31:42.782Z"
+}

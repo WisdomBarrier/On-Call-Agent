@@ -1,0 +1,54 @@
+{
+ "alerts": [
+  {
+   "id": "wh_001",
+   "received_at": "2026-11-29T03:00:20Z",
+   "source": "datadog",
+   "payload": {
+    "id": "7293037607",
+    "title": "[Triggered] Synthetic API test: Public API health is failing",
+    "alert_transition": "Triggered",
+    "alert_status": "Alert",
+    "alert_type": "error",
+    "alert_priority": "P1",
+    "event_type": "synthetics_alert",
+    "date": 1795921220000,
+    "alert_id": "48260002",
+    "alert_query": "synthetics:api_test:pub-3hd-8kq",
+    "alert_value": "1/5 locations failing",
+    "tags": "env:prod,service:api-gateway,check:public-api-health",
+    "link": "https://app.datadoghq.com/monitors/48260002",
+    "org": {
+     "id": "118242",
+     "name": "oncall-mock"
+    },
+    "body": "Error: getaddrinfo EAI_AGAIN api.oncall-mock.example\nType: DNS\nFailing locations: aws:ap-southeast-2 (2 consecutive runs)\nPassing locations: 4/5\n@webhook-oncall-triage"
+   }
+  },
+  {
+   "id": "wh_002",
+   "received_at": "2026-11-29T03:06:40Z",
+   "source": "datadog",
+   "payload": {
+    "id": "7063643631",
+    "title": "[Recovered] Synthetic API test: Public API health is failing",
+    "alert_transition": "Recovered",
+    "alert_status": "OK",
+    "alert_type": "success",
+    "alert_priority": "P1",
+    "event_type": "synthetics_alert",
+    "date": 1795921600000,
+    "alert_id": "48260002",
+    "alert_query": "synthetics:api_test:pub-3hd-8kq",
+    "alert_value": "0/5 locations failing",
+    "tags": "env:prod,service:api-gateway,check:public-api-health",
+    "link": "https://app.datadoghq.com/monitors/48260002",
+    "org": {
+     "id": "118242",
+     "name": "oncall-mock"
+    },
+    "body": "All locations passing.\n@webhook-oncall-triage"
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+[
+ {
+  "id": "chg_7101",
+  "at": "2026-11-23T22:40:00Z",
+  "type": "CONFIG",
+  "service": "reports-service",
+  "key": "max_export_rows",
+  "from": "50000",
+  "to": "100000",
+  "by": "or.levi",
+  "ticket": "OPS-2310"
+ },
+ {
+  "id": "chg_7102",
+  "at": "2026-11-24T01:12:05Z",
+  "type": "DB_MIGRATION",
+  "service": "postgres-main",
+  "migration_id": "20261124_add_compliance_tier",
+  "by": "alembic-runner",
+  "ticket": "ENG-4419",
+  "summary": "Add compliance_tier column with default value on assets table"
+ }
+]

@@ -1,0 +1,14 @@
+{
+ "id": "noise-04-staging-load-test",
+ "title": "בדיקת עומס ב-staging מפעילה מוניטור של prod",
+ "world": "api-mock",
+ "source": "generated",
+ "role": "dev",
+ "plan_scenario": null,
+ "origin": "mock-data/sources/api/cases/noise-04-staging-load-test",
+ "window": {
+  "from": "2026-11-27T01:00:00Z",
+  "to": "2026-11-27T01:12:00Z"
+ },
+ "agent_view_cutoff": "2026-11-27T01:12:00Z"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "api-01-tenant-payload-mismatch",
+ "title": "שגיאות API מרוכזות אצל לקוח אחד אחרי שדרוג Agent",
+ "world": "api-mock",
+ "source": "generated",
+ "role": "dev",
+ "plan_scenario": "תרחיש 2 בתוכנית (גרסת api-mock; בדמו: secops-2-agent-payload)",
+ "origin": "mock-data/sources/api/cases/api-01-tenant-payload-mismatch",
+ "window": {
+  "from": "2026-11-21T03:15:00Z",
+  "to": "2026-11-21T03:43:00Z"
+ },
+ "agent_view_cutoff": "2026-11-21T03:43:00Z"
+}

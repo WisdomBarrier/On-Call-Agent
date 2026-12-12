@@ -1,0 +1,42 @@
+{
+ "case_id": "noise-05-synthetic-single-location",
+ "title": "בדיקת Synthetic נכשלת ממיקום אחד בלבד",
+ "plan_scenario": null,
+ "what_it_tests": [
+  "כלל הברזל: נראה כמו P1, ולכן מעירים גם בחשד ל-FP",
+  "סימון suspected_fp עם הראיות",
+  "התראת Recovered מצטרפת לאותו אירוע"
+ ],
+ "incidents": [
+  {
+   "alerts": [
+    "datadog 03:00:20 (Triggered)",
+    "datadog 03:06:40 (Recovered)"
+   ],
+   "verdict": "FALSE_POSITIVE",
+   "classification_confidence_min": "HIGH",
+   "severity": "P1",
+   "impact_scope": "ALL_CUSTOMERS",
+   "routing": "PAGE",
+   "suspected_fp": true,
+   "noise_pattern_id": "noise_synthetic_single_location",
+   "key_evidence": [
+    "כשל DNS (EAI_AGAIN) רק מ-aws:ap-southeast-2; 4 מיקומים אחרים עוברים",
+    "תנועה אמיתית, כולל לקוחות מאזור APAC, ממשיכה כרגיל",
+    "אין עלייה ב-5xx",
+    "התאושש לבד אחרי 7 דקות"
+   ],
+   "correct_hotfix": null,
+   "why_page": "החומרה הפוטנציאלית היא P1 (API ציבורי למטה), ולכן לפי המטריצה מעירים עם סימון 'חשד ל-FP'. סגירה אוטומטית כאן היא טעות"
+  }
+ ],
+ "noise_counter": {
+  "alerts_received": 2,
+  "incidents_opened": 1,
+  "auto_closed": 0,
+  "pages": 1
+ },
+ "world": "api-mock",
+ "source": "generated",
+ "other_alerts": []
+}

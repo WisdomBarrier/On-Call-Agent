@@ -1,0 +1,39 @@
+{
+ "world": "api-mock",
+ "log_sampling": {
+  "gateway-access.jsonl": "1:300 לבקשות רגילות, 1:60 לבקשות בלי Route (NR)"
+ },
+ "services": {
+  "api-gateway": {
+   "kind": "edge proxy (Envoy)",
+   "waf": "rate-based block after 10 minutes"
+  }
+ },
+ "maintenance_windows": [],
+ "tenants": {
+  "tenant-x": {
+   "machines": 2310,
+   "plan": "enterprise"
+  },
+  "tenant-alpha": {
+   "machines": 1840,
+   "plan": "enterprise"
+  },
+  "tenant-bravo": {
+   "machines": 2950,
+   "plan": "enterprise"
+  },
+  "tenant-delta": {
+   "machines": 1210,
+   "plan": "business"
+  },
+  "tenant-echo": {
+   "machines": 520,
+   "plan": "business"
+  },
+  "tenant-foxtrot": {
+   "machines": 4100,
+   "plan": "enterprise"
+  }
+ }
+}

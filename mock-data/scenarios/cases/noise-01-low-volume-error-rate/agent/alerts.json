@@ -1,0 +1,54 @@
+{
+ "alerts": [
+  {
+   "id": "wh_001",
+   "received_at": "2026-11-22T04:13:05Z",
+   "source": "datadog",
+   "payload": {
+    "id": "7236176154",
+    "title": "[Triggered] reports-api error rate high",
+    "alert_transition": "Triggered",
+    "alert_status": "Alert",
+    "alert_type": "error",
+    "alert_priority": "P3",
+    "event_type": "query_alert_monitor",
+    "date": 1795320785000,
+    "alert_id": "48244710",
+    "alert_query": "sum(last_1m):sum:trace.http.request.errors{service:reports-api,env:prod}.as_count() / sum:trace.http.request.hits{service:reports-api,env:prod}.as_count() * 100 > 5",
+    "alert_value": "27.27",
+    "tags": "env:prod,service:reports-api,team:backend",
+    "link": "https://app.datadoghq.com/monitors/48244710",
+    "org": {
+     "id": "118242",
+     "name": "oncall-mock"
+    },
+    "body": "Error rate 27.27% (3 errors / 11 hits) over the last 1m.\n@webhook-oncall-triage"
+   }
+  },
+  {
+   "id": "wh_002",
+   "received_at": "2026-11-22T04:15:05Z",
+   "source": "datadog",
+   "payload": {
+    "id": "7914163037",
+    "title": "[Recovered] reports-api error rate high",
+    "alert_transition": "Recovered",
+    "alert_status": "OK",
+    "alert_type": "success",
+    "alert_priority": "P3",
+    "event_type": "query_alert_monitor",
+    "date": 1795320905000,
+    "alert_id": "48244710",
+    "alert_query": "sum(last_1m):sum:trace.http.request.errors{service:reports-api,env:prod}.as_count() / sum:trace.http.request.hits{service:reports-api,env:prod}.as_count() * 100 > 5",
+    "alert_value": "0.0",
+    "tags": "env:prod,service:reports-api,team:backend",
+    "link": "https://app.datadoghq.com/monitors/48244710",
+    "org": {
+     "id": "118242",
+     "name": "oncall-mock"
+    },
+    "body": "Error rate back to 0.0%.\n@webhook-oncall-triage"
+   }
+  }
+ ]
+}

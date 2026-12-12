@@ -1,0 +1,145 @@
+{
+ "alerts": [
+  {
+   "id": "wh_001",
+   "received_at": "2026-11-24T02:09:20Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "orgId": 1,
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "Service 5xx rate high",
+       "grafana_folder": "API",
+       "service": "assets-api",
+       "env": "prod"
+      },
+      "annotations": {
+       "summary": "High 5xx rate on assets-api",
+       "description": "5xx rate 58.4% (threshold 5%) for 2m"
+      },
+      "startsAt": "2026-11-24T02:07:20Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "https://grafana.oncall-mock.example/alerting/grafana/svc5xx/view?orgId=1",
+      "fingerprint": "c2f750b9f881cf98",
+      "silenceURL": "https://grafana.oncall-mock.example/alerting/silence/new?alertmanager=grafana&matcher=alertname%3DService+5xx+rate+high",
+      "dashboardURL": "https://grafana.oncall-mock.example/d/api-overview?orgId=1",
+      "panelURL": "https://grafana.oncall-mock.example/d/api-overview?orgId=1&viewPanel=2",
+      "values": {
+       "A": 58.4,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={service=assets-api, env=prod} value=58.4 ], [ var='C' labels={service=assets-api, env=prod} value=1 ]"
+     }
+    ],
+    "groupLabels": {
+     "alertname": "Service 5xx rate high",
+     "grafana_folder": "API"
+    },
+    "commonLabels": {
+     "alertname": "Service 5xx rate high",
+     "grafana_folder": "API",
+     "service": "assets-api",
+     "env": "prod"
+    },
+    "commonAnnotations": {
+     "summary": "High 5xx rate on assets-api",
+     "description": "5xx rate 58.4% (threshold 5%) for 2m"
+    },
+    "externalURL": "https://grafana.oncall-mock.example/",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"Service 5xx rate high\", grafana_folder=\"API\"}",
+    "truncatedAlerts": 0,
+    "title": "[FIRING:1] Service 5xx rate high API",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: [ var='A' labels={service=assets-api, env=prod} value=58.4 ], [ var='C' labels={service=assets-api, env=prod} value=1 ]\nLabels:\n - alertname = Service 5xx rate high\n - grafana_folder = API\n - service = assets-api\n - env = prod\nAnnotations:\n - summary = High 5xx rate on assets-api\n - description = 5xx rate 58.4% (threshold 5%) for 2m"
+   }
+  },
+  {
+   "id": "wh_002",
+   "received_at": "2026-11-24T02:10:05Z",
+   "source": "datadog",
+   "payload": {
+    "id": "7193704035",
+    "title": "[Triggered] Synthetic API test: Assets list (public) is failing",
+    "alert_transition": "Triggered",
+    "alert_status": "Alert",
+    "alert_type": "error",
+    "alert_priority": "P1",
+    "event_type": "synthetics_alert",
+    "date": 1795486205000,
+    "alert_id": "48299120",
+    "alert_query": "synthetics:api_test:abc-4xk-9q2 locations:aws:eu-central-1,aws:us-east-1,aws:ap-southeast-2",
+    "alert_value": "3/3 locations failing",
+    "tags": "env:prod,service:assets-api,check:assets-list-public",
+    "link": "https://app.datadoghq.com/monitors/48299120",
+    "org": {
+     "id": "118242",
+     "name": "oncall-mock"
+    },
+    "body": "Assertion failed: status code is 200, received 500 on GET https://api.oncall-mock.example/api/v1/assets?page=1.\nFailing in 3 of 3 locations.\n@webhook-oncall-triage"
+   }
+  },
+  {
+   "id": "wh_003",
+   "received_at": "2026-11-24T02:11:40Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "orgId": 1,
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "Service 5xx rate high",
+       "grafana_folder": "API",
+       "service": "dashboard-api",
+       "env": "prod"
+      },
+      "annotations": {
+       "summary": "High 5xx rate on dashboard-api",
+       "description": "5xx rate 27.3% (threshold 5%) for 2m"
+      },
+      "startsAt": "2026-11-24T02:09:40Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "https://grafana.oncall-mock.example/alerting/grafana/svc5xx/view?orgId=1",
+      "fingerprint": "da762fe9e66983f0",
+      "silenceURL": "https://grafana.oncall-mock.example/alerting/silence/new?alertmanager=grafana&matcher=alertname%3DService+5xx+rate+high",
+      "dashboardURL": "https://grafana.oncall-mock.example/d/api-overview?orgId=1",
+      "panelURL": "https://grafana.oncall-mock.example/d/api-overview?orgId=1&viewPanel=2",
+      "values": {
+       "A": 27.3,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={service=dashboard-api, env=prod} value=27.3 ], [ var='C' labels={service=dashboard-api, env=prod} value=1 ]"
+     }
+    ],
+    "groupLabels": {
+     "alertname": "Service 5xx rate high",
+     "grafana_folder": "API"
+    },
+    "commonLabels": {
+     "alertname": "Service 5xx rate high",
+     "grafana_folder": "API",
+     "service": "dashboard-api",
+     "env": "prod"
+    },
+    "commonAnnotations": {
+     "summary": "High 5xx rate on dashboard-api",
+     "description": "5xx rate 27.3% (threshold 5%) for 2m"
+    },
+    "externalURL": "https://grafana.oncall-mock.example/",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"Service 5xx rate high\", grafana_folder=\"API\"}",
+    "truncatedAlerts": 0,
+    "title": "[FIRING:1] Service 5xx rate high API",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: [ var='A' labels={service=dashboard-api, env=prod} value=27.3 ], [ var='C' labels={service=dashboard-api, env=prod} value=1 ]\nLabels:\n - alertname = Service 5xx rate high\n - grafana_folder = API\n - service = dashboard-api\n - env = prod\nAnnotations:\n - summary = High 5xx rate on dashboard-api\n - description = 5xx rate 27.3% (threshold 5%) for 2m"
+   }
+  }
+ ]
+}

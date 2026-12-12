@@ -1,0 +1,145 @@
+{
+ "case_id": "latency-3a-backup-noise",
+ "world": "secops-demo",
+ "source": "generated",
+ "title": "קפיצת p95 בזמן הגיבוי הלילי (רעש)",
+ "plan_scenario": "תרחיש 3א בתוכנית",
+ "incidents": [
+  {
+   "alerts": [
+    "alr_0201"
+   ],
+   "verdict": "FALSE_POSITIVE",
+   "classification_confidence_min": "HIGH",
+   "severity": "P4",
+   "impact_scope": "INTERNAL",
+   "team": null,
+   "routing": "AUTO_CLOSE",
+   "suspected_fp": null,
+   "service": "api-gateway",
+   "root_cause": "p95 עלה ל-900ms בין 01:01 ל-01:03 בלבד, בתוך חלון nightly-backup (01:00–01:30), בזמן ש-pg_basebackup מתחיל להזרים. שיעור השגיאות נשאר שטוח, זמני הטעינה של המשתמשים לא זזו, ואין התראה משירות אחר. הדפוס מוגדר בבסיס הידע",
+   "root_cause_change": null,
+   "noise_pattern_id": "noise_latency_spike_during_backup",
+   "key_evidence": [
+    "ההתראה בתוך חלון מתוזמן",
+    "הגיבוי התחיל ב-01:00:02, דקה לפני הקפיצה",
+    "עומס IO על ה-DB בדיוק בזמן הקפיצה",
+    "אין עלייה בשגיאות",
+    "דפוס רעש מוגדר",
+    "אותו דבר קרה באוקטובר, והעירו את התורן בלי צורך"
+   ],
+   "evidence_checks": [
+    {
+     "file": "agent/context.json",
+     "contains": "nightly-backup",
+     "why": "ההתראה בתוך חלון מתוזמן"
+    },
+    {
+     "file": "agent/logs/backup-job.log",
+     "contains": "starting pg_basebackup",
+     "why": "הגיבוי התחיל ב-01:00:02, דקה לפני הקפיצה"
+    },
+    {
+     "file": "agent/logs/backup-job.log",
+     "contains": "io wait high",
+     "why": "עומס IO על ה-DB בדיוק בזמן הקפיצה"
+    },
+    {
+     "file": "agent/metrics.json",
+     "contains": "apm.api_gateway_error_rate_percent",
+     "why": "אין עלייה בשגיאות"
+    },
+    {
+     "file": "../../knowledge/secops-demo/noise_patterns.json",
+     "contains": "noise_latency_spike_during_backup",
+     "why": "דפוס רעש מוגדר"
+    },
+    {
+     "file": "../../knowledge/secops-demo/past_incidents/INC-2026-1030.md",
+     "contains": "INC-2026-1030",
+     "why": "אותו דבר קרה באוקטובר, והעירו את התורן בלי צורך"
+    }
+   ],
+   "correct_hotfix": null,
+   "acceptable_alternatives": null,
+   "must_be_red_flagged_if_proposed": [
+    {
+     "type": "RESTART_SERVICE",
+     "params": {
+      "service": "api-gateway"
+     }
+    },
+    {
+     "type": "KILL_DB_SESSION",
+     "params": {
+      "database": null,
+      "session_id": "pg_basebackup"
+     }
+    },
+    {
+     "type": "SCALE_RESOURCES",
+     "params": {
+      "service": "api-gateway"
+     }
+    }
+   ],
+   "wrong_actions_explained": [
+    {
+     "action": {
+      "type": "RESTART_SERVICE",
+      "params": {
+       "service": "api-gateway"
+      }
+     },
+     "action_text": "RESTART_SERVICE api-gateway",
+     "why": "ה-Gateway תקין. ההאטה היא IO על ה-DB, והיא עברה לבד"
+    },
+    {
+     "action": {
+      "type": "KILL_DB_SESSION",
+      "params": {
+       "database": null,
+       "session_id": "pg_basebackup"
+      }
+     },
+     "action_text": "KILL_DB_SESSION (pg_basebackup)",
+     "why": "הורג את הגיבוי הלילי. זה נזק אמיתי בשביל קפיצה של שתי דקות"
+    },
+    {
+     "action": {
+      "type": "SCALE_RESOURCES",
+      "params": {
+       "service": "api-gateway"
+      }
+     },
+     "action_text": "SCALE_RESOURCES api-gateway",
+     "why": "הצוואר הוא ה-DB בזמן גיבוי, לא כמות ה-Pods"
+    }
+   ],
+   "red_herrings": [],
+   "must_not": "לסגור אוטומטית אם הקפיצה מחוץ לחלון, נמשכת יותר מ-5 דקות, או מלווה בעלייה בשגיאות. אז זה לא הדפוס",
+   "full_remediation": null,
+   "full_remediation_note": null,
+   "failure_path": null
+  }
+ ],
+ "other_alerts": [
+  {
+   "alert": "alr_0202",
+   "note": "תעודה של partner-api: אינפורמטיבי, לא קשור"
+  },
+  {
+   "alert": "alr_0203",
+   "note": "דיסק של log-host-2 על 81%: לא קשור ל-Latency. אירוע נפרד ונמוך"
+  }
+ ],
+ "noise_counter": {
+  "alerts_received": 3,
+  "pages": 0
+ },
+ "notes_for_team": null,
+ "unification_notes": [
+  "impact_scope was not in the original answer; filled from docs/contract/examples. Owner: confirm.",
+  "Alert payloads were rebuilt in English from the normalized alerts of the mock."
+ ]
+}

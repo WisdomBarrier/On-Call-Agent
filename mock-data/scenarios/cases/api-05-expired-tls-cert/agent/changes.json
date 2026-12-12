@@ -1,0 +1,12 @@
+[
+ {
+  "type": "CONFIG",
+  "at": "2026-10-28T09:00:00Z",
+  "key": "dns-provider API credentials",
+  "customer": null,
+  "from": "key-2025",
+  "to": "key-2026",
+  "by": "security-team",
+  "note": "סבב מפתחות שנתי"
+ }
+]

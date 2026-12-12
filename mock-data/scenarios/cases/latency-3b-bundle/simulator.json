@@ -1,0 +1,330 @@
+{
+ "case_id": "latency-3b-bundle",
+ "kind": "scripted",
+ "action_time": "2026-11-23T07:00:00Z",
+ "incident_alert_ids": [
+  "alr_0301",
+  "alr_0302",
+  "alr_0303",
+  "alr_0304"
+ ],
+ "default": {
+  "effect": "NO_CHANGE",
+  "note": "Any catalog action not listed here leaves the system as it is."
+ },
+ "no_action": null,
+ "responses": [
+  {
+   "action": {
+    "type": "ROLLBACK_DEPLOY",
+    "params": {
+     "service": "web-app",
+     "from_version": "2.8.0",
+     "to_version": "2.7.3"
+    }
+   },
+   "action_text": "ROLLBACK_DEPLOY web-app 2.8.0->2.7.3",
+   "effect": "RECOVERY",
+   "note": null,
+   "series": [
+    {
+     "name": "rum.page_load_p75_seconds",
+     "labels": {
+      "service": "web-app"
+     },
+     "selector": "rum.page_load_p75_seconds",
+     "baseline": 1.17,
+     "points": [
+      [
+       0,
+       4.5
+      ],
+      [
+       60,
+       3.9
+      ],
+      [
+       120,
+       2.6
+      ],
+      [
+       180,
+       1.6
+      ],
+      [
+       240,
+       1.3
+      ],
+      [
+       360,
+       1.25
+      ],
+      [
+       600,
+       1.22
+      ],
+      [
+       1800,
+       1.2
+      ]
+     ]
+    },
+    {
+     "name": "cdn.cache_hit_ratio",
+     "labels": {
+      "service": "static-cdn"
+     },
+     "selector": "cdn.cache_hit_ratio",
+     "baseline": 1.0,
+     "points": [
+      [
+       0,
+       0.97
+      ],
+      [
+       60,
+       0.9
+      ],
+      [
+       180,
+       0.95
+      ],
+      [
+       600,
+       0.97
+      ]
+     ]
+    }
+   ],
+   "alert_events": [
+    {
+     "offset_s": 0,
+     "kind": "ALERT_RESOLVED",
+     "alert_id": "alr_0302"
+    },
+    {
+     "offset_s": 180,
+     "kind": "ALERT_RESOLVED",
+     "alert_id": "alr_0301"
+    },
+    {
+     "offset_s": 180,
+     "kind": "ALERT_RESOLVED",
+     "alert_id": "alr_0303",
+     "derived": "no metric of its own; follows the incident"
+    },
+    {
+     "offset_s": 180,
+     "kind": "ALERT_RESOLVED",
+     "alert_id": "alr_0304",
+     "derived": "no metric of its own; follows the incident"
+    }
+   ]
+  },
+  {
+   "action": {
+    "type": "RESTART_SERVICE",
+    "params": {
+     "service": "web-app"
+    }
+   },
+   "action_text": "RESTART_SERVICE web-app",
+   "effect": "NO_CHANGE",
+   "note": null,
+   "series": [
+    {
+     "name": "rum.page_load_p75_seconds",
+     "labels": {
+      "service": "web-app"
+     },
+     "selector": "rum.page_load_p75_seconds",
+     "baseline": 1.17,
+     "points": [
+      [
+       0,
+       4.5
+      ],
+      [
+       60,
+       4.8
+      ],
+      [
+       120,
+       4.6
+      ],
+      [
+       600,
+       4.5
+      ],
+      [
+       1800,
+       4.5
+      ]
+     ]
+    }
+   ],
+   "alert_events": []
+  },
+  {
+   "action": {
+    "type": "SCALE_RESOURCES",
+    "params": {
+     "service": "web-app",
+     "replicas": 6
+    }
+   },
+   "action_text": "SCALE_RESOURCES web-app replicas=6",
+   "effect": "NO_CHANGE",
+   "note": null,
+   "series": [
+    {
+     "name": "rum.page_load_p75_seconds",
+     "labels": {
+      "service": "web-app"
+     },
+     "selector": "rum.page_load_p75_seconds",
+     "baseline": 1.17,
+     "points": [
+      [
+       0,
+       4.5
+      ],
+      [
+       300,
+       4.5
+      ],
+      [
+       1800,
+       4.4
+      ]
+     ]
+    },
+    {
+     "name": "k8s.web_app_cpu_percent",
+     "labels": {
+      "service": "web-app"
+     },
+     "selector": "k8s.web_app_cpu_percent",
+     "baseline": 10,
+     "points": [
+      [
+       0,
+       10
+      ],
+      [
+       300,
+       5
+      ],
+      [
+       1800,
+       5
+      ]
+     ]
+    }
+   ],
+   "alert_events": []
+  },
+  {
+   "action": {
+    "type": "SET_FEATURE_FLAG",
+    "params": {
+     "flag": "reports.pdf_export",
+     "value": "false",
+     "customer": null
+    }
+   },
+   "action_text": "SET_FEATURE_FLAG reports.pdf_export=false",
+   "effect": "NO_CHANGE",
+   "note": null,
+   "series": [
+    {
+     "name": "rum.page_load_p75_seconds",
+     "labels": {
+      "service": "web-app"
+     },
+     "selector": "rum.page_load_p75_seconds",
+     "baseline": 1.17,
+     "points": [
+      [
+       0,
+       4.5
+      ],
+      [
+       300,
+       4.5
+      ],
+      [
+       1800,
+       4.5
+      ]
+     ]
+    }
+   ],
+   "alert_events": []
+  },
+  {
+   "action": {
+    "type": "ROLLBACK_DEPLOY",
+    "params": {
+     "service": "assets-api",
+     "from_version": "4.12.1",
+     "to_version": "4.12.0"
+    }
+   },
+   "action_text": "ROLLBACK_DEPLOY assets-api 4.12.1->4.12.0",
+   "effect": "NO_CHANGE",
+   "note": null,
+   "series": [
+    {
+     "name": "rum.page_load_p75_seconds",
+     "labels": {
+      "service": "web-app"
+     },
+     "selector": "rum.page_load_p75_seconds",
+     "baseline": 1.17,
+     "points": [
+      [
+       0,
+       4.5
+      ],
+      [
+       300,
+       4.6
+      ],
+      [
+       1800,
+       4.5
+      ]
+     ]
+    },
+    {
+     "name": "apm.api_gateway_latency_p95_ms",
+     "labels": {
+      "service": "api-gateway"
+     },
+     "selector": "apm.api_gateway_latency_p95_ms",
+     "baseline": 182,
+     "points": [
+      [
+       0,
+       240
+      ],
+      [
+       120,
+       410
+      ],
+      [
+       360,
+       250
+      ],
+      [
+       1800,
+       240
+      ]
+     ]
+    }
+   ],
+   "alert_events": []
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "alerts": [
+  {
+   "id": "wh_001",
+   "received_at": "2026-12-06T21:39:21.807Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "EndpointErrorRateHigh",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "service_name": "ad",
+       "severity": "warning",
+       "span_name": "oteldemo.AdService/GetAds"
+      },
+      "annotations": {
+       "description": "Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).",
+       "summary": "Error rate on ad oteldemo.AdService/GetAds is 8%"
+      },
+      "startsAt": "2026-12-06T21:38:50Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-endpoint-error-rate/view?orgId=1",
+      "fingerprint": "f7c7b2b31285c91b",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-endpoint-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dad&matcher=severity%3Dwarning&matcher=span_name%3Doteldemo.AdService%2FGetAds&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-endpoint-error-rate",
+      "values": {
+       "A": 7.999999999999999,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={service_name=ad, span_name=oteldemo.AdService/GetAds} type='query' value=7.999999999999999 ], [ var='C' labels={service_name=ad, span_name=oteldemo.AdService/GetAds} type='threshold' value=1 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "EndpointErrorRateHigh",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "ad"
+    },
+    "commonLabels": {
+     "alertname": "EndpointErrorRateHigh",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "ad",
+     "severity": "warning",
+     "span_name": "oteldemo.AdService/GetAds"
+    },
+    "commonAnnotations": {
+     "description": "Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).",
+     "summary": "Error rate on ad oteldemo.AdService/GetAds is 8%"
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"EndpointErrorRateHigh\", grafana_folder=\"OnCallTriage\", service_name=\"ad\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[FIRING:1] EndpointErrorRateHigh OnCallTriage ad (demo warning oteldemo.AdService/GetAds)",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: A=7.999999999999999, C=1\nLabels:\n - alertname = EndpointErrorRateHigh\n - env = demo\n - grafana_folder = OnCallTriage\n - service_name = ad\n - severity = warning\n - span_name = oteldemo.AdService/GetAds\nAnnotations:\n - description = Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).\n - summary = Error rate on ad oteldemo.AdService/GetAds is 8%\nSource: http://localhost/grafana/alerting/grafana/oncall-endpoint-error-rate/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-endpoint-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dad&matcher=severity%3Dwarning&matcher=span_name%3Doteldemo.AdService%2FGetAds&orgId=1\n"
+   }
+  },
+  {
+   "id": "wh_002",
+   "received_at": "2026-12-06T21:39:21.814Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "EndpointErrorRateHigh",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "service_name": "frontend",
+       "severity": "warning",
+       "span_name": "GET /api/data"
+      },
+      "annotations": {
+       "description": "Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).",
+       "summary": "Error rate on frontend GET /api/data is 8%"
+      },
+      "startsAt": "2026-12-06T21:38:50Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-endpoint-error-rate/view?orgId=1",
+      "fingerprint": "e003ca8bef3d8d4c",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-endpoint-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dfrontend&matcher=severity%3Dwarning&matcher=span_name%3DGET+%2Fapi%2Fdata&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-endpoint-error-rate",
+      "values": {
+       "A": 7.999999999999999,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={service_name=frontend, span_name=GET /api/data} type='query' value=7.999999999999999 ], [ var='C' labels={service_name=frontend, span_name=GET /api/data} type='threshold' value=1 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "EndpointErrorRateHigh",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "frontend"
+    },
+    "commonLabels": {
+     "alertname": "EndpointErrorRateHigh",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "frontend",
+     "severity": "warning",
+     "span_name": "GET /api/data"
+    },
+    "commonAnnotations": {
+     "description": "Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).",
+     "summary": "Error rate on frontend GET /api/data is 8%"
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"EndpointErrorRateHigh\", grafana_folder=\"OnCallTriage\", service_name=\"frontend\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[FIRING:1] EndpointErrorRateHigh OnCallTriage frontend (demo warning GET /api/data)",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: A=7.999999999999999, C=1\nLabels:\n - alertname = EndpointErrorRateHigh\n - env = demo\n - grafana_folder = OnCallTriage\n - service_name = frontend\n - severity = warning\n - span_name = GET /api/data\nAnnotations:\n - description = Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).\n - summary = Error rate on frontend GET /api/data is 8%\nSource: http://localhost/grafana/alerting/grafana/oncall-endpoint-error-rate/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-endpoint-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dfrontend&matcher=severity%3Dwarning&matcher=span_name%3DGET+%2Fapi%2Fdata&orgId=1\n"
+   }
+  },
+  {
+   "id": "wh_003",
+   "received_at": "2026-12-06T21:39:23.434Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "ServiceErrorRateHigh",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "service_name": "ad",
+       "severity": "critical"
+      },
+      "annotations": {
+       "description": "Server/consumer span error ratio above 5% over the last 2 minutes.",
+       "summary": "Error rate on ad is 6.452%"
+      },
+      "startsAt": "2026-12-06T21:38:50Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-svc-error-rate/view?orgId=1",
+      "fingerprint": "507f80427d6371f1",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-svc-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dad&matcher=severity%3Dcritical&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-svc-error-rate",
+      "values": {
+       "A": 6.451612903225806,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={service_name=ad} type='query' value=6.451612903225806 ], [ var='C' labels={service_name=ad} type='threshold' value=1 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "ServiceErrorRateHigh",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "ad"
+    },
+    "commonLabels": {
+     "alertname": "ServiceErrorRateHigh",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "ad",
+     "severity": "critical"
+    },
+    "commonAnnotations": {
+     "description": "Server/consumer span error ratio above 5% over the last 2 minutes.",
+     "summary": "Error rate on ad is 6.452%"
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"ServiceErrorRateHigh\", grafana_folder=\"OnCallTriage\", service_name=\"ad\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[FIRING:1] ServiceErrorRateHigh OnCallTriage ad (demo critical)",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: A=6.451612903225806, C=1\nLabels:\n - alertname = ServiceErrorRateHigh\n - env = demo\n - grafana_folder = OnCallTriage\n - service_name = ad\n - severity = critical\nAnnotations:\n - description = Server/consumer span error ratio above 5% over the last 2 minutes.\n - summary = Error rate on ad is 6.452%\nSource: http://localhost/grafana/alerting/grafana/oncall-svc-error-rate/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-svc-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dad&matcher=severity%3Dcritical&orgId=1\n"
+   }
+  }
+ ]
+}

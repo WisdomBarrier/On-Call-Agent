@@ -1,0 +1,217 @@
+{
+ "alerts": [
+  {
+   "id": "alr_0615",
+   "received_at": "2026-11-27T01:30:10Z",
+   "source": "prometheus",
+   "payload": {
+    "receiver": "oncall-triage",
+    "status": "firing",
+    "version": "4",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "HostCPUHigh",
+       "instance": "scan-worker-1:9100",
+       "service": "scan-worker",
+       "region": "eu-west-1"
+      },
+      "annotations": {
+       "summary": "cpu_percent on scan-worker is 92 (threshold 90)"
+      },
+      "startsAt": "2026-11-27T01:25:10Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "fingerprint": "alr_0615",
+      "values": {
+       "A": 92
+      },
+      "for": "5m"
+     }
+    ],
+    "commonLabels": {
+     "alertname": "HostCPUHigh",
+     "instance": "scan-worker-1:9100",
+     "service": "scan-worker",
+     "region": "eu-west-1"
+    }
+   }
+  },
+  {
+   "id": "alr_0611",
+   "received_at": "2026-11-27T01:41:30Z",
+   "source": "prometheus",
+   "payload": {
+    "receiver": "oncall-triage",
+    "status": "firing",
+    "version": "4",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "PostgresConnectionsExhausted",
+       "severity": "critical",
+       "service": "postgres-main",
+       "region": "us-east-1",
+       "instance": "postgres-main-0"
+      },
+      "annotations": {
+       "summary": "active_connections on postgres-main is 96 (threshold 85)"
+      },
+      "startsAt": "2026-11-27T01:39:30Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "fingerprint": "alr_0611",
+      "values": {
+       "A": 96
+      },
+      "for": "2m"
+     }
+    ],
+    "commonLabels": {
+     "alertname": "PostgresConnectionsExhausted",
+     "severity": "critical",
+     "service": "postgres-main",
+     "region": "us-east-1",
+     "instance": "postgres-main-0"
+    }
+   }
+  },
+  {
+   "id": "alr_0612",
+   "received_at": "2026-11-27T01:42:00Z",
+   "source": "prometheus",
+   "payload": {
+    "receiver": "oncall-triage",
+    "status": "firing",
+    "version": "4",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "PostgresHighLockWait",
+       "severity": "critical",
+       "service": "postgres-main",
+       "region": "us-east-1",
+       "instance": "postgres-main-0"
+      },
+      "annotations": {
+       "summary": "lock_wait_sessions on postgres-main is 70 (threshold 10)"
+      },
+      "startsAt": "2026-11-27T01:40:00Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "fingerprint": "alr_0612",
+      "values": {
+       "A": 70
+      },
+      "for": "2m"
+     }
+    ],
+    "commonLabels": {
+     "alertname": "PostgresHighLockWait",
+     "severity": "critical",
+     "service": "postgres-main",
+     "region": "us-east-1",
+     "instance": "postgres-main-0"
+    }
+   }
+  },
+  {
+   "id": "alr_0613",
+   "received_at": "2026-11-27T01:43:10Z",
+   "source": "datadog",
+   "payload": {
+    "id": "alr_0613",
+    "alert_id": 88410511,
+    "alert_transition": "Triggered",
+    "title": "[Triggered] error_rate_percent above 5.0 on assets-api",
+    "body": "error_rate_percent on assets-api is 68.4 (threshold 5.0)",
+    "date": 1795743790,
+    "tags": [
+     "env:prod",
+     "service:assets-api",
+     "region:us-east-1"
+    ],
+    "evaluation_window": "3m",
+    "value": 68.4,
+    "threshold": 5.0
+   }
+  },
+  {
+   "id": "alr_0614",
+   "received_at": "2026-11-27T01:43:40Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "GatewayP95High",
+       "severity": "critical",
+       "service": "api-gateway",
+       "region": "us-east-1",
+       "instance": "gw-use1-a"
+      },
+      "annotations": {
+       "summary": "latency_p95_ms on api-gateway is 5600 (threshold 500)"
+      },
+      "startsAt": "2026-11-27T01:40:40Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "fingerprint": "alr_0614",
+      "values": {
+       "A": 5600
+      },
+      "for": "3m"
+     }
+    ],
+    "commonLabels": {
+     "alertname": "GatewayP95High",
+     "severity": "critical",
+     "service": "api-gateway",
+     "region": "us-east-1",
+     "instance": "gw-use1-a"
+    }
+   }
+  },
+  {
+   "id": "alr_0616",
+   "received_at": "2026-11-27T01:50:00Z",
+   "source": "prometheus",
+   "payload": {
+    "receiver": "oncall-triage",
+    "status": "firing",
+    "version": "4",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "DiskUsageHigh",
+       "mountpoint": "/var/lib/loki",
+       "service": "log-host",
+       "region": "us-east-1",
+       "instance": "log-host-2"
+      },
+      "annotations": {
+       "summary": "disk_used_percent on log-host is 84 (threshold 80)"
+      },
+      "startsAt": "2026-11-27T01:35:00Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "fingerprint": "alr_0616",
+      "values": {
+       "A": 84
+      },
+      "for": "15m"
+     }
+    ],
+    "commonLabels": {
+     "alertname": "DiskUsageHigh",
+     "mountpoint": "/var/lib/loki",
+     "service": "log-host",
+     "region": "us-east-1",
+     "instance": "log-host-2"
+    }
+   }
+  }
+ ]
+}

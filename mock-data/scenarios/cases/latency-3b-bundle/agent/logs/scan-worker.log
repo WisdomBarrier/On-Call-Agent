@@ -1,0 +1,1646 @@
+Nov 22 23:00:08 scan-worker-1 scanworker[1874]: INFO job=scan_85245 tenant=cust_nordbank assets=162 duration=17.9s
+Nov 22 23:00:13 scan-worker-2 scanworker[1874]: INFO job=scan_81501 tenant=cust_nordbank assets=564 duration=23.4s
+Nov 22 23:00:48 scan-worker-2 scanworker[1874]: INFO job=scan_89871 tenant=cust_kestrel-media assets=460 duration=27.6s
+Nov 22 23:01:03 scan-worker-2 scanworker[1874]: INFO job=scan_84803 tenant=cust_nordbank assets=897 duration=56.1s
+Nov 22 23:02:16 scan-worker-1 scanworker[1874]: INFO job=scan_96571 tenant=cust_medix-health assets=442 duration=13.8s
+Nov 22 23:03:25 scan-worker-3 scanworker[2211]: INFO job=scan_86827 tenant=cust_tel-retail assets=486 duration=29.1s
+Nov 22 23:03:35 scan-worker-1 scanworker[1874]: INFO job=scan_90418 tenant=cust_tel-retail assets=842 duration=45.0s
+Nov 22 23:04:17 scan-worker-3 scanworker[2211]: INFO job=scan_89288 tenant=cust_harbor-edu assets=775 duration=28.0s
+Nov 22 23:04:18 scan-worker-2 scanworker[1874]: INFO job=scan_95933 tenant=cust_acme-logistics assets=394 duration=29.1s
+Nov 22 23:04:21 scan-worker-3 scanworker[2211]: INFO job=scan_95696 tenant=cust_tel-retail assets=324 duration=50.9s
+Nov 22 23:04:31 scan-worker-3 scanworker[2211]: INFO job=scan_85387 tenant=cust_nordbank assets=442 duration=8.2s
+Nov 22 23:04:44 scan-worker-3 scanworker[2211]: INFO job=scan_88617 tenant=cust_nordbank assets=121 duration=56.0s
+Nov 22 23:05:28 scan-worker-2 scanworker[1874]: INFO job=scan_93039 tenant=cust_harbor-edu assets=602 duration=18.5s
+Nov 22 23:05:31 scan-worker-2 scanworker[1874]: INFO job=scan_86029 tenant=cust_acme-logistics assets=454 duration=9.7s
+Nov 22 23:05:32 scan-worker-2 scanworker[1874]: INFO job=scan_91032 tenant=cust_pinecrest-gov assets=732 duration=16.7s
+Nov 22 23:06:45 scan-worker-1 scanworker[1874]: INFO job=scan_92226 tenant=cust_nordbank assets=754 duration=27.6s
+Nov 22 23:06:49 scan-worker-3 scanworker[2211]: INFO job=scan_84157 tenant=cust_tel-retail assets=298 duration=58.4s
+Nov 22 23:06:50 scan-worker-3 scanworker[2211]: INFO job=scan_94833 tenant=cust_bluefin-ins assets=115 duration=24.5s
+Nov 22 23:07:29 scan-worker-2 scanworker[1874]: INFO job=scan_95157 tenant=cust_harbor-edu assets=643 duration=34.2s
+Nov 22 23:07:35 scan-worker-3 scanworker[2211]: INFO job=scan_85835 tenant=cust_tel-retail assets=344 duration=51.3s
+Nov 22 23:07:45 scan-worker-3 scanworker[2211]: INFO job=scan_98438 tenant=cust_orbit-energy assets=619 duration=45.4s
+Nov 22 23:07:45 scan-worker-3 scanworker[2211]: INFO job=scan_98438 tenant=cust_orbit-energy assets=619 duration=45.4s
+Nov 22 23:07:46 scan-worker-3 scanworker[2211]: INFO job=scan_87894 tenant=cust_orbit-energy assets=481 duration=15.5s
+Nov 22 23:08:06 scan-worker-2 scanworker[1874]: INFO job=scan_82496 tenant=cust_harbor-edu assets=280 duration=56.1s
+Nov 22 23:08:19 scan-worker-1 scanworker[1874]: INFO job=scan_95873 tenant=cust_bluefin-ins assets=180 duration=41.7s
+Nov 22 23:10:49 scan-worker-1 scanworker[1874]: INFO job=scan_80090 tenant=cust_medix-health assets=398 duration=50.6s
+Nov 22 23:10:50 scan-worker-1 scanworker[1874]: INFO job=scan_91889 tenant=cust_tel-retail assets=558 duration=23.3s
+Nov 22 23:11:12 scan-worker-3 scanworker[2211]: INFO job=scan_80760 tenant=cust_orbit-energy assets=731 duration=15.2s
+Nov 22 23:11:36 scan-worker-1 scanworker[1874]: INFO job=scan_87417 tenant=cust_orbit-energy assets=852 duration=44.7s
+Nov 22 23:11:41 scan-worker-2 scanworker[1874]: INFO job=scan_94654 tenant=cust_bluefin-ins assets=591 duration=59.6s
+Nov 22 23:12:19 scan-worker-1 scanworker[1874]: INFO job=scan_80134 tenant=cust_tel-retail assets=890 duration=6.4s
+Nov 22 23:12:23 scan-worker-3 scanworker[2211]: INFO job=scan_82201 tenant=cust_bluefin-ins assets=670 duration=19.3s
+Nov 22 23:12:52 scan-worker-2 scanworker[1874]: INFO job=scan_92000 tenant=cust_acme-logistics assets=854 duration=34.2s
+Nov 22 23:12:53 scan-worker-1 scanworker[1874]: INFO job=scan_86434 tenant=cust_tel-retail assets=52 duration=58.8s
+Nov 22 23:13:00 scan-worker-3 scanworker[2211]: INFO job=scan_93744 tenant=cust_medix-health assets=590 duration=39.2s
+Nov 22 23:13:11 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=176 cpu=97%
+Nov 22 23:13:12 scan-worker-3 scanworker[2211]: INFO job=scan_91446 tenant=cust_tel-retail assets=521 duration=51.8s
+Nov 22 23:13:18 scan-worker-2 scanworker[1874]: INFO job=scan_96714 tenant=cust_nordbank assets=220 duration=34.9s
+Nov 22 23:13:37 scan-worker-2 scanworker[1874]: INFO job=scan_84184 tenant=cust_kestrel-media assets=60 duration=53.7s
+Nov 22 23:14:27 scan-worker-3 scanworker[2211]: INFO job=scan_96425 tenant=cust_nordbank assets=633 duration=23.9s
+Nov 22 23:14:50 scan-worker-3 scanworker[2211]: INFO job=scan_95861 tenant=cust_tel-retail assets=548 duration=4.1s
+Nov 22 23:15:31 scan-worker-2 scanworker[1874]: INFO job=scan_81621 tenant=cust_bluefin-ins assets=55 duration=36.0s
+Nov 22 23:15:35 scan-worker-2 scanworker[1874]: INFO job=scan_91950 tenant=cust_acme-logistics assets=536 duration=54.9s
+Nov 22 23:15:43 scan-worker-3 scanworker[2211]: INFO job=scan_99717 tenant=cust_tel-retail assets=207 duration=38.3s
+Nov 22 23:15:58 scan-worker-3 scanworker[2211]: INFO job=scan_87962 tenant=cust_pinecrest-gov assets=695 duration=15.9s
+Nov 22 23:16:10 scan-worker-2 scanworker[1874]: INFO job=scan_99381 tenant=cust_medix-health assets=455 duration=13.5s
+Nov 22 23:16:42 scan-worker-1 scanworker[1874]: INFO job=scan_87656 tenant=cust_tel-retail assets=348 duration=34.9s
+Nov 22 23:16:44 scan-worker-1 scanworker[1874]: INFO job=scan_92282 tenant=cust_orbit-energy assets=652 duration=17.1s
+Nov 22 23:16:51 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=174 cpu=96%
+Nov 22 23:17:03 scan-worker-2 scanworker[1874]: INFO job=scan_81317 tenant=cust_tel-retail assets=363 duration=52.4s
+Nov 22 23:17:18 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=202 cpu=87%
+Nov 22 23:17:24 scan-worker-3 scanworker[2211]: INFO job=scan_96202 tenant=cust_acme-logistics assets=389 duration=55.1s
+Nov 22 23:17:26 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=205 cpu=95%
+Nov 22 23:17:58 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=214 cpu=97%
+Nov 22 23:18:10 scan-worker-2 scanworker[1874]: INFO job=scan_85474 tenant=cust_medix-health assets=329 duration=9.3s
+Nov 22 23:18:32 scan-worker-1 scanworker[1874]: INFO job=scan_81814 tenant=cust_medix-health assets=752 duration=17.2s
+Nov 22 23:18:51 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=123 cpu=95%
+Nov 22 23:18:55 scan-worker-3 scanworker[2211]: INFO job=scan_96350 tenant=cust_tel-retail assets=387 duration=36.5s
+Nov 22 23:19:21 scan-worker-3 scanworker[2211]: INFO job=scan_84426 tenant=cust_medix-health assets=462 duration=20.5s
+Nov 22 23:19:23 scan-worker-2 scanworker[1874]: INFO job=scan_90686 tenant=cust_orbit-energy assets=365 duration=23.9s
+Nov 22 23:19:26 scan-worker-1 scanworker[1874]: INFO job=scan_80495 tenant=cust_medix-health assets=400 duration=14.4s
+Nov 22 23:19:28 scan-worker-2 scanworker[1874]: INFO job=scan_83148 tenant=cust_kestrel-media assets=805 duration=13.7s
+Nov 22 23:19:31 scan-worker-3 scanworker[2211]: INFO job=scan_91689 tenant=cust_kestrel-media assets=575 duration=19.5s
+Nov 22 23:19:48 scan-worker-2 scanworker[1874]: INFO job=scan_86694 tenant=cust_harbor-edu assets=767 duration=43.5s
+Nov 22 23:20:04 scan-worker-3 scanworker[2211]: INFO job=scan_97105 tenant=cust_medix-health assets=59 duration=30.2s
+Nov 22 23:20:57 scan-worker-3 scanworker[2211]: INFO job=scan_99809 tenant=cust_medix-health assets=112 duration=41.1s
+Nov 22 23:20:58 scan-worker-2 scanworker[1874]: INFO job=scan_83440 tenant=cust_bluefin-ins assets=589 duration=7.4s
+Nov 22 23:21:10 scan-worker-3 scanworker[2211]: INFO job=scan_81729 tenant=cust_medix-health assets=737 duration=39.5s
+Nov 22 23:21:22 scan-worker-2 scanworker[1874]: INFO job=scan_91137 tenant=cust_nordbank assets=356 duration=5.6s
+Nov 22 23:21:22 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=207 cpu=90%
+Nov 22 23:21:32 scan-worker-1 scanworker[1874]: INFO job=scan_84143 tenant=cust_orbit-energy assets=279 duration=19.3s
+Nov 22 23:21:45 scan-worker-3 scanworker[2211]: INFO job=scan_96024 tenant=cust_tel-retail assets=865 duration=35.2s
+Nov 22 23:21:52 scan-worker-2 scanworker[1874]: INFO job=scan_96156 tenant=cust_medix-health assets=352 duration=27.8s
+Nov 22 23:22:07 scan-worker-1 scanworker[1874]: INFO job=scan_90955 tenant=cust_bluefin-ins assets=116 duration=40.7s
+Nov 22 23:22:45 scan-worker-2 scanworker[1874]: INFO job=scan_89245 tenant=cust_pinecrest-gov assets=570 duration=9.6s
+Nov 22 23:23:25 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=201 cpu=93%
+Nov 22 23:23:26 scan-worker-2 scanworker[1874]: INFO job=scan_94415 tenant=cust_medix-health assets=162 duration=48.5s
+Nov 22 23:23:44 scan-worker-1 scanworker[1874]: INFO job=scan_95246 tenant=cust_acme-logistics assets=749 duration=40.1s
+Nov 22 23:23:58 scan-worker-3 scanworker[2211]: INFO job=scan_90442 tenant=cust_medix-health assets=191 duration=27.0s
+Nov 22 23:24:00 scan-worker-2 scanworker[1874]: INFO job=scan_83309 tenant=cust_medix-health assets=778 duration=48.8s
+Nov 22 23:24:01 scan-worker-3 scanworker[2211]: INFO job=scan_82557 tenant=cust_tel-retail assets=73 duration=39.9s
+Nov 22 23:24:09 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=108 cpu=95%
+Nov 22 23:25:35 scan-worker-2 scanworker[1874]: INFO job=scan_95856 tenant=cust_nordbank assets=680 duration=53.9s
+Nov 22 23:26:34 scan-worker-2 scanworker[1874]: INFO job=scan_88355 tenant=cust_medix-health assets=710 duration=59.0s
+Nov 22 23:26:55 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=146 cpu=86%
+Nov 22 23:27:37 scan-worker-1 scanworker[1874]: INFO job=scan_98821 tenant=cust_acme-logistics assets=418 duration=11.2s
+Nov 22 23:27:47 scan-worker-2 scanworker[1874]: INFO job=scan_94660 tenant=cust_medix-health assets=503 duration=36.6s
+Nov 22 23:27:54 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=166 cpu=94%
+Nov 22 23:27:56 scan-worker-2 scanworker[1874]: INFO job=scan_88580 tenant=cust_orbit-energy assets=648 duration=23.8s
+Nov 22 23:27:57 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=195 cpu=91%
+Nov 22 23:28:52 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=148 cpu=87%
+Nov 22 23:29:06 scan-worker-2 scanworker[1874]: INFO job=scan_99585 tenant=cust_acme-logistics assets=433 duration=6.8s
+Nov 22 23:29:32 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=151 cpu=86%
+Nov 22 23:30:22 scan-worker-3 scanworker[2211]: INFO job=scan_80615 tenant=cust_bluefin-ins assets=325 duration=36.3s
+Nov 22 23:30:33 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=111 cpu=91%
+Nov 22 23:30:34 scan-worker-2 scanworker[1874]: INFO job=scan_89674 tenant=cust_harbor-edu assets=672 duration=47.4s
+Nov 22 23:30:38 scan-worker-3 scanworker[2211]: INFO job=scan_95502 tenant=cust_nordbank assets=288 duration=6.7s
+Nov 22 23:31:38 scan-worker-3 scanworker[2211]: INFO job=scan_94626 tenant=cust_nordbank assets=784 duration=5.9s
+Nov 22 23:32:29 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=132 cpu=90%
+Nov 22 23:32:43 scan-worker-1 scanworker[1874]: INFO job=scan_89173 tenant=cust_nordbank assets=237 duration=22.9s
+Nov 22 23:33:36 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=140 cpu=94%
+Nov 22 23:34:03 scan-worker-1 scanworker[1874]: INFO job=scan_93718 tenant=cust_nordbank assets=506 duration=47.6s
+Nov 22 23:34:05 scan-worker-2 scanworker[1874]: INFO job=scan_94221 tenant=cust_kestrel-media assets=217 duration=16.9s
+Nov 22 23:34:11 scan-worker-2 scanworker[1874]: INFO job=scan_80533 tenant=cust_medix-health assets=373 duration=13.7s
+Nov 22 23:34:15 scan-worker-1 scanworker[1874]: INFO job=scan_96626 tenant=cust_acme-logistics assets=681 duration=40.2s
+Nov 22 23:34:16 scan-worker-2 scanworker[1874]: INFO job=scan_94569 tenant=cust_acme-logistics assets=247 duration=35.4s
+Nov 22 23:34:28 scan-worker-3 scanworker[2211]: INFO job=scan_95303 tenant=cust_tel-retail assets=177 duration=54.9s
+Nov 22 23:34:28 scan-worker-3 scanworker[2211]: INFO job=scan_99008 tenant=cust_medix-health assets=453 duration=39.5s
+Nov 22 23:34:28 scan-worker-1 scanworker[1874]: INFO job=scan_88971 tenant=cust_kestrel-media assets=450 duration=19.0s
+Nov 22 23:34:56 scan-worker-2 scanworker[1874]: INFO job=scan_92844 tenant=cust_medix-health assets=830 duration=54.4s
+Nov 22 23:35:01 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=154 cpu=90%
+Nov 22 23:35:03 scan-worker-3 scanworker[2211]: INFO job=scan_98042 tenant=cust_harbor-edu assets=715 duration=21.5s
+Nov 22 23:35:27 scan-worker-2 scanworker[1874]: INFO job=scan_95180 tenant=cust_bluefin-ins assets=822 duration=14.9s
+Nov 22 23:35:33 scan-worker-2 scanworker[1874]: INFO job=scan_91952 tenant=cust_acme-logistics assets=828 duration=21.1s
+Nov 22 23:36:03 scan-worker-2 scanworker[1874]: INFO job=scan_95827 tenant=cust_acme-logistics assets=255 duration=54.1s
+Nov 22 23:36:25 scan-worker-3 scanworker[2211]: INFO job=scan_88724 tenant=cust_acme-logistics assets=520 duration=35.9s
+Nov 22 23:36:51 scan-worker-2 scanworker[1874]: INFO job=scan_92732 tenant=cust_orbit-energy assets=857 duration=42.7s
+Nov 22 23:37:18 scan-worker-3 scanworker[2211]: INFO job=scan_80378 tenant=cust_harbor-edu assets=282 duration=58.5s
+Nov 22 23:37:40 scan-worker-3 scanworker[2211]: INFO job=scan_80101 tenant=cust_medix-health assets=105 duration=59.0s
+Nov 22 23:37:53 scan-worker-1 scanworker[1874]: INFO job=scan_90620 tenant=cust_harbor-edu assets=33 duration=9.4s
+Nov 22 23:37:59 scan-worker-3 scanworker[2211]: INFO job=scan_95036 tenant=cust_orbit-energy assets=771 duration=52.4s
+Nov 22 23:38:09 scan-worker-1 scanworker[1874]: INFO job=scan_84271 tenant=cust_acme-logistics assets=349 duration=45.3s
+Nov 22 23:38:27 scan-worker-3 scanworker[2211]: INFO job=scan_88237 tenant=cust_pinecrest-gov assets=799 duration=50.0s
+Nov 22 23:38:46 scan-worker-1 scanworker[1874]: INFO job=scan_90780 tenant=cust_medix-health assets=39 duration=24.8s
+Nov 22 23:38:47 scan-worker-3 scanworker[2211]: INFO job=scan_91976 tenant=cust_acme-logistics assets=245 duration=21.5s
+Nov 22 23:38:47 scan-worker-3 scanworker[2211]: INFO job=scan_91976 tenant=cust_acme-logistics assets=245 duration=21.5s
+Nov 22 23:38:50 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=187 cpu=87%
+Nov 22 23:38:54 scan-worker-3 scanworker[2211]: INFO job=scan_87710 tenant=cust_tel-retail assets=757 duration=48.0s
+Nov 22 23:39:04 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=218 cpu=95%
+Nov 22 23:39:07 scan-worker-1 scanworker[1874]: INFO job=scan_87519 tenant=cust_orbit-energy assets=855 duration=18.4s
+Nov 22 23:39:16 scan-worker-1 scanworker[1874]: INFO job=scan_98792 tenant=cust_tel-retail assets=678 duration=47.0s
+Nov 22 23:39:38 scan-worker-2 scanworker[1874]: INFO job=scan_95033 tenant=cust_medix-health assets=277 duration=41.7s
+Nov 22 23:39:41 scan-worker-2 scanworker[1874]: INFO job=scan_98934 tenant=cust_bluefin-ins assets=348 duration=17.9s
+Nov 22 23:39:50 scan-worker-2 scanworker[1874]: INFO job=scan_85397 tenant=cust_kestrel-media assets=365 duration=7.1s
+Nov 22 23:40:02 scan-worker-2 scanworker[1874]: INFO job=scan_89914 tenant=cust_orbit-energy assets=857 duration=49.4s
+Nov 22 23:40:03 scan-worker-2 scanworker[1874]: INFO job=scan_86233 tenant=cust_pinecrest-gov assets=226 duration=27.1s
+Nov 22 23:40:08 scan-worker-2 scanworker[1874]: INFO job=scan_90888 tenant=cust_bluefin-ins assets=655 duration=25.1s
+Nov 22 23:40:10 scan-worker-2 scanworker[1874]: INFO job=scan_93253 tenant=cust_acme-logistics assets=643 duration=5.3s
+Nov 22 23:40:32 scan-worker-2 scanworker[1874]: INFO job=scan_95310 tenant=cust_bluefin-ins assets=55 duration=32.5s
+Nov 22 23:41:20 scan-worker-1 scanworker[1874]: INFO job=scan_95628 tenant=cust_pinecrest-gov assets=433 duration=58.1s
+Nov 22 23:40:52 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=147 cpu=87%
+Nov 22 23:41:21 scan-worker-3 scanworker[2211]: INFO job=scan_82939 tenant=cust_nordbank assets=573 duration=28.8s
+Nov 22 23:41:25 scan-worker-3 scanworker[2211]: INFO job=scan_85450 tenant=cust_orbit-energy assets=164 duration=14.5s
+Nov 22 23:41:39 scan-worker-2 scanworker[1874]: INFO job=scan_99830 tenant=cust_tel-retail assets=690 duration=57.6s
+Nov 22 23:41:48 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=195 cpu=87%
+Nov 22 23:42:00 scan-worker-2 scanworker[1874]: INFO job=scan_88466 tenant=cust_medix-health assets=388 duration=5.9s
+Nov 22 23:42:00 scan-worker-2 scanworker[1874]: INFO job=scan_88466 tenant=cust_medix-health assets=388 duration=5.9s
+Nov 22 23:42:21 scan-worker-1 scanworker[1874]: INFO job=scan_98829 tenant=cust_acme-logistics assets=849 duration=6.9s
+Nov 22 23:42:22 scan-worker-2 scanworker[1874]: INFO job=scan_80576 tenant=cust_nordbank assets=792 duration=55.7s
+Nov 22 23:42:28 scan-worker-3 scanworker[2211]: INFO job=scan_95448 tenant=cust_medix-health assets=744 duration=27.5s
+Nov 22 23:43:50 scan-worker-1 scanworker[1874]: INFO job=scan_85897 tenant=cust_acme-logistics assets=477 duration=23.7s
+Nov 22 23:44:00 scan-worker-1 scanworker[1874]: INFO job=scan_99651 tenant=cust_tel-retail assets=209 duration=55.1s
+Nov 22 23:44:40 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=186 cpu=96%
+Nov 22 23:44:51 scan-worker-1 scanworker[1874]: INFO job=scan_89350 tenant=cust_tel-retail assets=201 duration=48.6s
+Nov 22 23:44:52 scan-worker-2 scanworker[1874]: INFO job=scan_87028 tenant=cust_nordbank assets=497 duration=14.2s
+Nov 22 23:44:54 scan-worker-3 scanworker[2211]: INFO job=scan_84989 tenant=cust_tel-retail assets=753 duration=58.7s
+Nov 22 23:45:21 scan-worker-1 scanworker[1874]: INFO job=scan_86216 tenant=cust_tel-retail assets=176 duration=22.1s
+Nov 22 23:45:26 scan-worker-2 scanworker[1874]: INFO job=scan_89762 tenant=cust_acme-logistics assets=151 duration=40.2s
+Nov 22 23:45:30 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=145 cpu=86%
+Nov 22 23:45:54 scan-worker-1 scanworker[1874]: INFO job=scan_97531 tenant=cust_pinecrest-gov assets=849 duration=5.9s
+Nov 22 23:46:26 scan-worker-3 scanworker[2211]: INFO job=scan_84067 tenant=cust_tel-retail assets=222 duration=42.7s
+Nov 22 23:46:36 scan-worker-3 scanworker[2211]: INFO job=scan_88523 tenant=cust_acme-logistics assets=264 duration=59.4s
+Nov 22 23:46:51 scan-worker-1 scanworker[1874]: INFO job=scan_95353 tenant=cust_acme-logistics assets=265 duration=44.5s
+Nov 22 23:46:54 scan-worker-1 scanworker[1874]: INFO job=scan_97999 tenant=cust_tel-retail assets=239 duration=35.7s
+Nov 22 23:47:20 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=213 cpu=95%
+Nov 22 23:47:20 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=188 cpu=95%
+Nov 22 23:47:29 scan-worker-3 scanworker[2211]: INFO job=scan_87806 tenant=cust_acme-logistics assets=186 duration=36.9s
+Nov 22 23:47:34 scan-worker-3 scanworker[2211]: INFO job=scan_93796 tenant=cust_bluefin-ins assets=643 duration=54.4s
+Nov 22 23:47:44 scan-worker-1 scanworker[1874]: INFO job=scan_80411 tenant=cust_harbor-edu assets=783 duration=27.4s
+Nov 22 23:48:02 scan-worker-1 scanworker[1874]: INFO job=scan_81272 tenant=cust_tel-retail assets=598 duration=26.3s
+Nov 22 23:48:02 scan-worker-3 scanworker[2211]: INFO job=scan_81591 tenant=cust_acme-logistics assets=753 duration=20.7s
+Nov 22 23:48:10 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=190 cpu=96%
+Nov 22 23:48:11 scan-worker-2 scanworker[1874]: INFO job=scan_93220 tenant=cust_medix-health assets=702 duration=25.6s
+Nov 22 23:49:09 scan-worker-3 scanworker[2211]: INFO job=scan_96298 tenant=cust_orbit-energy assets=822 duration=32.3s
+Nov 22 23:49:34 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=215 cpu=89%
+Nov 22 23:49:36 scan-worker-1 scanworker[1874]: INFO job=scan_92986 tenant=cust_tel-retail assets=337 duration=5.0s
+Nov 22 23:49:57 scan-worker-3 scanworker[2211]: INFO job=scan_90712 tenant=cust_nordbank assets=744 duration=18.6s
+Nov 22 23:50:12 scan-worker-2 scanworker[1874]: INFO job=scan_91937 tenant=cust_tel-retail assets=210 duration=34.3s
+Nov 22 23:50:13 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=186 cpu=89%
+Nov 22 23:50:14 scan-worker-1 scanworker[1874]: INFO job=scan_95178 tenant=cust_harbor-edu assets=287 duration=29.4s
+Nov 22 23:50:15 scan-worker-3 scanworker[2211]: INFO job=scan_97031 tenant=cust_nordbank assets=459 duration=43.3s
+Nov 22 23:50:21 scan-worker-2 scanworker[1874]: INFO job=scan_80550 tenant=cust_medix-health assets=197 duration=50.0s
+Nov 22 23:50:25 scan-worker-1 scanworker[1874]: INFO job=scan_99522 tenant=cust_nordbank assets=735 duration=24.2s
+Nov 22 23:50:30 scan-worker-3 scanworker[2211]: INFO job=scan_94309 tenant=cust_acme-logistics assets=833 duration=14.9s
+Nov 22 23:50:58 scan-worker-2 scanworker[1874]: INFO job=scan_81175 tenant=cust_orbit-energy assets=530 duration=48.8s
+Nov 22 23:51:12 scan-worker-2 scanworker[1874]: INFO job=scan_94867 tenant=cust_bluefin-ins assets=634 duration=38.2s
+Nov 22 23:51:21 scan-worker-1 scanworker[1874]: INFO job=scan_92906 tenant=cust_acme-logistics assets=814 duration=18.4s
+Nov 22 23:51:27 scan-worker-1 scanworker[1874]: INFO job=scan_87176 tenant=cust_pinecrest-gov assets=308 duration=11.2s
+Nov 22 23:51:28 scan-worker-1 scanworker[1874]: INFO job=scan_83915 tenant=cust_medix-health assets=607 duration=35.9s
+Nov 22 23:51:34 scan-worker-3 scanworker[2211]: INFO job=scan_80192 tenant=cust_nordbank assets=677 duration=46.3s
+Nov 22 23:51:42 scan-worker-1 scanworker[1874]: INFO job=scan_84295 tenant=cust_orbit-energy assets=351 duration=24.6s
+Nov 22 23:51:48 scan-worker-3 scanworker[2211]: INFO job=scan_86469 tenant=cust_medix-health assets=85 duration=51.3s
+Nov 22 23:51:59 scan-worker-3 scanworker[2211]: INFO job=scan_91880 tenant=cust_nordbank assets=415 duration=33.1s
+Nov 22 23:52:27 scan-worker-2 scanworker[1874]: INFO job=scan_85229 tenant=cust_pinecrest-gov assets=50 duration=36.9s
+Nov 22 23:53:49 scan-worker-1 scanworker[1874]: INFO job=scan_91097 tenant=cust_orbit-energy assets=824 duration=31.0s
+Nov 22 23:53:56 scan-worker-3 scanworker[2211]: INFO job=scan_83321 tenant=cust_orbit-energy assets=638 duration=57.3s
+Nov 22 23:53:58 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=107 cpu=87%
+Nov 22 23:54:10 scan-worker-3 scanworker[2211]: INFO job=scan_94100 tenant=cust_medix-health assets=154 duration=16.9s
+Nov 22 23:54:22 scan-worker-2 scanworker[1874]: INFO job=scan_81357 tenant=cust_nordbank assets=864 duration=21.8s
+Nov 22 23:54:27 scan-worker-1 scanworker[1874]: INFO job=scan_95958 tenant=cust_medix-health assets=483 duration=27.2s
+Nov 22 23:54:36 scan-worker-3 scanworker[2211]: INFO job=scan_84424 tenant=cust_tel-retail assets=209 duration=21.8s
+Nov 22 23:54:40 scan-worker-3 scanworker[2211]: INFO job=scan_84458 tenant=cust_acme-logistics assets=363 duration=19.9s
+Nov 22 23:54:43 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=110 cpu=93%
+Nov 22 23:55:02 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=108 cpu=88%
+Nov 22 23:55:18 scan-worker-1 scanworker[1874]: INFO job=scan_82567 tenant=cust_kestrel-media assets=24 duration=18.4s
+Nov 22 23:55:18 scan-worker-1 scanworker[1874]: INFO job=scan_88734 tenant=cust_bluefin-ins assets=269 duration=50.1s
+Nov 22 23:55:24 scan-worker-2 scanworker[1874]: INFO job=scan_82322 tenant=cust_acme-logistics assets=148 duration=54.8s
+Nov 22 23:55:24 scan-worker-1 scanworker[1874]: INFO job=scan_85115 tenant=cust_kestrel-media assets=630 duration=9.7s
+Nov 22 23:56:10 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=96 cpu=90%
+Nov 22 23:56:40 scan-worker-2 scanworker[1874]: INFO job=scan_85451 tenant=cust_nordbank assets=614 duration=32.1s
+Nov 22 23:57:59 scan-worker-3 scanworker[2211]: INFO job=scan_97979 tenant=cust_bluefin-ins assets=160 duration=5.5s
+Nov 22 23:58:15 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=146 cpu=88%
+Nov 22 23:58:16 scan-worker-1 scanworker[1874]: INFO job=scan_91804 tenant=cust_tel-retail assets=618 duration=5.9s
+Nov 22 23:58:22 scan-worker-2 scanworker[1874]: INFO job=scan_96369 tenant=cust_bluefin-ins assets=726 duration=32.3s
+Nov 22 23:58:50 scan-worker-3 scanworker[2211]: INFO job=scan_88329 tenant=cust_medix-health assets=431 duration=42.0s
+Nov 22 23:59:09 scan-worker-3 scanworker[2211]: INFO job=scan_84752 tenant=cust_acme-logistics assets=57 duration=14.9s
+Nov 22 23:59:12 scan-worker-3 scanworker[2211]: INFO job=scan_80293 tenant=cust_medix-health assets=842 duration=34.3s
+Nov 22 23:59:42 scan-worker-1 scanworker[1874]: INFO job=scan_90816 tenant=cust_tel-retail assets=46 duration=37.6s
+Nov 22 23:59:48 scan-worker-3 scanworker[2211]: INFO job=scan_97747 tenant=cust_nordbank assets=282 duration=42.0s
+Nov 22 23:59:50 scan-worker-3 scanworker[2211]: INFO job=scan_80280 tenant=cust_nordbank assets=722 duration=17.5s
+Nov 23 00:00:01 scan-worker-2 scanworker[1874]: INFO job=scan_84621 tenant=cust_tel-retail assets=260 duration=11.5s
+Nov 23 00:00:17 scan-worker-2 scanworker[1874]: INFO job=scan_96661 tenant=cust_nordbank assets=184 duration=48.2s
+Nov 23 00:00:39 scan-worker-2 scanworker[1874]: INFO job=scan_93596 tenant=cust_nordbank assets=304 duration=30.7s
+Nov 23 00:01:08 scan-worker-1 scanworker[1874]: INFO job=scan_81159 tenant=cust_medix-health assets=436 duration=45.1s
+Nov 23 00:02:07 scan-worker-2 scanworker[1874]: INFO job=scan_97273 tenant=cust_medix-health assets=795 duration=18.8s
+Nov 23 00:02:11 scan-worker-2 scanworker[1874]: INFO job=scan_98998 tenant=cust_tel-retail assets=853 duration=54.6s
+Nov 23 00:02:33 scan-worker-2 scanworker[1874]: INFO job=scan_82065 tenant=cust_harbor-edu assets=316 duration=32.7s
+Nov 23 00:02:44 scan-worker-1 scanworker[1874]: INFO job=scan_83270 tenant=cust_nordbank assets=614 duration=55.1s
+Nov 23 00:02:54 scan-worker-3 scanworker[2211]: INFO job=scan_86840 tenant=cust_harbor-edu assets=900 duration=40.8s
+Nov 23 00:03:45 scan-worker-1 scanworker[1874]: INFO job=scan_96212 tenant=cust_harbor-edu assets=140 duration=37.2s
+Nov 23 00:03:59 scan-worker-2 scanworker[1874]: INFO job=scan_81656 tenant=cust_medix-health assets=484 duration=26.6s
+Nov 23 00:04:30 scan-worker-3 scanworker[2211]: INFO job=scan_82870 tenant=cust_harbor-edu assets=132 duration=28.4s
+Nov 23 00:05:25 scan-worker-1 scanworker[1874]: INFO job=scan_98826 tenant=cust_medix-health assets=375 duration=54.6s
+Nov 23 00:05:45 scan-worker-1 scanworker[1874]: INFO job=scan_91310 tenant=cust_tel-retail assets=274 duration=39.8s
+Nov 23 00:05:50 scan-worker-2 scanworker[1874]: INFO job=scan_86601 tenant=cust_acme-logistics assets=818 duration=26.5s
+Nov 23 00:05:56 scan-worker-1 scanworker[1874]: INFO job=scan_96528 tenant=cust_nordbank assets=873 duration=55.0s
+Nov 23 00:05:59 scan-worker-2 scanworker[1874]: INFO job=scan_90537 tenant=cust_nordbank assets=181 duration=35.1s
+Nov 23 00:06:49 scan-worker-3 scanworker[2211]: INFO job=scan_91666 tenant=cust_medix-health assets=238 duration=49.7s
+Nov 23 00:07:14 scan-worker-1 scanworker[1874]: INFO job=scan_82263 tenant=cust_tel-retail assets=284 duration=19.3s
+Nov 23 00:07:21 scan-worker-1 scanworker[1874]: INFO job=scan_86176 tenant=cust_orbit-energy assets=263 duration=22.0s
+Nov 23 00:07:23 scan-worker-2 scanworker[1874]: INFO job=scan_97698 tenant=cust_nordbank assets=364 duration=17.2s
+Nov 23 00:08:15 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=201 cpu=87%
+Nov 23 00:09:13 scan-worker-1 scanworker[1874]: INFO job=scan_82074 tenant=cust_acme-logistics assets=122 duration=37.6s
+Nov 23 00:09:47 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=205 cpu=94%
+Nov 23 00:10:18 scan-worker-1 scanworker[1874]: INFO job=scan_98410 tenant=cust_nordbank assets=204 duration=26.8s
+Nov 23 00:10:25 scan-worker-1 scanworker[1874]: INFO job=scan_89793 tenant=cust_acme-logistics assets=161 duration=30.5s
+Nov 23 00:11:06 scan-worker-1 scanworker[1874]: INFO job=scan_99929 tenant=cust_pinecrest-gov assets=602 duration=39.7s
+Nov 23 00:11:33 scan-worker-3 scanworker[2211]: INFO job=scan_91001 tenant=cust_harbor-edu assets=64 duration=42.0s
+Nov 23 00:11:41 scan-worker-3 scanworker[2211]: INFO job=scan_88651 tenant=cust_medix-health assets=786 duration=50.5s
+Nov 23 00:11:49 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=142 cpu=86%
+Nov 23 00:12:31 scan-worker-3 scanworker[2211]: INFO job=scan_81750 tenant=cust_tel-retail assets=78 duration=44.5s
+Nov 23 00:13:05 scan-worker-3 scanworker[2211]: INFO job=scan_92684 tenant=cust_pinecrest-gov assets=899 duration=34.0s
+Nov 23 00:13:07 scan-worker-2 scanworker[1874]: INFO job=scan_83852 tenant=cust_harbor-edu assets=523 duration=57.1s
+Nov 23 00:13:12 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=174 cpu=96%
+Nov 23 00:13:32 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=134 cpu=91%
+Nov 23 00:13:40 scan-worker-1 scanworker[1874]: INFO job=scan_89271 tenant=cust_orbit-energy assets=798 duration=4.7s
+Nov 23 00:13:46 scan-worker-1 scanworker[1874]: INFO job=scan_85372 tenant=cust_acme-logistics assets=341 duration=46.1s
+Nov 23 00:13:59 scan-worker-1 scanworker[1874]: INFO job=scan_82403 tenant=cust_medix-health assets=687 duration=46.5s
+Nov 23 00:14:01 scan-worker-2 scanworker[1874]: INFO job=scan_84371 tenant=cust_tel-retail assets=468 duration=12.3s
+Nov 23 00:14:01 scan-worker-1 scanworker[1874]: INFO job=scan_83210 tenant=cust_kestrel-media assets=302 duration=56.4s
+Nov 23 00:14:06 scan-worker-2 scanworker[1874]: INFO job=scan_95382 tenant=cust_orbit-energy assets=350 duration=21.9s
+Nov 23 00:14:10 scan-worker-1 scanworker[1874]: INFO job=scan_93155 tenant=cust_orbit-energy assets=339 duration=7.6s
+Nov 23 00:14:14 scan-worker-3 scanworker[2211]: INFO job=scan_84976 tenant=cust_bluefin-ins assets=765 duration=7.0s
+Nov 23 00:14:48 scan-worker-1 scanworker[1874]: INFO job=scan_93902 tenant=cust_bluefin-ins assets=421 duration=57.6s
+Nov 23 00:14:59 scan-worker-1 scanworker[1874]: INFO job=scan_95283 tenant=cust_medix-health assets=653 duration=17.8s
+Nov 23 00:15:13 scan-worker-3 scanworker[2211]: INFO job=scan_86440 tenant=cust_medix-health assets=643 duration=22.8s
+Nov 23 00:15:31 scan-worker-3 scanworker[2211]: INFO job=scan_88720 tenant=cust_bluefin-ins assets=111 duration=21.2s
+Nov 23 00:15:38 scan-worker-3 scanworker[2211]: INFO job=scan_80619 tenant=cust_harbor-edu assets=382 duration=59.2s
+Nov 23 00:15:40 scan-worker-1 scanworker[1874]: INFO job=scan_90420 tenant=cust_kestrel-media assets=97 duration=24.3s
+Nov 23 00:15:20 scan-worker-3 scanworker[2211]: INFO job=scan_87792 tenant=cust_nordbank assets=647 duration=4.1s
+Nov 23 00:15:48 scan-worker-2 scanworker[1874]: INFO job=scan_80565 tenant=cust_pinecrest-gov assets=238 duration=35.7s
+Nov 23 00:16:13 scan-worker-2 scanworker[1874]: INFO job=scan_97528 tenant=cust_tel-retail assets=158 duration=55.0s
+Nov 23 00:16:19 scan-worker-1 scanworker[1874]: INFO job=scan_93739 tenant=cust_tel-retail assets=409 duration=59.5s
+Nov 23 00:16:32 scan-worker-3 scanworker[2211]: INFO job=scan_91639 tenant=cust_acme-logistics assets=211 duration=7.8s
+Nov 23 00:16:37 scan-worker-2 scanworker[1874]: INFO job=scan_88547 tenant=cust_acme-logistics assets=469 duration=10.7s
+Nov 23 00:17:03 scan-worker-1 scanworker[1874]: INFO job=scan_90570 tenant=cust_medix-health assets=591 duration=47.0s
+Nov 23 00:17:36 scan-worker-2 scanworker[1874]: INFO job=scan_93170 tenant=cust_nordbank assets=761 duration=31.8s
+Nov 23 00:16:34 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=118 cpu=89%
+Nov 23 00:17:38 scan-worker-3 scanworker[2211]: INFO job=scan_80370 tenant=cust_medix-health assets=711 duration=18.3s
+Nov 23 00:17:41 scan-worker-2 scanworker[1874]: INFO job=scan_99747 tenant=cust_tel-retail assets=325 duration=28.8s
+Nov 23 00:18:05 scan-worker-1 scanworker[1874]: INFO job=scan_80427 tenant=cust_orbit-energy assets=495 duration=42.0s
+Nov 23 00:18:32 scan-worker-1 scanworker[1874]: INFO job=scan_98808 tenant=cust_harbor-edu assets=117 duration=19.0s
+Nov 23 00:18:40 scan-worker-2 scanworker[1874]: INFO job=scan_87469 tenant=cust_harbor-edu assets=367 duration=6.0s
+Nov 23 00:18:44 scan-worker-1 scanworker[1874]: INFO job=scan_80465 tenant=cust_acme-logistics assets=650 duration=42.2s
+Nov 23 00:19:17 scan-worker-3 scanworker[2211]: INFO job=scan_89118 tenant=cust_kestrel-media assets=385 duration=9.3s
+Nov 23 00:19:41 scan-worker-3 scanworker[2211]: INFO job=scan_85009 tenant=cust_nordbank assets=353 duration=27.9s
+Nov 23 00:20:22 scan-worker-1 scanworker[1874]: INFO job=scan_89622 tenant=cust_bluefin-ins assets=265 duration=25.6s
+Nov 23 00:20:30 scan-worker-2 scanworker[1874]: INFO job=scan_84419 tenant=cust_acme-logistics assets=887 duration=39.2s
+Nov 23 00:20:32 scan-worker-2 scanworker[1874]: INFO job=scan_92287 tenant=cust_medix-health assets=126 duration=37.4s
+Nov 23 00:20:51 scan-worker-2 scanworker[1874]: INFO job=scan_93859 tenant=cust_bluefin-ins assets=883 duration=15.3s
+Nov 23 00:20:58 scan-worker-3 scanworker[2211]: INFO job=scan_90106 tenant=cust_tel-retail assets=642 duration=27.5s
+Nov 23 00:21:17 scan-worker-2 scanworker[1874]: INFO job=scan_82438 tenant=cust_pinecrest-gov assets=713 duration=15.5s
+Nov 23 00:21:44 scan-worker-3 scanworker[2211]: INFO job=scan_87371 tenant=cust_orbit-energy assets=306 duration=23.1s
+Nov 23 00:22:12 scan-worker-3 scanworker[2211]: INFO job=scan_95680 tenant=cust_bluefin-ins assets=360 duration=24.8s
+Nov 23 00:23:14 scan-worker-2 scanworker[1874]: INFO job=scan_97150 tenant=cust_harbor-edu assets=408 duration=39.1s
+Nov 23 00:23:14 scan-worker-2 scanworker[1874]: INFO job=scan_97150 tenant=cust_harbor-edu assets=408 duration=39.1s
+Nov 23 00:23:25 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=208 cpu=97%
+Nov 23 00:23:26 scan-worker-2 scanworker[1874]: INFO job=scan_82672 tenant=cust_nordbank assets=776 duration=41.5s
+Nov 23 00:23:26 scan-worker-2 scanworker[1874]: INFO job=scan_90121 tenant=cust_pinecrest-gov assets=743 duration=27.1s
+Nov 23 00:23:29 scan-worker-3 scanworker[2211]: INFO job=scan_83562 tenant=cust_acme-logistics assets=504 duration=32.1s
+Nov 23 00:23:56 scan-worker-2 scanworker[1874]: INFO job=scan_97303 tenant=cust_bluefin-ins assets=73 duration=46.9s
+Nov 23 00:24:22 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=113 cpu=86%
+Nov 23 00:24:44 scan-worker-3 scanworker[2211]: INFO job=scan_96831 tenant=cust_orbit-energy assets=242 duration=30.5s
+Nov 23 00:24:53 scan-worker-3 scanworker[2211]: INFO job=scan_94452 tenant=cust_medix-health assets=559 duration=8.7s
+Nov 23 00:25:04 scan-worker-1 scanworker[1874]: INFO job=scan_89924 tenant=cust_tel-retail assets=431 duration=8.2s
+Nov 23 00:25:52 scan-worker-1 scanworker[1874]: INFO job=scan_82968 tenant=cust_orbit-energy assets=349 duration=37.9s
+Nov 23 00:26:02 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=167 cpu=87%
+Nov 23 00:26:03 scan-worker-2 scanworker[1874]: INFO job=scan_89093 tenant=cust_medix-health assets=296 duration=21.7s
+Nov 23 00:26:54 scan-worker-2 scanworker[1874]: INFO job=scan_96982 tenant=cust_acme-logistics assets=382 duration=9.2s
+Nov 23 00:26:55 scan-worker-3 scanworker[2211]: INFO job=scan_88141 tenant=cust_acme-logistics assets=127 duration=28.7s
+Nov 23 00:27:11 scan-worker-3 scanworker[2211]: INFO job=scan_84341 tenant=cust_nordbank assets=233 duration=49.0s
+Nov 23 00:27:14 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=90 cpu=96%
+Nov 23 00:27:26 scan-worker-2 scanworker[1874]: INFO job=scan_88628 tenant=cust_nordbank assets=91 duration=26.9s
+Nov 23 00:27:35 scan-worker-1 scanworker[1874]: INFO job=scan_84744 tenant=cust_acme-logistics assets=832 duration=5.7s
+Nov 23 00:28:27 scan-worker-1 scanworker[1874]: INFO job=scan_91039 tenant=cust_harbor-edu assets=734 duration=39.8s
+Nov 23 00:28:43 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=135 cpu=93%
+Nov 23 00:29:21 scan-worker-2 scanworker[1874]: INFO job=scan_83651 tenant=cust_tel-retail assets=812 duration=24.2s
+Nov 23 00:29:53 scan-worker-1 scanworker[1874]: INFO job=scan_86730 tenant=cust_orbit-energy assets=484 duration=31.1s
+Nov 23 00:30:15 scan-worker-2 scanworker[1874]: INFO job=scan_95580 tenant=cust_tel-retail assets=195 duration=30.4s
+Nov 23 00:30:19 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=184 cpu=91%
+Nov 23 00:30:19 scan-worker-1 scanworker[1874]: INFO job=scan_97318 tenant=cust_orbit-energy assets=280 duration=12.6s
+Nov 23 00:30:54 scan-worker-3 scanworker[2211]: INFO job=scan_87648 tenant=cust_tel-retail assets=210 duration=52.6s
+Nov 23 00:30:58 scan-worker-3 scanworker[2211]: INFO job=scan_82840 tenant=cust_acme-logistics assets=885 duration=34.1s
+Nov 23 00:31:01 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=193 cpu=89%
+Nov 23 00:31:13 scan-worker-1 scanworker[1874]: INFO job=scan_88589 tenant=cust_medix-health assets=231 duration=13.5s
+Nov 23 00:31:23 scan-worker-2 scanworker[1874]: INFO job=scan_84607 tenant=cust_medix-health assets=248 duration=4.4s
+Nov 23 00:31:32 scan-worker-1 scanworker[1874]: INFO job=scan_88983 tenant=cust_bluefin-ins assets=290 duration=48.1s
+Nov 23 00:31:36 scan-worker-3 scanworker[2211]: INFO job=scan_91116 tenant=cust_nordbank assets=20 duration=32.9s
+Nov 23 00:31:37 scan-worker-3 scanworker[2211]: INFO job=scan_97854 tenant=cust_tel-retail assets=155 duration=13.5s
+Nov 23 00:32:18 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=114 cpu=94%
+Nov 23 00:32:45 scan-worker-3 scanworker[2211]: INFO job=scan_80534 tenant=cust_acme-logistics assets=171 duration=29.9s
+Nov 23 00:33:09 scan-worker-2 scanworker[1874]: INFO job=scan_94139 tenant=cust_harbor-edu assets=770 duration=57.3s
+Nov 23 00:33:45 scan-worker-1 scanworker[1874]: INFO job=scan_83796 tenant=cust_pinecrest-gov assets=668 duration=7.6s
+Nov 23 00:34:18 scan-worker-2 scanworker[1874]: INFO job=scan_99258 tenant=cust_bluefin-ins assets=63 duration=12.8s
+Nov 23 00:34:30 scan-worker-2 scanworker[1874]: INFO job=scan_93010 tenant=cust_acme-logistics assets=210 duration=34.2s
+Nov 23 00:34:41 scan-worker-2 scanworker[1874]: INFO job=scan_80193 tenant=cust_kestrel-media assets=868 duration=19.6s
+Nov 23 00:35:00 scan-worker-3 scanworker[2211]: INFO job=scan_98369 tenant=cust_acme-logistics assets=667 duration=51.9s
+Nov 23 00:35:18 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=218 cpu=86%
+Nov 23 00:35:23 scan-worker-1 scanworker[1874]: INFO job=scan_94087 tenant=cust_tel-retail assets=309 duration=4.7s
+Nov 23 00:35:50 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=157 cpu=93%
+Nov 23 00:35:27 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=197 cpu=93%
+Nov 23 00:36:38 scan-worker-2 scanworker[1874]: INFO job=scan_96927 tenant=cust_harbor-edu assets=189 duration=10.9s
+Nov 23 00:36:39 scan-worker-2 scanworker[1874]: INFO job=scan_95706 tenant=cust_acme-logistics assets=396 duration=51.2s
+Nov 23 00:36:43 scan-worker-1 scanworker[1874]: INFO job=scan_80435 tenant=cust_acme-logistics assets=741 duration=55.8s
+Nov 23 00:37:33 scan-worker-3 scanworker[2211]: INFO job=scan_99527 tenant=cust_bluefin-ins assets=92 duration=47.5s
+Nov 23 00:37:51 scan-worker-3 scanworker[2211]: INFO job=scan_94821 tenant=cust_medix-health assets=765 duration=23.6s
+Nov 23 00:37:54 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=149 cpu=89%
+Nov 23 00:38:35 scan-worker-3 scanworker[2211]: INFO job=scan_82167 tenant=cust_orbit-energy assets=788 duration=40.0s
+Nov 23 00:39:01 scan-worker-2 scanworker[1874]: INFO job=scan_93794 tenant=cust_nordbank assets=597 duration=38.6s
+Nov 23 00:39:03 scan-worker-1 scanworker[1874]: INFO job=scan_81602 tenant=cust_nordbank assets=777 duration=17.9s
+Nov 23 00:39:18 scan-worker-3 scanworker[2211]: INFO job=scan_90369 tenant=cust_tel-retail assets=859 duration=38.5s
+Nov 23 00:40:03 scan-worker-1 scanworker[1874]: INFO job=scan_89156 tenant=cust_orbit-energy assets=145 duration=20.2s
+Nov 23 00:40:08 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=129 cpu=88%
+Nov 23 00:40:18 scan-worker-1 scanworker[1874]: INFO job=scan_95787 tenant=cust_acme-logistics assets=222 duration=53.2s
+Nov 23 00:40:20 scan-worker-1 scanworker[1874]: INFO job=scan_90852 tenant=cust_kestrel-media assets=673 duration=38.6s
+Nov 23 00:40:52 scan-worker-1 scanworker[1874]: INFO job=scan_90778 tenant=cust_tel-retail assets=194 duration=47.3s
+Nov 23 00:40:53 scan-worker-3 scanworker[2211]: INFO job=scan_81547 tenant=cust_nordbank assets=140 duration=19.3s
+Nov 23 00:41:12 scan-worker-2 scanworker[1874]: INFO job=scan_87965 tenant=cust_tel-retail assets=844 duration=17.2s
+Nov 23 00:41:21 scan-worker-2 scanworker[1874]: INFO job=scan_82643 tenant=cust_medix-health assets=598 duration=33.3s
+Nov 23 00:42:04 scan-worker-1 scanworker[1874]: INFO job=scan_97597 tenant=cust_medix-health assets=52 duration=57.3s
+Nov 23 00:42:08 scan-worker-2 scanworker[1874]: INFO job=scan_83756 tenant=cust_orbit-energy assets=513 duration=4.5s
+Nov 23 00:42:10 scan-worker-1 scanworker[1874]: INFO job=scan_95178 tenant=cust_nordbank assets=400 duration=13.0s
+Nov 23 00:42:28 scan-worker-2 scanworker[1874]: INFO job=scan_94319 tenant=cust_medix-health assets=658 duration=11.4s
+Nov 23 00:42:51 scan-worker-2 scanworker[1874]: INFO job=scan_81072 tenant=cust_harbor-edu assets=660 duration=34.2s
+Nov 23 00:43:35 scan-worker-2 scanworker[1874]: INFO job=scan_82821 tenant=cust_nordbank assets=66 duration=43.1s
+Nov 23 00:43:48 scan-worker-3 scanworker[2211]: INFO job=scan_95159 tenant=cust_orbit-energy assets=197 duration=59.0s
+Nov 23 00:44:25 scan-worker-1 scanworker[1874]: INFO job=scan_99356 tenant=cust_tel-retail assets=335 duration=47.2s
+Nov 23 00:44:28 scan-worker-1 scanworker[1874]: INFO job=scan_90323 tenant=cust_acme-logistics assets=527 duration=58.4s
+Nov 23 00:43:02 scan-worker-2 scanworker[1874]: INFO job=scan_86129 tenant=cust_orbit-energy assets=898 duration=37.0s
+Nov 23 00:45:48 scan-worker-1 scanworker[1874]: INFO job=scan_99965 tenant=cust_nordbank assets=134 duration=51.4s
+Nov 23 00:46:01 scan-worker-1 scanworker[1874]: INFO job=scan_83574 tenant=cust_nordbank assets=398 duration=9.1s
+Nov 23 00:46:02 scan-worker-2 scanworker[1874]: INFO job=scan_80941 tenant=cust_nordbank assets=865 duration=22.7s
+Nov 23 00:46:20 scan-worker-2 scanworker[1874]: INFO job=scan_88611 tenant=cust_medix-health assets=340 duration=54.1s
+Nov 23 00:46:32 scan-worker-3 scanworker[2211]: INFO job=scan_85007 tenant=cust_orbit-energy assets=306 duration=13.0s
+Nov 23 00:46:34 scan-worker-3 scanworker[2211]: INFO job=scan_82255 tenant=cust_tel-retail assets=543 duration=42.6s
+Nov 23 00:46:34 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=177 cpu=86%
+Nov 23 00:46:49 scan-worker-3 scanworker[2211]: INFO job=scan_99012 tenant=cust_nordbank assets=23 duration=6.9s
+Nov 23 00:46:55 scan-worker-1 scanworker[1874]: INFO job=scan_99305 tenant=cust_medix-health assets=293 duration=27.4s
+Nov 23 00:46:58 scan-worker-3 scanworker[2211]: INFO job=scan_86156 tenant=cust_bluefin-ins assets=569 duration=59.9s
+Nov 23 00:47:35 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=197 cpu=97%
+Nov 23 00:47:40 scan-worker-1 scanworker[1874]: INFO job=scan_87828 tenant=cust_tel-retail assets=499 duration=7.4s
+Nov 23 00:47:52 scan-worker-1 scanworker[1874]: INFO job=scan_97654 tenant=cust_nordbank assets=624 duration=50.4s
+Nov 23 00:48:17 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=97 cpu=93%
+Nov 23 00:48:20 scan-worker-3 scanworker[2211]: INFO job=scan_96706 tenant=cust_tel-retail assets=204 duration=21.7s
+Nov 23 00:48:29 scan-worker-3 scanworker[2211]: INFO job=scan_85296 tenant=cust_nordbank assets=249 duration=8.0s
+Nov 23 00:48:44 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=187 cpu=92%
+Nov 23 00:48:31 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=149 cpu=96%
+Nov 23 00:48:47 scan-worker-2 scanworker[1874]: INFO job=scan_90155 tenant=cust_medix-health assets=709 duration=9.7s
+Nov 23 00:48:50 scan-worker-2 scanworker[1874]: INFO job=scan_81990 tenant=cust_acme-logistics assets=418 duration=13.9s
+Nov 23 00:48:51 scan-worker-1 scanworker[1874]: INFO job=scan_80114 tenant=cust_tel-retail assets=561 duration=48.5s
+Nov 23 00:48:57 scan-worker-2 scanworker[1874]: INFO job=scan_86539 tenant=cust_acme-logistics assets=548 duration=37.2s
+Nov 23 00:49:27 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=134 cpu=89%
+Nov 23 00:49:40 scan-worker-2 scanworker[1874]: INFO job=scan_92261 tenant=cust_acme-logistics assets=276 duration=28.9s
+Nov 23 00:49:54 scan-worker-3 scanworker[2211]: INFO job=scan_96992 tenant=cust_acme-logistics assets=898 duration=19.2s
+Nov 23 00:50:15 scan-worker-2 scanworker[1874]: INFO job=scan_80534 tenant=cust_acme-logistics assets=538 duration=45.3s
+Nov 23 00:50:24 scan-worker-1 scanworker[1874]: INFO job=scan_94561 tenant=cust_acme-logistics assets=183 duration=7.7s
+Nov 23 00:50:28 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=95 cpu=97%
+Nov 23 00:50:57 scan-worker-1 scanworker[1874]: INFO job=scan_96163 tenant=cust_medix-health assets=578 duration=52.8s
+Nov 23 00:51:23 scan-worker-1 scanworker[1874]: INFO job=scan_89322 tenant=cust_orbit-energy assets=572 duration=30.3s
+Nov 23 00:51:24 scan-worker-1 scanworker[1874]: INFO job=scan_80021 tenant=cust_medix-health assets=171 duration=32.3s
+Nov 23 00:51:30 scan-worker-2 scanworker[1874]: INFO job=scan_92275 tenant=cust_pinecrest-gov assets=700 duration=6.5s
+Nov 23 00:51:38 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=214 cpu=96%
+Nov 23 00:51:49 scan-worker-3 scanworker[2211]: INFO job=scan_87420 tenant=cust_acme-logistics assets=776 duration=17.7s
+Nov 23 00:51:51 scan-worker-3 scanworker[2211]: INFO job=scan_96418 tenant=cust_tel-retail assets=892 duration=30.5s
+Nov 23 00:52:26 scan-worker-3 scanworker[2211]: INFO job=scan_91032 tenant=cust_harbor-edu assets=618 duration=53.9s
+Nov 23 00:52:26 scan-worker-3 scanworker[2211]: INFO job=scan_91507 tenant=cust_orbit-energy assets=753 duration=55.5s
+Nov 23 00:52:31 scan-worker-1 scanworker[1874]: INFO job=scan_84525 tenant=cust_medix-health assets=99 duration=9.9s
+Nov 23 00:53:14 scan-worker-1 scanworker[1874]: INFO job=scan_95244 tenant=cust_acme-logistics assets=740 duration=51.9s
+Nov 23 00:53:15 scan-worker-3 scanworker[2211]: INFO job=scan_80512 tenant=cust_nordbank assets=143 duration=6.8s
+Nov 23 00:53:23 scan-worker-2 scanworker[1874]: INFO job=scan_81474 tenant=cust_nordbank assets=445 duration=12.7s
+Nov 23 00:53:26 scan-worker-1 scanworker[1874]: INFO job=scan_98267 tenant=cust_medix-health assets=355 duration=58.1s
+Nov 23 00:53:29 scan-worker-3 scanworker[2211]: INFO job=scan_91935 tenant=cust_tel-retail assets=601 duration=27.0s
+Nov 23 00:53:41 scan-worker-3 scanworker[2211]: INFO job=scan_85903 tenant=cust_orbit-energy assets=645 duration=8.7s
+Nov 23 00:53:57 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=98 cpu=95%
+Nov 23 00:53:58 scan-worker-1 scanworker[1874]: INFO job=scan_97827 tenant=cust_medix-health assets=401 duration=46.8s
+Nov 23 00:54:27 scan-worker-3 scanworker[2211]: INFO job=scan_90026 tenant=cust_nordbank assets=184 duration=25.9s
+Nov 23 00:54:41 scan-worker-1 scanworker[1874]: INFO job=scan_98285 tenant=cust_orbit-energy assets=284 duration=21.8s
+Nov 23 00:54:50 scan-worker-3 scanworker[2211]: INFO job=scan_91809 tenant=cust_bluefin-ins assets=157 duration=5.9s
+Nov 23 00:55:00 scan-worker-1 scanworker[1874]: INFO job=scan_89895 tenant=cust_nordbank assets=493 duration=28.8s
+Nov 23 00:55:08 scan-worker-3 scanworker[2211]: INFO job=scan_88292 tenant=cust_harbor-edu assets=683 duration=38.7s
+Nov 23 00:55:26 scan-worker-2 scanworker[1874]: INFO job=scan_82715 tenant=cust_nordbank assets=408 duration=30.4s
+Nov 23 00:55:37 scan-worker-2 scanworker[1874]: INFO job=scan_82623 tenant=cust_nordbank assets=802 duration=4.7s
+Nov 23 00:55:45 scan-worker-2 scanworker[1874]: INFO job=scan_84971 tenant=cust_medix-health assets=596 duration=52.5s
+Nov 23 00:55:48 scan-worker-3 scanworker[2211]: INFO job=scan_92743 tenant=cust_medix-health assets=458 duration=44.9s
+Nov 23 00:55:55 scan-worker-3 scanworker[2211]: INFO job=scan_84658 tenant=cust_nordbank assets=698 duration=51.3s
+Nov 23 00:56:27 scan-worker-1 scanworker[1874]: INFO job=scan_86349 tenant=cust_pinecrest-gov assets=73 duration=19.7s
+Nov 23 00:56:40 scan-worker-2 scanworker[1874]: INFO job=scan_87433 tenant=cust_pinecrest-gov assets=552 duration=13.2s
+Nov 23 00:56:49 scan-worker-1 scanworker[1874]: INFO job=scan_98243 tenant=cust_acme-logistics assets=745 duration=13.5s
+Nov 23 00:57:24 scan-worker-3 scanworker[2211]: INFO job=scan_90181 tenant=cust_acme-logistics assets=826 duration=45.7s
+Nov 23 00:58:12 scan-worker-2 scanworker[1874]: INFO job=scan_96417 tenant=cust_tel-retail assets=622 duration=17.2s
+Nov 23 00:58:15 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=181 cpu=96%
+Nov 23 00:58:21 scan-worker-1 scanworker[1874]: INFO job=scan_94110 tenant=cust_kestrel-media assets=86 duration=6.1s
+Nov 23 00:58:21 scan-worker-2 scanworker[1874]: INFO job=scan_99978 tenant=cust_orbit-energy assets=49 duration=11.2s
+Nov 23 00:58:35 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=196 cpu=91%
+Nov 23 00:57:54 scan-worker-3 scanworker[2211]: INFO job=scan_91416 tenant=cust_tel-retail assets=733 duration=15.8s
+Nov 23 00:59:17 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=176 cpu=92%
+Nov 23 00:59:18 scan-worker-1 scanworker[1874]: INFO job=scan_97176 tenant=cust_acme-logistics assets=773 duration=59.9s
+Nov 23 00:59:18 scan-worker-2 scanworker[1874]: INFO job=scan_84289 tenant=cust_tel-retail assets=684 duration=28.6s
+Nov 23 00:59:28 scan-worker-2 scanworker[1874]: INFO job=scan_94933 tenant=cust_acme-logistics assets=477 duration=50.0s
+Nov 23 00:59:45 scan-worker-3 scanworker[2211]: INFO job=scan_94732 tenant=cust_harbor-edu assets=811 duration=23.1s
+Nov 23 00:59:56 scan-worker-2 scanworker[1874]: INFO job=scan_81564 tenant=cust_acme-logistics assets=897 duration=48.1s
+Nov 23 01:00:25 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=127 cpu=89%
+Nov 23 01:00:39 scan-worker-3 scanworker[2211]: INFO job=scan_82566 tenant=cust_pinecrest-gov assets=898 duration=27.6s
+Nov 23 01:01:06 scan-worker-3 scanworker[2211]: INFO job=scan_83969 tenant=cust_acme-logistics assets=114 duration=5.6s
+Nov 23 01:01:28 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=101 cpu=94%
+Nov 23 01:01:34 scan-worker-2 scanworker[1874]: INFO job=scan_92896 tenant=cust_pinecrest-gov assets=755 duration=42.0s
+Nov 23 01:02:19 scan-worker-3 scanworker[2211]: INFO job=scan_89897 tenant=cust_nordbank assets=793 duration=4.4s
+Nov 23 01:02:30 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=109 cpu=97%
+Nov 23 01:02:34 scan-worker-1 scanworker[1874]: INFO job=scan_94240 tenant=cust_nordbank assets=306 duration=19.6s
+Nov 23 01:03:25 scan-worker-3 scanworker[2211]: INFO job=scan_83125 tenant=cust_nordbank assets=336 duration=12.8s
+Nov 23 01:03:36 scan-worker-3 scanworker[2211]: INFO job=scan_96002 tenant=cust_tel-retail assets=554 duration=22.1s
+Nov 23 01:03:41 scan-worker-1 scanworker[1874]: INFO job=scan_95808 tenant=cust_tel-retail assets=243 duration=54.4s
+Nov 23 01:03:54 scan-worker-1 scanworker[1874]: INFO job=scan_83218 tenant=cust_nordbank assets=53 duration=51.6s
+Nov 23 01:04:03 scan-worker-2 scanworker[1874]: INFO job=scan_94772 tenant=cust_kestrel-media assets=687 duration=6.0s
+Nov 23 01:04:38 scan-worker-3 scanworker[2211]: INFO job=scan_81509 tenant=cust_medix-health assets=180 duration=10.4s
+Nov 23 01:04:41 scan-worker-2 scanworker[1874]: INFO job=scan_88760 tenant=cust_acme-logistics assets=745 duration=23.0s
+Nov 23 01:04:42 scan-worker-1 scanworker[1874]: INFO job=scan_98630 tenant=cust_acme-logistics assets=847 duration=54.2s
+Nov 23 01:05:07 scan-worker-2 scanworker[1874]: INFO job=scan_91855 tenant=cust_orbit-energy assets=794 duration=45.2s
+Nov 23 01:06:01 scan-worker-3 scanworker[2211]: INFO job=scan_91579 tenant=cust_nordbank assets=217 duration=31.5s
+Nov 23 01:04:55 scan-worker-1 scanworker[1874]: INFO job=scan_93230 tenant=cust_acme-logistics assets=581 duration=4.3s
+Nov 23 01:06:08 scan-worker-1 scanworker[1874]: INFO job=scan_95172 tenant=cust_orbit-energy assets=680 duration=39.3s
+Nov 23 01:06:15 scan-worker-3 scanworker[2211]: INFO job=scan_90802 tenant=cust_nordbank assets=519 duration=44.8s
+Nov 23 01:06:22 scan-worker-3 scanworker[2211]: INFO job=scan_93362 tenant=cust_pinecrest-gov assets=503 duration=12.7s
+Nov 23 01:06:30 scan-worker-2 scanworker[1874]: INFO job=scan_84455 tenant=cust_tel-retail assets=225 duration=47.7s
+Nov 23 01:07:04 scan-worker-3 scanworker[2211]: INFO job=scan_93723 tenant=cust_medix-health assets=829 duration=35.9s
+Nov 23 01:07:25 scan-worker-2 scanworker[1874]: INFO job=scan_97575 tenant=cust_acme-logistics assets=730 duration=58.9s
+Nov 23 01:07:55 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=129 cpu=88%
+Nov 23 01:07:58 scan-worker-2 scanworker[1874]: INFO job=scan_98672 tenant=cust_tel-retail assets=538 duration=57.8s
+Nov 23 01:08:09 scan-worker-1 scanworker[1874]: INFO job=scan_85649 tenant=cust_bluefin-ins assets=671 duration=49.5s
+Nov 23 01:08:37 scan-worker-1 scanworker[1874]: INFO job=scan_99281 tenant=cust_nordbank assets=120 duration=51.1s
+Nov 23 01:08:51 scan-worker-3 scanworker[2211]: INFO job=scan_84416 tenant=cust_orbit-energy assets=94 duration=7.7s
+Nov 23 01:08:56 scan-worker-2 scanworker[1874]: INFO job=scan_99271 tenant=cust_orbit-energy assets=161 duration=7.1s
+Nov 23 01:09:18 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=185 cpu=90%
+Nov 23 01:10:08 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=184 cpu=93%
+Nov 23 01:10:14 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=101 cpu=89%
+Nov 23 01:10:16 scan-worker-3 scanworker[2211]: INFO job=scan_82700 tenant=cust_medix-health assets=359 duration=31.0s
+Nov 23 01:10:19 scan-worker-2 scanworker[1874]: INFO job=scan_83445 tenant=cust_acme-logistics assets=845 duration=8.7s
+Nov 23 01:11:03 scan-worker-1 scanworker[1874]: INFO job=scan_89707 tenant=cust_medix-health assets=883 duration=53.1s
+Nov 23 01:11:07 scan-worker-1 scanworker[1874]: INFO job=scan_86084 tenant=cust_medix-health assets=256 duration=16.2s
+Nov 23 01:11:27 scan-worker-1 scanworker[1874]: INFO job=scan_90235 tenant=cust_medix-health assets=453 duration=28.1s
+Nov 23 01:11:46 scan-worker-3 scanworker[2211]: INFO job=scan_89438 tenant=cust_medix-health assets=33 duration=31.1s
+Nov 23 01:12:03 scan-worker-2 scanworker[1874]: INFO job=scan_85295 tenant=cust_bluefin-ins assets=288 duration=53.8s
+Nov 23 01:12:58 scan-worker-2 scanworker[1874]: INFO job=scan_97372 tenant=cust_acme-logistics assets=234 duration=53.8s
+Nov 23 01:13:05 scan-worker-2 scanworker[1874]: INFO job=scan_80738 tenant=cust_tel-retail assets=765 duration=23.2s
+Nov 23 01:13:23 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=177 cpu=96%
+Nov 23 01:14:34 scan-worker-1 scanworker[1874]: INFO job=scan_98860 tenant=cust_pinecrest-gov assets=116 duration=46.6s
+Nov 23 01:15:14 scan-worker-1 scanworker[1874]: INFO job=scan_91571 tenant=cust_pinecrest-gov assets=631 duration=12.6s
+Nov 23 01:15:33 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=116 cpu=87%
+Nov 23 01:15:43 scan-worker-3 scanworker[2211]: INFO job=scan_96001 tenant=cust_kestrel-media assets=655 duration=6.7s
+Nov 23 01:15:45 scan-worker-3 scanworker[2211]: INFO job=scan_90245 tenant=cust_kestrel-media assets=401 duration=30.5s
+Nov 23 01:15:53 scan-worker-2 scanworker[1874]: INFO job=scan_92067 tenant=cust_nordbank assets=167 duration=35.0s
+Nov 23 01:15:55 scan-worker-2 scanworker[1874]: INFO job=scan_90034 tenant=cust_tel-retail assets=874 duration=39.5s
+Nov 23 01:16:30 scan-worker-1 scanworker[1874]: INFO job=scan_91540 tenant=cust_kestrel-media assets=169 duration=48.4s
+Nov 23 01:16:38 scan-worker-1 scanworker[1874]: INFO job=scan_95258 tenant=cust_nordbank assets=57 duration=12.9s
+Nov 23 01:16:52 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=93 cpu=93%
+Nov 23 01:17:43 scan-worker-3 scanworker[2211]: INFO job=scan_95597 tenant=cust_tel-retail assets=216 duration=16.6s
+Nov 23 01:17:47 scan-worker-1 scanworker[1874]: INFO job=scan_98967 tenant=cust_nordbank assets=838 duration=41.6s
+Nov 23 01:18:02 scan-worker-1 scanworker[1874]: INFO job=scan_85746 tenant=cust_orbit-energy assets=638 duration=49.9s
+Nov 23 01:18:51 scan-worker-3 scanworker[2211]: INFO job=scan_90413 tenant=cust_nordbank assets=729 duration=11.9s
+Nov 23 01:19:33 scan-worker-3 scanworker[2211]: INFO job=scan_99421 tenant=cust_bluefin-ins assets=212 duration=51.0s
+Nov 23 01:19:39 scan-worker-2 scanworker[1874]: INFO job=scan_93082 tenant=cust_pinecrest-gov assets=151 duration=5.9s
+Nov 23 01:20:01 scan-worker-3 scanworker[2211]: INFO job=scan_89972 tenant=cust_tel-retail assets=795 duration=12.8s
+Nov 23 01:20:07 scan-worker-1 scanworker[1874]: INFO job=scan_88119 tenant=cust_acme-logistics assets=582 duration=56.0s
+Nov 23 01:20:11 scan-worker-1 scanworker[1874]: INFO job=scan_81177 tenant=cust_acme-logistics assets=555 duration=51.1s
+Nov 23 01:20:27 scan-worker-1 scanworker[1874]: INFO job=scan_93590 tenant=cust_nordbank assets=72 duration=58.4s
+Nov 23 01:21:23 scan-worker-2 scanworker[1874]: INFO job=scan_89686 tenant=cust_acme-logistics assets=491 duration=50.3s
+Nov 23 01:21:28 scan-worker-1 scanworker[1874]: INFO job=scan_99949 tenant=cust_pinecrest-gov assets=167 duration=54.7s
+Nov 23 01:21:43 scan-worker-2 scanworker[1874]: INFO job=scan_96526 tenant=cust_tel-retail assets=92 duration=12.4s
+Nov 23 01:22:13 scan-worker-3 scanworker[2211]: INFO job=scan_96037 tenant=cust_nordbank assets=20 duration=8.6s
+Nov 23 01:22:15 scan-worker-1 scanworker[1874]: INFO job=scan_89555 tenant=cust_acme-logistics assets=51 duration=39.4s
+Nov 23 01:22:15 scan-worker-1 scanworker[1874]: INFO job=scan_89004 tenant=cust_nordbank assets=803 duration=15.6s
+Nov 23 01:22:24 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=103 cpu=96%
+Nov 23 01:22:35 scan-worker-1 scanworker[1874]: INFO job=scan_92503 tenant=cust_bluefin-ins assets=748 duration=53.1s
+Nov 23 01:23:01 scan-worker-3 scanworker[2211]: INFO job=scan_99704 tenant=cust_bluefin-ins assets=838 duration=20.8s
+Nov 23 01:23:25 scan-worker-1 scanworker[1874]: INFO job=scan_97836 tenant=cust_bluefin-ins assets=302 duration=5.6s
+Nov 23 01:23:36 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=137 cpu=88%
+Nov 23 01:23:54 scan-worker-1 scanworker[1874]: INFO job=scan_87023 tenant=cust_bluefin-ins assets=624 duration=9.5s
+Nov 23 01:25:08 scan-worker-2 scanworker[1874]: INFO job=scan_87335 tenant=cust_medix-health assets=249 duration=40.0s
+Nov 23 01:25:16 scan-worker-2 scanworker[1874]: INFO job=scan_97768 tenant=cust_acme-logistics assets=459 duration=45.8s
+Nov 23 01:25:20 scan-worker-3 scanworker[2211]: INFO job=scan_90169 tenant=cust_pinecrest-gov assets=878 duration=51.1s
+Nov 23 01:25:21 scan-worker-2 scanworker[1874]: INFO job=scan_90440 tenant=cust_medix-health assets=842 duration=52.0s
+Nov 23 01:25:36 scan-worker-3 scanworker[2211]: INFO job=scan_91443 tenant=cust_kestrel-media assets=766 duration=59.4s
+Nov 23 01:25:56 scan-worker-2 scanworker[1874]: INFO job=scan_80481 tenant=cust_nordbank assets=374 duration=35.9s
+Nov 23 01:26:31 scan-worker-2 scanworker[1874]: INFO job=scan_81352 tenant=cust_acme-logistics assets=330 duration=53.5s
+Nov 23 01:26:44 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=217 cpu=95%
+Nov 23 01:26:50 scan-worker-3 scanworker[2211]: INFO job=scan_91021 tenant=cust_tel-retail assets=761 duration=30.1s
+Nov 23 01:27:01 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=161 cpu=91%
+Nov 23 01:27:02 scan-worker-3 scanworker[2211]: INFO job=scan_92408 tenant=cust_medix-health assets=395 duration=29.3s
+Nov 23 01:27:17 scan-worker-2 scanworker[1874]: INFO job=scan_84460 tenant=cust_orbit-energy assets=519 duration=34.7s
+Nov 23 01:27:35 scan-worker-3 scanworker[2211]: INFO job=scan_86193 tenant=cust_orbit-energy assets=144 duration=30.9s
+Nov 23 01:27:42 scan-worker-1 scanworker[1874]: INFO job=scan_81483 tenant=cust_orbit-energy assets=139 duration=39.5s
+Nov 23 01:28:05 scan-worker-2 scanworker[1874]: INFO job=scan_85433 tenant=cust_tel-retail assets=30 duration=12.2s
+Nov 23 01:28:12 scan-worker-3 scanworker[2211]: INFO job=scan_99775 tenant=cust_bluefin-ins assets=88 duration=48.4s
+Nov 23 01:28:19 scan-worker-1 scanworker[1874]: INFO job=scan_95274 tenant=cust_orbit-energy assets=185 duration=54.3s
+Nov 23 01:29:08 scan-worker-1 scanworker[1874]: INFO job=scan_96727 tenant=cust_medix-health assets=260 duration=15.8s
+Nov 23 01:29:11 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=127 cpu=89%
+Nov 23 01:29:47 scan-worker-3 scanworker[2211]: INFO job=scan_88342 tenant=cust_acme-logistics assets=558 duration=30.6s
+Nov 23 01:31:05 scan-worker-3 scanworker[2211]: INFO job=scan_87333 tenant=cust_medix-health assets=162 duration=5.2s
+Nov 23 01:31:21 scan-worker-2 scanworker[1874]: INFO job=scan_97295 tenant=cust_acme-logistics assets=431 duration=14.9s
+Nov 23 01:31:24 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=115 cpu=86%
+Nov 23 01:31:44 scan-worker-1 scanworker[1874]: INFO job=scan_90862 tenant=cust_medix-health assets=220 duration=5.8s
+Nov 23 01:32:01 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=152 cpu=91%
+Nov 23 01:32:36 scan-worker-2 scanworker[1874]: INFO job=scan_92430 tenant=cust_kestrel-media assets=892 duration=40.5s
+Nov 23 01:32:56 scan-worker-3 scanworker[2211]: INFO job=scan_92093 tenant=cust_orbit-energy assets=858 duration=51.6s
+Nov 23 01:33:07 scan-worker-2 scanworker[1874]: INFO job=scan_84085 tenant=cust_tel-retail assets=428 duration=58.7s
+Nov 23 01:33:47 scan-worker-2 scanworker[1874]: INFO job=scan_82917 tenant=cust_acme-logistics assets=39 duration=14.9s
+Nov 23 01:33:50 scan-worker-2 scanworker[1874]: INFO job=scan_97032 tenant=cust_nordbank assets=441 duration=48.9s
+Nov 23 01:34:39 scan-worker-1 scanworker[1874]: INFO job=scan_90242 tenant=cust_tel-retail assets=791 duration=13.9s
+Nov 23 01:35:12 scan-worker-2 scanworker[1874]: INFO job=scan_99703 tenant=cust_acme-logistics assets=207 duration=14.1s
+Nov 23 01:35:23 scan-worker-3 scanworker[2211]: INFO job=scan_96943 tenant=cust_nordbank assets=216 duration=34.9s
+Nov 23 01:35:39 scan-worker-3 scanworker[2211]: INFO job=scan_80661 tenant=cust_tel-retail assets=103 duration=4.1s
+Nov 23 01:34:56 scan-worker-3 scanworker[2211]: INFO job=scan_82163 tenant=cust_medix-health assets=329 duration=12.5s
+Nov 23 01:36:13 scan-worker-2 scanworker[1874]: INFO job=scan_97609 tenant=cust_acme-logistics assets=173 duration=26.1s
+Nov 23 01:36:39 scan-worker-1 scanworker[1874]: INFO job=scan_83637 tenant=cust_acme-logistics assets=732 duration=53.3s
+Nov 23 01:36:47 scan-worker-2 scanworker[1874]: INFO job=scan_80332 tenant=cust_acme-logistics assets=474 duration=22.7s
+Nov 23 01:36:57 scan-worker-1 scanworker[1874]: INFO job=scan_91863 tenant=cust_bluefin-ins assets=181 duration=27.3s
+Nov 23 01:37:08 scan-worker-2 scanworker[1874]: INFO job=scan_80783 tenant=cust_tel-retail assets=216 duration=59.6s
+Nov 23 01:37:11 scan-worker-3 scanworker[2211]: INFO job=scan_89033 tenant=cust_bluefin-ins assets=423 duration=28.7s
+Nov 23 01:37:12 scan-worker-3 scanworker[2211]: INFO job=scan_98123 tenant=cust_acme-logistics assets=674 duration=34.6s
+Nov 23 01:37:25 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=95 cpu=97%
+Nov 23 01:37:32 scan-worker-1 scanworker[1874]: INFO job=scan_84238 tenant=cust_orbit-energy assets=242 duration=31.2s
+Nov 23 01:37:43 scan-worker-2 scanworker[1874]: INFO job=scan_85355 tenant=cust_medix-health assets=305 duration=37.1s
+Nov 23 01:38:03 scan-worker-2 scanworker[1874]: INFO job=scan_86172 tenant=cust_tel-retail assets=599 duration=26.7s
+Nov 23 01:37:20 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=170 cpu=96%
+Nov 23 01:38:04 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=107 cpu=87%
+Nov 23 01:38:37 scan-worker-2 scanworker[1874]: INFO job=scan_99279 tenant=cust_medix-health assets=759 duration=25.3s
+Nov 23 01:38:41 scan-worker-2 scanworker[1874]: INFO job=scan_97110 tenant=cust_medix-health assets=96 duration=57.3s
+Nov 23 01:38:54 scan-worker-2 scanworker[1874]: INFO job=scan_99379 tenant=cust_tel-retail assets=727 duration=12.6s
+Nov 23 01:39:03 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=136 cpu=94%
+Nov 23 01:39:20 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=106 cpu=87%
+Nov 23 01:39:41 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=154 cpu=88%
+Nov 23 01:39:50 scan-worker-2 scanworker[1874]: INFO job=scan_87838 tenant=cust_medix-health assets=864 duration=41.0s
+Nov 23 01:40:07 scan-worker-3 scanworker[2211]: INFO job=scan_93604 tenant=cust_kestrel-media assets=752 duration=33.5s
+Nov 23 01:40:16 scan-worker-1 scanworker[1874]: INFO job=scan_96759 tenant=cust_pinecrest-gov assets=809 duration=46.2s
+Nov 23 01:40:58 scan-worker-3 scanworker[2211]: INFO job=scan_98675 tenant=cust_bluefin-ins assets=880 duration=39.9s
+Nov 23 01:42:14 scan-worker-3 scanworker[2211]: INFO job=scan_84403 tenant=cust_medix-health assets=162 duration=43.7s
+Nov 23 01:42:39 scan-worker-2 scanworker[1874]: INFO job=scan_80048 tenant=cust_bluefin-ins assets=72 duration=39.7s
+Nov 23 01:42:43 scan-worker-3 scanworker[2211]: INFO job=scan_86377 tenant=cust_tel-retail assets=321 duration=44.4s
+Nov 23 01:43:26 scan-worker-2 scanworker[1874]: INFO job=scan_90656 tenant=cust_acme-logistics assets=752 duration=27.0s
+Nov 23 01:43:27 scan-worker-1 scanworker[1874]: INFO job=scan_82587 tenant=cust_harbor-edu assets=397 duration=30.6s
+Nov 23 01:43:40 scan-worker-3 scanworker[2211]: INFO job=scan_89014 tenant=cust_acme-logistics assets=273 duration=33.0s
+Nov 23 01:44:07 scan-worker-3 scanworker[2211]: INFO job=scan_95099 tenant=cust_acme-logistics assets=539 duration=17.6s
+Nov 23 01:44:12 scan-worker-1 scanworker[1874]: INFO job=scan_88487 tenant=cust_nordbank assets=766 duration=4.4s
+Nov 23 01:44:50 scan-worker-2 scanworker[1874]: INFO job=scan_96641 tenant=cust_kestrel-media assets=105 duration=35.5s
+Nov 23 01:45:34 scan-worker-2 scanworker[1874]: INFO job=scan_85421 tenant=cust_medix-health assets=469 duration=43.4s
+Nov 23 01:46:11 scan-worker-3 scanworker[2211]: INFO job=scan_81745 tenant=cust_medix-health assets=84 duration=23.9s
+Nov 23 01:46:19 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=97 cpu=88%
+Nov 23 01:46:23 scan-worker-1 scanworker[1874]: INFO job=scan_96747 tenant=cust_acme-logistics assets=217 duration=54.1s
+Nov 23 01:46:41 scan-worker-3 scanworker[2211]: INFO job=scan_84450 tenant=cust_nordbank assets=781 duration=38.6s
+Nov 23 01:47:01 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=124 cpu=94%
+Nov 23 01:47:22 scan-worker-3 scanworker[2211]: INFO job=scan_96450 tenant=cust_nordbank assets=720 duration=32.2s
+Nov 23 01:47:36 scan-worker-2 scanworker[1874]: INFO job=scan_95544 tenant=cust_orbit-energy assets=684 duration=27.3s
+Nov 23 01:48:16 scan-worker-1 scanworker[1874]: INFO job=scan_86697 tenant=cust_medix-health assets=166 duration=18.6s
+Nov 23 01:49:03 scan-worker-1 scanworker[1874]: INFO job=scan_85849 tenant=cust_nordbank assets=552 duration=40.5s
+Nov 23 01:49:12 scan-worker-3 scanworker[2211]: INFO job=scan_83486 tenant=cust_medix-health assets=739 duration=35.2s
+Nov 23 01:49:14 scan-worker-1 scanworker[1874]: INFO job=scan_98232 tenant=cust_acme-logistics assets=100 duration=48.1s
+Nov 23 01:50:36 scan-worker-2 scanworker[1874]: INFO job=scan_83792 tenant=cust_bluefin-ins assets=462 duration=31.2s
+Nov 23 01:50:45 scan-worker-2 scanworker[1874]: INFO job=scan_90404 tenant=cust_orbit-energy assets=495 duration=29.0s
+Nov 23 01:50:57 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=155 cpu=89%
+Nov 23 01:51:12 scan-worker-2 scanworker[1874]: INFO job=scan_90226 tenant=cust_nordbank assets=137 duration=45.6s
+Nov 23 01:51:49 scan-worker-2 scanworker[1874]: INFO job=scan_96177 tenant=cust_orbit-energy assets=777 duration=25.5s
+Nov 23 01:52:40 scan-worker-3 scanworker[2211]: INFO job=scan_85969 tenant=cust_acme-logistics assets=527 duration=40.5s
+Nov 23 01:52:41 scan-worker-3 scanworker[2211]: INFO job=scan_86884 tenant=cust_tel-retail assets=319 duration=54.0s
+Nov 23 01:52:46 scan-worker-3 scanworker[2211]: INFO job=scan_82285 tenant=cust_bluefin-ins assets=149 duration=18.9s
+Nov 23 01:52:49 scan-worker-1 scanworker[1874]: INFO job=scan_98661 tenant=cust_acme-logistics assets=618 duration=9.6s
+Nov 23 01:53:07 scan-worker-1 scanworker[1874]: INFO job=scan_94898 tenant=cust_nordbank assets=404 duration=14.4s
+Nov 23 01:53:09 scan-worker-3 scanworker[2211]: INFO job=scan_92705 tenant=cust_pinecrest-gov assets=422 duration=33.0s
+Nov 23 01:54:12 scan-worker-3 scanworker[2211]: INFO job=scan_99749 tenant=cust_bluefin-ins assets=835 duration=11.4s
+Nov 23 01:54:47 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=209 cpu=88%
+Nov 23 01:54:58 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=192 cpu=96%
+Nov 23 01:55:24 scan-worker-3 scanworker[2211]: INFO job=scan_90590 tenant=cust_harbor-edu assets=256 duration=45.6s
+Nov 23 01:55:53 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=158 cpu=88%
+Nov 23 01:57:14 scan-worker-3 scanworker[2211]: INFO job=scan_96738 tenant=cust_orbit-energy assets=110 duration=14.8s
+Nov 23 01:57:30 scan-worker-1 scanworker[1874]: INFO job=scan_88795 tenant=cust_harbor-edu assets=367 duration=55.9s
+Nov 23 01:57:45 scan-worker-2 scanworker[1874]: INFO job=scan_91106 tenant=cust_medix-health assets=277 duration=38.5s
+Nov 23 01:57:45 scan-worker-3 scanworker[2211]: INFO job=scan_81412 tenant=cust_harbor-edu assets=824 duration=27.8s
+Nov 23 01:58:30 scan-worker-1 scanworker[1874]: INFO job=scan_90686 tenant=cust_acme-logistics assets=327 duration=49.2s
+Nov 23 01:58:39 scan-worker-1 scanworker[1874]: INFO job=scan_83317 tenant=cust_bluefin-ins assets=703 duration=17.6s
+Nov 23 01:58:46 scan-worker-2 scanworker[1874]: INFO job=scan_80103 tenant=cust_harbor-edu assets=320 duration=36.2s
+Nov 23 01:58:54 scan-worker-3 scanworker[2211]: INFO job=scan_97076 tenant=cust_harbor-edu assets=28 duration=43.3s
+Nov 23 01:58:59 scan-worker-2 scanworker[1874]: INFO job=scan_89620 tenant=cust_tel-retail assets=626 duration=37.1s
+Nov 23 01:59:17 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=153 cpu=92%
+Nov 23 01:59:32 scan-worker-1 scanworker[1874]: INFO job=scan_88905 tenant=cust_tel-retail assets=746 duration=48.8s
+Nov 23 02:00:33 scan-worker-2 scanworker[1874]: INFO job=scan_98025 tenant=cust_acme-logistics assets=557 duration=34.6s
+Nov 23 02:01:12 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=117 cpu=89%
+Nov 23 02:01:16 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=100 cpu=92%
+Nov 23 02:01:52 scan-worker-3 scanworker[2211]: INFO job=scan_85365 tenant=cust_acme-logistics assets=357 duration=24.0s
+Nov 23 02:01:54 scan-worker-2 scanworker[1874]: INFO job=scan_96031 tenant=cust_nordbank assets=210 duration=30.6s
+Nov 23 02:01:56 scan-worker-1 scanworker[1874]: INFO job=scan_88879 tenant=cust_harbor-edu assets=232 duration=55.6s
+Nov 23 02:02:10 scan-worker-1 scanworker[1874]: INFO job=scan_91333 tenant=cust_orbit-energy assets=899 duration=30.4s
+Nov 23 02:02:18 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=153 cpu=96%
+Nov 23 02:02:23 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=123 cpu=86%
+Nov 23 02:02:32 scan-worker-2 scanworker[1874]: INFO job=scan_92526 tenant=cust_nordbank assets=77 duration=53.4s
+Nov 23 02:02:32 scan-worker-2 scanworker[1874]: INFO job=scan_96014 tenant=cust_bluefin-ins assets=469 duration=57.3s
+Nov 23 02:03:03 scan-worker-1 scanworker[1874]: INFO job=scan_90312 tenant=cust_medix-health assets=501 duration=39.6s
+Nov 23 02:03:12 scan-worker-1 scanworker[1874]: INFO job=scan_97658 tenant=cust_nordbank assets=540 duration=31.2s
+Nov 23 02:03:35 scan-worker-1 scanworker[1874]: INFO job=scan_86935 tenant=cust_medix-health assets=859 duration=45.6s
+Nov 23 02:04:29 scan-worker-1 scanworker[1874]: INFO job=scan_81726 tenant=cust_kestrel-media assets=586 duration=53.3s
+Nov 23 02:04:59 scan-worker-3 scanworker[2211]: INFO job=scan_85745 tenant=cust_bluefin-ins assets=442 duration=35.8s
+Nov 23 02:05:43 scan-worker-3 scanworker[2211]: INFO job=scan_94391 tenant=cust_harbor-edu assets=223 duration=28.5s
+Nov 23 02:05:50 scan-worker-2 scanworker[1874]: INFO job=scan_99631 tenant=cust_nordbank assets=303 duration=28.2s
+Nov 23 02:05:50 scan-worker-3 scanworker[2211]: INFO job=scan_96035 tenant=cust_harbor-edu assets=602 duration=14.5s
+Nov 23 02:06:12 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=102 cpu=97%
+Nov 23 02:06:17 scan-worker-3 scanworker[2211]: INFO job=scan_95240 tenant=cust_acme-logistics assets=517 duration=30.3s
+Nov 23 02:06:28 scan-worker-3 scanworker[2211]: INFO job=scan_84716 tenant=cust_bluefin-ins assets=109 duration=46.9s
+Nov 23 02:06:30 scan-worker-2 scanworker[1874]: INFO job=scan_83849 tenant=cust_bluefin-ins assets=69 duration=55.4s
+Nov 23 02:07:24 scan-worker-2 scanworker[1874]: INFO job=scan_92078 tenant=cust_nordbank assets=22 duration=54.0s
+Nov 23 02:07:45 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=112 cpu=92%
+Nov 23 02:08:27 scan-worker-1 scanworker[1874]: INFO job=scan_99776 tenant=cust_orbit-energy assets=705 duration=27.8s
+Nov 23 02:08:41 scan-worker-3 scanworker[2211]: INFO job=scan_98402 tenant=cust_bluefin-ins assets=265 duration=52.3s
+Nov 23 02:08:56 scan-worker-2 scanworker[1874]: INFO job=scan_99917 tenant=cust_nordbank assets=885 duration=12.1s
+Nov 23 02:09:00 scan-worker-2 scanworker[1874]: INFO job=scan_97563 tenant=cust_kestrel-media assets=70 duration=40.8s
+Nov 23 02:09:07 scan-worker-2 scanworker[1874]: INFO job=scan_95015 tenant=cust_medix-health assets=35 duration=7.4s
+Nov 23 02:09:48 scan-worker-1 scanworker[1874]: INFO job=scan_80807 tenant=cust_orbit-energy assets=371 duration=23.7s
+Nov 23 02:09:55 scan-worker-3 scanworker[2211]: INFO job=scan_90316 tenant=cust_medix-health assets=135 duration=17.1s
+Nov 23 02:10:03 scan-worker-2 scanworker[1874]: INFO job=scan_94008 tenant=cust_nordbank assets=527 duration=42.8s
+Nov 23 02:10:05 scan-worker-2 scanworker[1874]: INFO job=scan_96889 tenant=cust_bluefin-ins assets=880 duration=5.3s
+Nov 23 02:10:34 scan-worker-1 scanworker[1874]: INFO job=scan_95768 tenant=cust_nordbank assets=444 duration=19.3s
+Nov 23 02:11:01 scan-worker-3 scanworker[2211]: INFO job=scan_84593 tenant=cust_medix-health assets=744 duration=17.7s
+Nov 23 02:11:55 scan-worker-3 scanworker[2211]: INFO job=scan_81933 tenant=cust_nordbank assets=724 duration=11.9s
+Nov 23 02:12:09 scan-worker-1 scanworker[1874]: INFO job=scan_96222 tenant=cust_medix-health assets=421 duration=30.0s
+Nov 23 02:12:18 scan-worker-1 scanworker[1874]: INFO job=scan_87869 tenant=cust_harbor-edu assets=68 duration=58.2s
+Nov 23 02:12:20 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=131 cpu=88%
+Nov 23 02:12:29 scan-worker-1 scanworker[1874]: INFO job=scan_95432 tenant=cust_harbor-edu assets=485 duration=8.5s
+Nov 23 02:12:51 scan-worker-3 scanworker[2211]: INFO job=scan_82636 tenant=cust_bluefin-ins assets=462 duration=38.7s
+Nov 23 02:12:54 scan-worker-1 scanworker[1874]: INFO job=scan_89777 tenant=cust_bluefin-ins assets=704 duration=10.8s
+Nov 23 02:13:20 scan-worker-3 scanworker[2211]: INFO job=scan_94621 tenant=cust_nordbank assets=222 duration=5.3s
+Nov 23 02:13:20 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=116 cpu=89%
+Nov 23 02:14:29 scan-worker-1 scanworker[1874]: INFO job=scan_89529 tenant=cust_medix-health assets=253 duration=32.1s
+Nov 23 02:15:03 scan-worker-3 scanworker[2211]: INFO job=scan_85160 tenant=cust_nordbank assets=192 duration=56.4s
+Nov 23 02:15:11 scan-worker-2 scanworker[1874]: INFO job=scan_96996 tenant=cust_acme-logistics assets=339 duration=45.4s
+Nov 23 02:15:15 scan-worker-3 scanworker[2211]: INFO job=scan_96516 tenant=cust_acme-logistics assets=145 duration=35.0s
+Nov 23 02:15:34 scan-worker-1 scanworker[1874]: INFO job=scan_94619 tenant=cust_nordbank assets=658 duration=47.2s
+Nov 23 02:15:52 scan-worker-3 scanworker[2211]: INFO job=scan_82182 tenant=cust_tel-retail assets=350 duration=45.8s
+Nov 23 02:16:06 scan-worker-1 scanworker[1874]: INFO job=scan_95294 tenant=cust_nordbank assets=767 duration=12.5s
+Nov 23 02:16:09 scan-worker-1 scanworker[1874]: INFO job=scan_94190 tenant=cust_orbit-energy assets=199 duration=10.6s
+Nov 23 02:17:18 scan-worker-1 scanworker[1874]: INFO job=scan_98990 tenant=cust_acme-logistics assets=724 duration=10.9s
+Nov 23 02:17:30 scan-worker-1 scanworker[1874]: INFO job=scan_94757 tenant=cust_bluefin-ins assets=204 duration=51.8s
+Nov 23 02:17:40 scan-worker-3 scanworker[2211]: INFO job=scan_80969 tenant=cust_nordbank assets=618 duration=6.2s
+Nov 23 02:18:22 scan-worker-2 scanworker[1874]: INFO job=scan_97490 tenant=cust_nordbank assets=668 duration=41.0s
+Nov 23 02:18:27 scan-worker-3 scanworker[2211]: INFO job=scan_86442 tenant=cust_harbor-edu assets=776 duration=47.4s
+Nov 23 02:18:39 scan-worker-2 scanworker[1874]: INFO job=scan_84608 tenant=cust_acme-logistics assets=369 duration=59.4s
+Nov 23 02:19:24 scan-worker-2 scanworker[1874]: INFO job=scan_94201 tenant=cust_acme-logistics assets=614 duration=33.1s
+Nov 23 02:19:28 scan-worker-2 scanworker[1874]: INFO job=scan_95933 tenant=cust_harbor-edu assets=734 duration=28.3s
+Nov 23 02:20:04 scan-worker-3 scanworker[2211]: INFO job=scan_84675 tenant=cust_tel-retail assets=799 duration=40.8s
+Nov 23 02:20:54 scan-worker-2 scanworker[1874]: INFO job=scan_99496 tenant=cust_tel-retail assets=54 duration=10.1s
+Nov 23 02:21:20 scan-worker-1 scanworker[1874]: INFO job=scan_99971 tenant=cust_medix-health assets=28 duration=15.8s
+Nov 23 02:21:58 scan-worker-3 scanworker[2211]: INFO job=scan_98618 tenant=cust_bluefin-ins assets=426 duration=26.1s
+Nov 23 02:22:04 scan-worker-1 scanworker[1874]: INFO job=scan_92644 tenant=cust_bluefin-ins assets=71 duration=17.1s
+Nov 23 02:22:38 scan-worker-3 scanworker[2211]: INFO job=scan_85346 tenant=cust_orbit-energy assets=473 duration=51.8s
+Nov 23 02:22:50 scan-worker-1 scanworker[1874]: INFO job=scan_88045 tenant=cust_nordbank assets=390 duration=26.8s
+Nov 23 02:22:54 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=171 cpu=93%
+Nov 23 02:23:28 scan-worker-1 scanworker[1874]: INFO job=scan_91199 tenant=cust_bluefin-ins assets=466 duration=18.4s
+Nov 23 02:23:34 scan-worker-3 scanworker[2211]: INFO job=scan_95227 tenant=cust_orbit-energy assets=468 duration=41.1s
+Nov 23 02:23:42 scan-worker-3 scanworker[2211]: INFO job=scan_84318 tenant=cust_orbit-energy assets=261 duration=46.0s
+Nov 23 02:23:49 scan-worker-2 scanworker[1874]: INFO job=scan_99589 tenant=cust_kestrel-media assets=893 duration=36.7s
+Nov 23 02:23:51 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=119 cpu=96%
+Nov 23 02:24:05 scan-worker-1 scanworker[1874]: INFO job=scan_81358 tenant=cust_orbit-energy assets=794 duration=56.2s
+Nov 23 02:24:29 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=119 cpu=88%
+Nov 23 02:24:34 scan-worker-3 scanworker[2211]: INFO job=scan_84788 tenant=cust_tel-retail assets=196 duration=56.9s
+Nov 23 02:24:46 scan-worker-3 scanworker[2211]: INFO job=scan_97150 tenant=cust_acme-logistics assets=51 duration=59.7s
+Nov 23 02:25:01 scan-worker-3 scanworker[2211]: INFO job=scan_87582 tenant=cust_acme-logistics assets=757 duration=39.6s
+Nov 23 02:25:04 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=190 cpu=87%
+Nov 23 02:26:43 scan-worker-3 scanworker[2211]: INFO job=scan_97124 tenant=cust_bluefin-ins assets=418 duration=34.3s
+Nov 23 02:27:19 scan-worker-3 scanworker[2211]: INFO job=scan_97780 tenant=cust_nordbank assets=39 duration=6.1s
+Nov 23 02:27:46 scan-worker-1 scanworker[1874]: INFO job=scan_98630 tenant=cust_nordbank assets=565 duration=38.5s
+Nov 23 02:27:47 scan-worker-2 scanworker[1874]: INFO job=scan_82784 tenant=cust_acme-logistics assets=428 duration=20.9s
+Nov 23 02:27:52 scan-worker-3 scanworker[2211]: INFO job=scan_96818 tenant=cust_orbit-energy assets=248 duration=51.5s
+Nov 23 02:28:18 scan-worker-3 scanworker[2211]: INFO job=scan_80095 tenant=cust_nordbank assets=367 duration=49.5s
+Nov 23 02:28:34 scan-worker-3 scanworker[2211]: INFO job=scan_83086 tenant=cust_bluefin-ins assets=440 duration=45.1s
+Nov 23 02:28:34 scan-worker-1 scanworker[1874]: INFO job=scan_87252 tenant=cust_medix-health assets=190 duration=19.8s
+Nov 23 02:29:18 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=188 cpu=96%
+Nov 23 02:29:29 scan-worker-1 scanworker[1874]: INFO job=scan_88301 tenant=cust_harbor-edu assets=766 duration=37.4s
+Nov 23 02:29:33 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=139 cpu=97%
+Nov 23 02:29:41 scan-worker-3 scanworker[2211]: INFO job=scan_83753 tenant=cust_tel-retail assets=28 duration=34.1s
+Nov 23 02:30:12 scan-worker-3 scanworker[2211]: INFO job=scan_85420 tenant=cust_harbor-edu assets=499 duration=35.6s
+Nov 23 02:30:22 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=166 cpu=94%
+Nov 23 02:31:07 scan-worker-1 scanworker[1874]: INFO job=scan_91236 tenant=cust_acme-logistics assets=566 duration=42.3s
+Nov 23 02:31:07 scan-worker-2 scanworker[1874]: INFO job=scan_90757 tenant=cust_tel-retail assets=615 duration=34.7s
+Nov 23 02:31:20 scan-worker-1 scanworker[1874]: INFO job=scan_88128 tenant=cust_tel-retail assets=438 duration=53.2s
+Nov 23 02:31:28 scan-worker-3 scanworker[2211]: INFO job=scan_87096 tenant=cust_acme-logistics assets=536 duration=14.1s
+Nov 23 02:31:41 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=216 cpu=87%
+Nov 23 02:32:00 scan-worker-1 scanworker[1874]: INFO job=scan_81975 tenant=cust_harbor-edu assets=108 duration=19.8s
+Nov 23 02:32:14 scan-worker-3 scanworker[2211]: INFO job=scan_84706 tenant=cust_acme-logistics assets=484 duration=15.4s
+Nov 23 02:32:35 scan-worker-2 scanworker[1874]: INFO job=scan_92480 tenant=cust_nordbank assets=244 duration=37.9s
+Nov 23 02:32:50 scan-worker-3 scanworker[2211]: INFO job=scan_81952 tenant=cust_pinecrest-gov assets=76 duration=50.4s
+Nov 23 02:33:13 scan-worker-3 scanworker[2211]: INFO job=scan_84348 tenant=cust_kestrel-media assets=430 duration=16.8s
+Nov 23 02:33:33 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=141 cpu=90%
+Nov 23 02:32:32 scan-worker-1 scanworker[1874]: INFO job=scan_92228 tenant=cust_bluefin-ins assets=108 duration=33.2s
+Nov 23 02:33:39 scan-worker-3 scanworker[2211]: INFO job=scan_80856 tenant=cust_tel-retail assets=551 duration=58.5s
+Nov 23 02:34:11 scan-worker-3 scanworker[2211]: INFO job=scan_86580 tenant=cust_nordbank assets=296 duration=33.1s
+Nov 23 02:35:15 scan-worker-2 scanworker[1874]: INFO job=scan_84358 tenant=cust_medix-health assets=631 duration=33.6s
+Nov 23 02:35:40 scan-worker-1 scanworker[1874]: INFO job=scan_96347 tenant=cust_bluefin-ins assets=794 duration=22.8s
+Nov 23 02:36:19 scan-worker-2 scanworker[1874]: INFO job=scan_92967 tenant=cust_bluefin-ins assets=526 duration=38.6s
+Nov 23 02:36:52 scan-worker-3 scanworker[2211]: INFO job=scan_87942 tenant=cust_medix-health assets=465 duration=8.6s
+Nov 23 02:37:25 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=141 cpu=88%
+Nov 23 02:37:51 scan-worker-1 scanworker[1874]: INFO job=scan_89845 tenant=cust_orbit-energy assets=794 duration=27.4s
+Nov 23 02:38:02 scan-worker-2 scanworker[1874]: INFO job=scan_99633 tenant=cust_pinecrest-gov assets=833 duration=17.4s
+Nov 23 02:38:09 scan-worker-2 scanworker[1874]: INFO job=scan_91576 tenant=cust_medix-health assets=419 duration=25.7s
+Nov 23 02:38:11 scan-worker-1 scanworker[1874]: INFO job=scan_85692 tenant=cust_acme-logistics assets=753 duration=15.5s
+Nov 23 02:38:37 scan-worker-1 scanworker[1874]: INFO job=scan_85253 tenant=cust_harbor-edu assets=549 duration=8.1s
+Nov 23 02:39:00 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=205 cpu=92%
+Nov 23 02:39:11 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=220 cpu=93%
+Nov 23 02:39:18 scan-worker-2 scanworker[1874]: INFO job=scan_80800 tenant=cust_kestrel-media assets=242 duration=58.3s
+Nov 23 02:39:46 scan-worker-2 scanworker[1874]: INFO job=scan_97527 tenant=cust_nordbank assets=150 duration=19.0s
+Nov 23 02:39:47 scan-worker-1 scanworker[1874]: INFO job=scan_90022 tenant=cust_nordbank assets=697 duration=50.3s
+Nov 23 02:40:09 scan-worker-3 scanworker[2211]: INFO job=scan_85569 tenant=cust_medix-health assets=628 duration=55.3s
+Nov 23 02:41:10 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=121 cpu=91%
+Nov 23 02:41:24 scan-worker-1 scanworker[1874]: INFO job=scan_94540 tenant=cust_acme-logistics assets=32 duration=8.0s
+Nov 23 02:41:24 scan-worker-2 scanworker[1874]: INFO job=scan_95503 tenant=cust_tel-retail assets=193 duration=5.8s
+Nov 23 02:41:30 scan-worker-3 scanworker[2211]: INFO job=scan_99385 tenant=cust_pinecrest-gov assets=127 duration=33.2s
+Nov 23 02:42:36 scan-worker-3 scanworker[2211]: INFO job=scan_97677 tenant=cust_nordbank assets=553 duration=49.2s
+Nov 23 02:42:51 scan-worker-3 scanworker[2211]: INFO job=scan_81465 tenant=cust_nordbank assets=800 duration=5.1s
+Nov 23 02:43:01 scan-worker-1 scanworker[1874]: INFO job=scan_87657 tenant=cust_harbor-edu assets=415 duration=52.3s
+Nov 23 02:43:12 scan-worker-2 scanworker[1874]: INFO job=scan_89732 tenant=cust_medix-health assets=502 duration=10.4s
+Nov 23 02:43:54 scan-worker-3 scanworker[2211]: INFO job=scan_97533 tenant=cust_acme-logistics assets=630 duration=11.5s
+Nov 23 02:44:07 scan-worker-1 scanworker[1874]: INFO job=scan_82065 tenant=cust_acme-logistics assets=218 duration=10.0s
+Nov 23 02:44:21 scan-worker-2 scanworker[1874]: INFO job=scan_86124 tenant=cust_nordbank assets=639 duration=48.8s
+Nov 23 02:44:21 scan-worker-2 scanworker[1874]: INFO job=scan_90419 tenant=cust_kestrel-media assets=229 duration=38.8s
+Nov 23 02:44:30 scan-worker-2 scanworker[1874]: INFO job=scan_85396 tenant=cust_acme-logistics assets=496 duration=27.6s
+Nov 23 02:44:44 scan-worker-2 scanworker[1874]: INFO job=scan_82581 tenant=cust_harbor-edu assets=529 duration=7.8s
+Nov 23 02:45:06 scan-worker-1 scanworker[1874]: INFO job=scan_91793 tenant=cust_nordbank assets=468 duration=20.3s
+Nov 23 02:45:07 scan-worker-1 scanworker[1874]: INFO job=scan_84187 tenant=cust_tel-retail assets=489 duration=5.8s
+Nov 23 02:45:22 scan-worker-1 scanworker[1874]: INFO job=scan_97677 tenant=cust_nordbank assets=885 duration=22.8s
+Nov 23 02:46:16 scan-worker-1 scanworker[1874]: INFO job=scan_84472 tenant=cust_acme-logistics assets=354 duration=10.4s
+Nov 23 02:46:19 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=184 cpu=93%
+Nov 23 02:46:22 scan-worker-3 scanworker[2211]: INFO job=scan_88621 tenant=cust_tel-retail assets=63 duration=41.1s
+Nov 23 02:46:36 scan-worker-1 scanworker[1874]: INFO job=scan_93870 tenant=cust_medix-health assets=731 duration=22.4s
+Nov 23 02:47:05 scan-worker-1 scanworker[1874]: INFO job=scan_96947 tenant=cust_nordbank assets=57 duration=48.0s
+Nov 23 02:47:53 scan-worker-3 scanworker[2211]: INFO job=scan_91711 tenant=cust_tel-retail assets=530 duration=57.3s
+Nov 23 02:48:22 scan-worker-3 scanworker[2211]: INFO job=scan_87000 tenant=cust_orbit-energy assets=593 duration=55.4s
+Nov 23 02:48:54 scan-worker-2 scanworker[1874]: INFO job=scan_93273 tenant=cust_kestrel-media assets=478 duration=28.0s
+Nov 23 02:50:01 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=127 cpu=97%
+Nov 23 02:50:10 scan-worker-2 scanworker[1874]: INFO job=scan_87149 tenant=cust_pinecrest-gov assets=445 duration=50.5s
+Nov 23 02:50:22 scan-worker-1 scanworker[1874]: INFO job=scan_96371 tenant=cust_medix-health assets=666 duration=30.4s
+Nov 23 02:51:23 scan-worker-2 scanworker[1874]: INFO job=scan_86599 tenant=cust_acme-logistics assets=397 duration=10.6s
+Nov 23 02:51:41 scan-worker-3 scanworker[2211]: INFO job=scan_88967 tenant=cust_medix-health assets=893 duration=10.4s
+Nov 23 02:51:46 scan-worker-3 scanworker[2211]: INFO job=scan_89219 tenant=cust_pinecrest-gov assets=827 duration=59.2s
+Nov 23 02:51:47 scan-worker-1 scanworker[1874]: INFO job=scan_87011 tenant=cust_acme-logistics assets=681 duration=44.3s
+Nov 23 02:51:48 scan-worker-1 scanworker[1874]: INFO job=scan_90064 tenant=cust_acme-logistics assets=751 duration=59.5s
+Nov 23 02:51:56 scan-worker-1 scanworker[1874]: INFO job=scan_87422 tenant=cust_pinecrest-gov assets=764 duration=59.6s
+Nov 23 02:52:37 scan-worker-2 scanworker[1874]: INFO job=scan_84146 tenant=cust_kestrel-media assets=176 duration=48.6s
+Nov 23 02:52:40 scan-worker-1 scanworker[1874]: INFO job=scan_81755 tenant=cust_nordbank assets=76 duration=27.9s
+Nov 23 02:52:50 scan-worker-3 scanworker[2211]: INFO job=scan_92829 tenant=cust_orbit-energy assets=673 duration=20.0s
+Nov 23 02:52:54 scan-worker-2 scanworker[1874]: INFO job=scan_94494 tenant=cust_kestrel-media assets=298 duration=23.3s
+Nov 23 02:53:06 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=150 cpu=92%
+Nov 23 02:53:09 scan-worker-1 scanworker[1874]: INFO job=scan_87613 tenant=cust_medix-health assets=553 duration=50.3s
+Nov 23 02:53:14 scan-worker-1 scanworker[1874]: INFO job=scan_84048 tenant=cust_harbor-edu assets=281 duration=31.1s
+Nov 23 02:53:28 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=179 cpu=94%
+Nov 23 02:53:39 scan-worker-2 scanworker[1874]: INFO job=scan_90935 tenant=cust_acme-logistics assets=204 duration=44.7s
+Nov 23 02:53:47 scan-worker-2 scanworker[1874]: INFO job=scan_97843 tenant=cust_nordbank assets=108 duration=42.5s
+Nov 23 02:53:51 scan-worker-2 scanworker[1874]: INFO job=scan_99986 tenant=cust_harbor-edu assets=870 duration=26.8s
+Nov 23 02:54:12 scan-worker-1 scanworker[1874]: INFO job=scan_81061 tenant=cust_medix-health assets=491 duration=21.5s
+Nov 23 02:54:55 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=97 cpu=90%
+Nov 23 02:54:56 scan-worker-3 scanworker[2211]: INFO job=scan_82896 tenant=cust_harbor-edu assets=764 duration=24.7s
+Nov 23 02:55:08 scan-worker-3 scanworker[2211]: INFO job=scan_82573 tenant=cust_acme-logistics assets=698 duration=25.0s
+Nov 23 02:55:32 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=160 cpu=96%
+Nov 23 02:55:50 scan-worker-3 scanworker[2211]: INFO job=scan_89751 tenant=cust_pinecrest-gov assets=100 duration=41.8s
+Nov 23 02:55:56 scan-worker-2 scanworker[1874]: INFO job=scan_97054 tenant=cust_bluefin-ins assets=747 duration=16.8s
+Nov 23 02:56:04 scan-worker-3 scanworker[2211]: INFO job=scan_84243 tenant=cust_bluefin-ins assets=656 duration=59.1s
+Nov 23 02:56:05 scan-worker-1 scanworker[1874]: INFO job=scan_91107 tenant=cust_bluefin-ins assets=836 duration=12.0s
+Nov 23 02:56:06 scan-worker-2 scanworker[1874]: INFO job=scan_80340 tenant=cust_kestrel-media assets=441 duration=11.8s
+Nov 23 02:56:49 scan-worker-1 scanworker[1874]: INFO job=scan_87080 tenant=cust_acme-logistics assets=778 duration=27.0s
+Nov 23 02:56:50 scan-worker-2 scanworker[1874]: INFO job=scan_87030 tenant=cust_orbit-energy assets=287 duration=8.3s
+Nov 23 02:57:25 scan-worker-1 scanworker[1874]: INFO job=scan_92956 tenant=cust_tel-retail assets=26 duration=34.0s
+Nov 23 02:58:17 scan-worker-2 scanworker[1874]: INFO job=scan_81757 tenant=cust_tel-retail assets=315 duration=37.2s
+Nov 23 02:58:28 scan-worker-3 scanworker[2211]: INFO job=scan_94919 tenant=cust_orbit-energy assets=657 duration=55.8s
+Nov 23 02:58:41 scan-worker-3 scanworker[2211]: INFO job=scan_89335 tenant=cust_tel-retail assets=204 duration=38.0s
+Nov 23 02:58:57 scan-worker-1 scanworker[1874]: INFO job=scan_85679 tenant=cust_tel-retail assets=248 duration=39.5s
+Nov 23 02:58:59 scan-worker-1 scanworker[1874]: INFO job=scan_83118 tenant=cust_medix-health assets=727 duration=26.3s
+Nov 23 02:59:48 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=151 cpu=86%
+Nov 23 02:59:58 scan-worker-3 scanworker[2211]: INFO job=scan_94024 tenant=cust_bluefin-ins assets=158 duration=33.4s
+Nov 23 03:00:09 scan-worker-2 scanworker[1874]: INFO job=scan_81786 tenant=cust_kestrel-media assets=430 duration=22.5s
+Nov 23 03:00:13 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=119 cpu=93%
+Nov 23 03:00:15 scan-worker-3 scanworker[2211]: INFO job=scan_82349 tenant=cust_nordbank assets=598 duration=12.5s
+Nov 23 03:00:27 scan-worker-2 scanworker[1874]: INFO job=scan_96894 tenant=cust_acme-logistics assets=865 duration=14.9s
+Nov 23 03:00:34 scan-worker-3 scanworker[2211]: INFO job=scan_96341 tenant=cust_orbit-energy assets=739 duration=22.0s
+Nov 23 03:00:36 scan-worker-3 scanworker[2211]: INFO job=scan_87698 tenant=cust_nordbank assets=526 duration=14.9s
+Nov 23 03:01:27 scan-worker-2 scanworker[1874]: INFO job=scan_98088 tenant=cust_orbit-energy assets=305 duration=46.0s
+Nov 23 03:01:30 scan-worker-1 scanworker[1874]: INFO job=scan_93691 tenant=cust_orbit-energy assets=609 duration=16.6s
+Nov 23 03:01:40 scan-worker-3 scanworker[2211]: INFO job=scan_86418 tenant=cust_medix-health assets=44 duration=57.1s
+Nov 23 03:02:06 scan-worker-2 scanworker[1874]: INFO job=scan_80210 tenant=cust_medix-health assets=168 duration=19.0s
+Nov 23 03:02:48 scan-worker-2 scanworker[1874]: INFO job=scan_83830 tenant=cust_nordbank assets=275 duration=31.3s
+Nov 23 03:03:42 scan-worker-3 scanworker[2211]: INFO job=scan_94057 tenant=cust_nordbank assets=401 duration=11.6s
+Nov 23 03:03:44 scan-worker-2 scanworker[1874]: INFO job=scan_86123 tenant=cust_medix-health assets=79 duration=18.2s
+Nov 23 03:04:03 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=197 cpu=91%
+Nov 23 03:02:09 scan-worker-3 scanworker[2211]: INFO job=scan_91764 tenant=cust_medix-health assets=750 duration=53.4s
+Nov 23 03:04:08 scan-worker-2 scanworker[1874]: INFO job=scan_93076 tenant=cust_medix-health assets=755 duration=52.7s
+Nov 23 03:04:09 scan-worker-2 scanworker[1874]: INFO job=scan_99293 tenant=cust_bluefin-ins assets=627 duration=9.6s
+Nov 23 03:04:40 scan-worker-3 scanworker[2211]: INFO job=scan_99960 tenant=cust_harbor-edu assets=175 duration=39.3s
+Nov 23 03:04:50 scan-worker-2 scanworker[1874]: INFO job=scan_97854 tenant=cust_acme-logistics assets=488 duration=53.0s
+Nov 23 03:04:55 scan-worker-2 scanworker[1874]: INFO job=scan_94534 tenant=cust_orbit-energy assets=234 duration=5.5s
+Nov 23 03:04:58 scan-worker-2 scanworker[1874]: INFO job=scan_99452 tenant=cust_nordbank assets=810 duration=46.5s
+Nov 23 03:05:34 scan-worker-2 scanworker[1874]: INFO job=scan_82117 tenant=cust_tel-retail assets=65 duration=57.4s
+Nov 23 03:06:39 scan-worker-1 scanworker[1874]: INFO job=scan_90386 tenant=cust_nordbank assets=379 duration=31.7s
+Nov 23 03:07:01 scan-worker-2 scanworker[1874]: INFO job=scan_85316 tenant=cust_acme-logistics assets=613 duration=29.5s
+Nov 23 03:07:21 scan-worker-1 scanworker[1874]: INFO job=scan_83036 tenant=cust_tel-retail assets=611 duration=23.3s
+Nov 23 03:07:39 scan-worker-2 scanworker[1874]: INFO job=scan_99040 tenant=cust_nordbank assets=610 duration=43.9s
+Nov 23 03:07:49 scan-worker-2 scanworker[1874]: INFO job=scan_82336 tenant=cust_medix-health assets=59 duration=35.7s
+Nov 23 03:08:08 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=158 cpu=91%
+Nov 23 03:08:54 scan-worker-2 scanworker[1874]: INFO job=scan_92186 tenant=cust_nordbank assets=847 duration=14.1s
+Nov 23 03:09:11 scan-worker-2 scanworker[1874]: INFO job=scan_92104 tenant=cust_pinecrest-gov assets=467 duration=44.6s
+Nov 23 03:09:19 scan-worker-3 scanworker[2211]: INFO job=scan_92315 tenant=cust_acme-logistics assets=368 duration=19.5s
+Nov 23 03:09:29 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=168 cpu=96%
+Nov 23 03:09:43 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=179 cpu=88%
+Nov 23 03:10:05 scan-worker-3 scanworker[2211]: INFO job=scan_94311 tenant=cust_acme-logistics assets=540 duration=18.3s
+Nov 23 03:10:13 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=182 cpu=87%
+Nov 23 03:10:15 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=144 cpu=91%
+Nov 23 03:10:29 scan-worker-1 scanworker[1874]: INFO job=scan_94232 tenant=cust_medix-health assets=820 duration=33.6s
+Nov 23 03:10:38 scan-worker-1 scanworker[1874]: INFO job=scan_94993 tenant=cust_tel-retail assets=454 duration=37.5s
+Nov 23 03:10:46 scan-worker-3 scanworker[2211]: INFO job=scan_94126 tenant=cust_nordbank assets=675 duration=56.6s
+Nov 23 03:12:05 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=94 cpu=89%
+Nov 23 03:12:31 scan-worker-2 scanworker[1874]: INFO job=scan_84274 tenant=cust_nordbank assets=748 duration=11.3s
+Nov 23 03:12:36 scan-worker-1 scanworker[1874]: INFO job=scan_94284 tenant=cust_harbor-edu assets=900 duration=27.8s
+Nov 23 03:12:50 scan-worker-3 scanworker[2211]: INFO job=scan_80359 tenant=cust_acme-logistics assets=643 duration=40.6s
+Nov 23 03:12:57 scan-worker-3 scanworker[2211]: INFO job=scan_83257 tenant=cust_orbit-energy assets=243 duration=33.7s
+Nov 23 03:13:36 scan-worker-1 scanworker[1874]: INFO job=scan_98452 tenant=cust_acme-logistics assets=724 duration=18.6s
+Nov 23 03:14:06 scan-worker-2 scanworker[1874]: INFO job=scan_99827 tenant=cust_harbor-edu assets=105 duration=14.8s
+Nov 23 03:14:30 scan-worker-3 scanworker[2211]: INFO job=scan_96799 tenant=cust_orbit-energy assets=505 duration=31.6s
+Nov 23 03:14:34 scan-worker-2 scanworker[1874]: INFO job=scan_97491 tenant=cust_harbor-edu assets=748 duration=24.3s
+Nov 23 03:14:48 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=135 cpu=95%
+Nov 23 03:15:04 scan-worker-3 scanworker[2211]: INFO job=scan_90713 tenant=cust_acme-logistics assets=514 duration=53.4s
+Nov 23 03:15:13 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=128 cpu=93%
+Nov 23 03:15:19 scan-worker-2 scanworker[1874]: INFO job=scan_86236 tenant=cust_medix-health assets=331 duration=42.4s
+Nov 23 03:15:28 scan-worker-3 scanworker[2211]: INFO job=scan_86486 tenant=cust_acme-logistics assets=230 duration=58.7s
+Nov 23 03:15:35 scan-worker-3 scanworker[2211]: INFO job=scan_80972 tenant=cust_acme-logistics assets=732 duration=41.6s
+Nov 23 03:15:39 scan-worker-1 scanworker[1874]: INFO job=scan_86481 tenant=cust_acme-logistics assets=555 duration=5.2s
+Nov 23 03:16:11 scan-worker-3 scanworker[2211]: INFO job=scan_90384 tenant=cust_nordbank assets=119 duration=6.7s
+Nov 23 03:16:14 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=97 cpu=90%
+Nov 23 03:16:18 scan-worker-3 scanworker[2211]: INFO job=scan_95608 tenant=cust_bluefin-ins assets=124 duration=37.7s
+Nov 23 03:17:11 scan-worker-2 scanworker[1874]: INFO job=scan_94720 tenant=cust_acme-logistics assets=657 duration=57.2s
+Nov 23 03:17:13 scan-worker-2 scanworker[1874]: INFO job=scan_82374 tenant=cust_acme-logistics assets=190 duration=55.5s
+Nov 23 03:17:14 scan-worker-3 scanworker[2211]: INFO job=scan_98108 tenant=cust_nordbank assets=527 duration=38.1s
+Nov 23 03:17:23 scan-worker-2 scanworker[1874]: INFO job=scan_95448 tenant=cust_nordbank assets=524 duration=51.8s
+Nov 23 03:17:42 scan-worker-2 scanworker[1874]: INFO job=scan_89725 tenant=cust_pinecrest-gov assets=49 duration=7.0s
+Nov 23 03:17:52 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=97 cpu=88%
+Nov 23 03:17:57 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=209 cpu=94%
+Nov 23 03:18:11 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=139 cpu=97%
+Nov 23 03:18:19 scan-worker-3 scanworker[2211]: INFO job=scan_89156 tenant=cust_orbit-energy assets=342 duration=43.1s
+Nov 23 03:18:48 scan-worker-1 scanworker[1874]: INFO job=scan_82911 tenant=cust_medix-health assets=551 duration=26.3s
+Nov 23 03:19:07 scan-worker-2 scanworker[1874]: INFO job=scan_86291 tenant=cust_nordbank assets=766 duration=42.4s
+Nov 23 03:19:29 scan-worker-2 scanworker[1874]: INFO job=scan_91384 tenant=cust_pinecrest-gov assets=839 duration=14.0s
+Nov 23 03:19:31 scan-worker-3 scanworker[2211]: INFO job=scan_99014 tenant=cust_nordbank assets=157 duration=21.6s
+Nov 23 03:19:42 scan-worker-1 scanworker[1874]: INFO job=scan_90667 tenant=cust_orbit-energy assets=242 duration=45.7s
+Nov 23 03:19:49 scan-worker-3 scanworker[2211]: INFO job=scan_90935 tenant=cust_harbor-edu assets=873 duration=46.1s
+Nov 23 03:19:51 scan-worker-2 scanworker[1874]: INFO job=scan_93072 tenant=cust_acme-logistics assets=444 duration=43.7s
+Nov 23 03:19:55 scan-worker-1 scanworker[1874]: INFO job=scan_84275 tenant=cust_pinecrest-gov assets=809 duration=18.8s
+Nov 23 03:20:10 scan-worker-1 scanworker[1874]: INFO job=scan_87402 tenant=cust_kestrel-media assets=387 duration=29.3s
+Nov 23 03:20:13 scan-worker-1 scanworker[1874]: INFO job=scan_99024 tenant=cust_nordbank assets=647 duration=42.0s
+Nov 23 03:20:16 scan-worker-2 scanworker[1874]: INFO job=scan_93372 tenant=cust_harbor-edu assets=767 duration=51.1s
+Nov 23 03:20:19 scan-worker-3 scanworker[2211]: INFO job=scan_98539 tenant=cust_kestrel-media assets=299 duration=36.3s
+Nov 23 03:20:28 scan-worker-3 scanworker[2211]: INFO job=scan_90422 tenant=cust_nordbank assets=391 duration=49.6s
+Nov 23 03:21:07 scan-worker-2 scanworker[1874]: INFO job=scan_97342 tenant=cust_nordbank assets=858 duration=28.1s
+Nov 23 03:21:21 scan-worker-2 scanworker[1874]: INFO job=scan_81808 tenant=cust_bluefin-ins assets=352 duration=53.3s
+Nov 23 03:21:44 scan-worker-3 scanworker[2211]: INFO job=scan_99011 tenant=cust_bluefin-ins assets=761 duration=21.4s
+Nov 23 03:21:52 scan-worker-2 scanworker[1874]: INFO job=scan_91109 tenant=cust_bluefin-ins assets=627 duration=39.1s
+Nov 23 03:21:52 scan-worker-3 scanworker[2211]: INFO job=scan_95623 tenant=cust_acme-logistics assets=296 duration=39.8s
+Nov 23 03:20:50 scan-worker-2 scanworker[1874]: INFO job=scan_86997 tenant=cust_nordbank assets=183 duration=11.0s
+Nov 23 03:21:54 scan-worker-1 scanworker[1874]: INFO job=scan_80806 tenant=cust_acme-logistics assets=562 duration=7.1s
+Nov 23 03:22:02 scan-worker-3 scanworker[2211]: INFO job=scan_88715 tenant=cust_bluefin-ins assets=667 duration=31.8s
+Nov 23 03:23:12 scan-worker-3 scanworker[2211]: INFO job=scan_81592 tenant=cust_nordbank assets=797 duration=40.5s
+Nov 23 03:23:17 scan-worker-1 scanworker[1874]: INFO job=scan_84004 tenant=cust_pinecrest-gov assets=512 duration=24.8s
+Nov 23 03:23:30 scan-worker-1 scanworker[1874]: INFO job=scan_93694 tenant=cust_bluefin-ins assets=783 duration=30.3s
+Nov 23 03:23:33 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=194 cpu=88%
+Nov 23 03:23:33 scan-worker-2 scanworker[1874]: INFO job=scan_80058 tenant=cust_kestrel-media assets=478 duration=28.8s
+Nov 23 03:25:59 scan-worker-1 scanworker[1874]: INFO job=scan_99534 tenant=cust_nordbank assets=208 duration=59.6s
+Nov 23 03:26:14 scan-worker-2 scanworker[1874]: INFO job=scan_98462 tenant=cust_nordbank assets=719 duration=40.8s
+Nov 23 03:26:20 scan-worker-1 scanworker[1874]: INFO job=scan_88225 tenant=cust_tel-retail assets=269 duration=24.1s
+Nov 23 03:26:42 scan-worker-1 scanworker[1874]: INFO job=scan_83163 tenant=cust_nordbank assets=377 duration=36.3s
+Nov 23 03:26:55 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=209 cpu=94%
+Nov 23 03:27:12 scan-worker-3 scanworker[2211]: INFO job=scan_84927 tenant=cust_acme-logistics assets=647 duration=15.5s
+Nov 23 03:27:12 scan-worker-2 scanworker[1874]: INFO job=scan_81063 tenant=cust_nordbank assets=687 duration=9.1s
+Nov 23 03:27:33 scan-worker-1 scanworker[1874]: INFO job=scan_89634 tenant=cust_nordbank assets=515 duration=44.9s
+Nov 23 03:27:47 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=130 cpu=95%
+Nov 23 03:28:11 scan-worker-3 scanworker[2211]: INFO job=scan_90826 tenant=cust_harbor-edu assets=385 duration=45.5s
+Nov 23 03:28:36 scan-worker-2 scanworker[1874]: INFO job=scan_81452 tenant=cust_acme-logistics assets=147 duration=31.3s
+Nov 23 03:28:37 scan-worker-2 scanworker[1874]: INFO job=scan_83281 tenant=cust_nordbank assets=694 duration=26.8s
+Nov 23 03:29:02 scan-worker-1 scanworker[1874]: INFO job=scan_81022 tenant=cust_medix-health assets=574 duration=35.9s
+Nov 23 03:29:07 scan-worker-3 scanworker[2211]: INFO job=scan_92546 tenant=cust_harbor-edu assets=46 duration=26.5s
+Nov 23 03:29:08 scan-worker-2 scanworker[1874]: INFO job=scan_96240 tenant=cust_acme-logistics assets=290 duration=27.9s
+Nov 23 03:29:30 scan-worker-2 scanworker[1874]: INFO job=scan_99465 tenant=cust_nordbank assets=198 duration=57.3s
+Nov 23 03:29:32 scan-worker-3 scanworker[2211]: INFO job=scan_97922 tenant=cust_medix-health assets=435 duration=6.9s
+Nov 23 03:30:07 scan-worker-1 scanworker[1874]: INFO job=scan_93106 tenant=cust_kestrel-media assets=331 duration=18.8s
+Nov 23 03:30:26 scan-worker-1 scanworker[1874]: INFO job=scan_94044 tenant=cust_orbit-energy assets=395 duration=43.8s
+Nov 23 03:31:18 scan-worker-2 scanworker[1874]: INFO job=scan_82963 tenant=cust_bluefin-ins assets=389 duration=11.3s
+Nov 23 03:31:33 scan-worker-3 scanworker[2211]: INFO job=scan_96992 tenant=cust_tel-retail assets=243 duration=17.7s
+Nov 23 03:31:34 scan-worker-2 scanworker[1874]: INFO job=scan_95102 tenant=cust_bluefin-ins assets=735 duration=47.8s
+Nov 23 03:31:36 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=111 cpu=92%
+Nov 23 03:31:47 scan-worker-3 scanworker[2211]: INFO job=scan_88704 tenant=cust_medix-health assets=550 duration=29.1s
+Nov 23 03:31:51 scan-worker-3 scanworker[2211]: INFO job=scan_98654 tenant=cust_tel-retail assets=776 duration=9.4s
+Nov 23 03:31:57 scan-worker-1 scanworker[1874]: INFO job=scan_82403 tenant=cust_nordbank assets=675 duration=29.9s
+Nov 23 03:32:49 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=122 cpu=94%
+Nov 23 03:33:00 scan-worker-2 scanworker[1874]: INFO job=scan_91087 tenant=cust_bluefin-ins assets=873 duration=5.0s
+Nov 23 03:34:03 scan-worker-2 scanworker[1874]: INFO job=scan_95579 tenant=cust_medix-health assets=485 duration=46.6s
+Nov 23 03:34:33 scan-worker-1 scanworker[1874]: INFO job=scan_85203 tenant=cust_acme-logistics assets=435 duration=13.7s
+Nov 23 03:34:58 scan-worker-2 scanworker[1874]: INFO job=scan_88006 tenant=cust_nordbank assets=52 duration=50.8s
+Nov 23 03:35:07 scan-worker-1 scanworker[1874]: INFO job=scan_98355 tenant=cust_medix-health assets=25 duration=6.7s
+Nov 23 03:35:19 scan-worker-2 scanworker[1874]: INFO job=scan_82088 tenant=cust_medix-health assets=699 duration=4.2s
+Nov 23 03:36:16 scan-worker-2 scanworker[1874]: INFO job=scan_94973 tenant=cust_tel-retail assets=491 duration=28.1s
+Nov 23 03:37:01 scan-worker-2 scanworker[1874]: INFO job=scan_96145 tenant=cust_nordbank assets=619 duration=20.6s
+Nov 23 03:37:56 scan-worker-3 scanworker[2211]: INFO job=scan_90020 tenant=cust_nordbank assets=501 duration=12.4s
+Nov 23 03:38:38 scan-worker-3 scanworker[2211]: INFO job=scan_91143 tenant=cust_orbit-energy assets=614 duration=9.2s
+Nov 23 03:39:12 scan-worker-3 scanworker[2211]: INFO job=scan_92949 tenant=cust_nordbank assets=345 duration=28.9s
+Nov 23 03:39:16 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=154 cpu=86%
+Nov 23 03:40:56 scan-worker-3 scanworker[2211]: INFO job=scan_84476 tenant=cust_tel-retail assets=663 duration=9.2s
+Nov 23 03:41:23 scan-worker-2 scanworker[1874]: INFO job=scan_97632 tenant=cust_medix-health assets=728 duration=13.8s
+Nov 23 03:41:25 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=205 cpu=96%
+Nov 23 03:39:52 scan-worker-1 scanworker[1874]: INFO job=scan_93585 tenant=cust_orbit-energy assets=555 duration=20.3s
+Nov 23 03:41:26 scan-worker-2 scanworker[1874]: INFO job=scan_99733 tenant=cust_pinecrest-gov assets=877 duration=56.9s
+Nov 23 03:41:31 scan-worker-3 scanworker[2211]: INFO job=scan_87728 tenant=cust_harbor-edu assets=755 duration=43.8s
+Nov 23 03:41:53 scan-worker-2 scanworker[1874]: INFO job=scan_99796 tenant=cust_bluefin-ins assets=423 duration=8.3s
+Nov 23 03:42:32 scan-worker-3 scanworker[2211]: INFO job=scan_84856 tenant=cust_nordbank assets=260 duration=27.5s
+Nov 23 03:42:35 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=95 cpu=97%
+Nov 23 03:42:58 scan-worker-2 scanworker[1874]: INFO job=scan_83883 tenant=cust_acme-logistics assets=436 duration=39.6s
+Nov 23 03:43:01 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=157 cpu=96%
+Nov 23 03:43:04 scan-worker-3 scanworker[2211]: INFO job=scan_95592 tenant=cust_bluefin-ins assets=435 duration=15.4s
+Nov 23 03:43:22 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=219 cpu=94%
+Nov 23 03:43:34 scan-worker-2 scanworker[1874]: INFO job=scan_92060 tenant=cust_kestrel-media assets=69 duration=34.0s
+Nov 23 03:43:56 scan-worker-3 scanworker[2211]: INFO job=scan_90845 tenant=cust_orbit-energy assets=604 duration=56.4s
+Nov 23 03:44:10 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=108 cpu=94%
+Nov 23 03:44:11 scan-worker-2 scanworker[1874]: INFO job=scan_98053 tenant=cust_orbit-energy assets=888 duration=6.3s
+Nov 23 03:44:51 scan-worker-2 scanworker[1874]: INFO job=scan_90966 tenant=cust_kestrel-media assets=135 duration=12.6s
+Nov 23 03:44:56 scan-worker-2 scanworker[1874]: INFO job=scan_90225 tenant=cust_nordbank assets=61 duration=30.5s
+Nov 23 03:45:26 scan-worker-2 scanworker[1874]: INFO job=scan_84518 tenant=cust_orbit-energy assets=802 duration=22.5s
+Nov 23 03:45:40 scan-worker-2 scanworker[1874]: INFO job=scan_85478 tenant=cust_pinecrest-gov assets=715 duration=11.3s
+Nov 23 03:45:51 scan-worker-3 scanworker[2211]: INFO job=scan_97808 tenant=cust_tel-retail assets=47 duration=40.5s
+Nov 23 03:46:03 scan-worker-1 scanworker[1874]: INFO job=scan_84638 tenant=cust_nordbank assets=495 duration=57.9s
+Nov 23 03:47:19 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=148 cpu=91%
+Nov 23 03:47:40 scan-worker-1 scanworker[1874]: INFO job=scan_97181 tenant=cust_nordbank assets=484 duration=28.3s
+Nov 23 03:47:43 scan-worker-2 scanworker[1874]: INFO job=scan_97240 tenant=cust_bluefin-ins assets=98 duration=22.0s
+Nov 23 03:48:24 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=173 cpu=93%
+Nov 23 03:51:27 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=125 cpu=86%
+Nov 23 03:51:29 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=125 cpu=89%
+Nov 23 03:51:33 scan-worker-2 scanworker[1874]: INFO job=scan_82934 tenant=cust_nordbank assets=274 duration=48.3s
+Nov 23 03:51:51 scan-worker-3 scanworker[2211]: INFO job=scan_89156 tenant=cust_pinecrest-gov assets=164 duration=6.3s
+Nov 23 03:51:56 scan-worker-3 scanworker[2211]: INFO job=scan_98834 tenant=cust_medix-health assets=817 duration=39.6s
+Nov 23 03:52:07 scan-worker-1 scanworker[1874]: INFO job=scan_89597 tenant=cust_medix-health assets=389 duration=23.6s
+Nov 23 03:52:07 scan-worker-1 scanworker[1874]: INFO job=scan_86071 tenant=cust_acme-logistics assets=169 duration=37.6s
+Nov 23 03:52:08 scan-worker-3 scanworker[2211]: INFO job=scan_83520 tenant=cust_tel-retail assets=341 duration=53.9s
+Nov 23 03:52:43 scan-worker-2 scanworker[1874]: INFO job=scan_95705 tenant=cust_nordbank assets=548 duration=53.2s
+Nov 23 03:53:20 scan-worker-1 scanworker[1874]: INFO job=scan_90386 tenant=cust_harbor-edu assets=469 duration=57.1s
+Nov 23 03:53:23 scan-worker-2 scanworker[1874]: INFO job=scan_92701 tenant=cust_acme-logistics assets=141 duration=35.1s
+Nov 23 03:53:30 scan-worker-2 scanworker[1874]: INFO job=scan_88955 tenant=cust_medix-health assets=157 duration=29.8s
+Nov 23 03:53:36 scan-worker-3 scanworker[2211]: INFO job=scan_90592 tenant=cust_bluefin-ins assets=446 duration=21.2s
+Nov 23 03:53:41 scan-worker-2 scanworker[1874]: INFO job=scan_98852 tenant=cust_medix-health assets=241 duration=58.0s
+Nov 23 03:53:45 scan-worker-3 scanworker[2211]: INFO job=scan_94046 tenant=cust_acme-logistics assets=491 duration=41.1s
+Nov 23 03:53:57 scan-worker-1 scanworker[1874]: INFO job=scan_85333 tenant=cust_harbor-edu assets=595 duration=43.4s
+Nov 23 03:54:09 scan-worker-3 scanworker[2211]: INFO job=scan_87386 tenant=cust_orbit-energy assets=230 duration=50.1s
+Nov 23 03:54:17 scan-worker-1 scanworker[1874]: INFO job=scan_90991 tenant=cust_harbor-edu assets=534 duration=18.6s
+Nov 23 03:54:18 scan-worker-1 scanworker[1874]: INFO job=scan_98809 tenant=cust_pinecrest-gov assets=93 duration=37.0s
+Nov 23 03:54:38 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=141 cpu=86%
+Nov 23 03:54:39 scan-worker-2 scanworker[1874]: INFO job=scan_91857 tenant=cust_kestrel-media assets=412 duration=57.6s
+Nov 23 03:55:05 scan-worker-2 scanworker[1874]: INFO job=scan_99870 tenant=cust_tel-retail assets=861 duration=19.7s
+Nov 23 03:56:00 scan-worker-1 scanworker[1874]: INFO job=scan_86807 tenant=cust_kestrel-media assets=478 duration=55.1s
+Nov 23 03:57:02 scan-worker-1 scanworker[1874]: INFO job=scan_93304 tenant=cust_orbit-energy assets=53 duration=54.6s
+Nov 23 03:57:05 scan-worker-2 scanworker[1874]: INFO job=scan_84582 tenant=cust_nordbank assets=714 duration=26.0s
+Nov 23 03:57:17 scan-worker-1 scanworker[1874]: INFO job=scan_82731 tenant=cust_medix-health assets=295 duration=30.6s
+Nov 23 03:58:08 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=216 cpu=87%
+Nov 23 03:58:47 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=158 cpu=87%
+Nov 23 03:58:58 scan-worker-1 scanworker[1874]: INFO job=scan_96047 tenant=cust_nordbank assets=747 duration=54.5s
+Nov 23 03:59:10 scan-worker-2 scanworker[1874]: INFO job=scan_91911 tenant=cust_nordbank assets=367 duration=53.3s
+Nov 23 03:59:24 scan-worker-3 scanworker[2211]: INFO job=scan_85181 tenant=cust_orbit-energy assets=885 duration=45.7s
+Nov 23 03:59:30 scan-worker-3 scanworker[2211]: INFO job=scan_88405 tenant=cust_harbor-edu assets=833 duration=18.1s
+Nov 23 03:59:31 scan-worker-1 scanworker[1874]: INFO job=scan_86601 tenant=cust_tel-retail assets=507 duration=41.9s
+Nov 23 03:59:33 scan-worker-2 scanworker[1874]: INFO job=scan_84907 tenant=cust_pinecrest-gov assets=320 duration=50.2s
+Nov 23 03:59:36 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=153 cpu=86%
+Nov 23 03:59:41 scan-worker-1 scanworker[1874]: INFO job=scan_85560 tenant=cust_acme-logistics assets=277 duration=23.2s
+Nov 23 04:00:13 scan-worker-3 scanworker[2211]: INFO job=scan_87504 tenant=cust_medix-health assets=104 duration=47.1s
+Nov 23 04:00:35 scan-worker-1 scanworker[1874]: INFO job=scan_84070 tenant=cust_nordbank assets=728 duration=33.6s
+Nov 23 04:00:51 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=92 cpu=92%
+Nov 23 04:00:56 scan-worker-2 scanworker[1874]: INFO job=scan_89504 tenant=cust_acme-logistics assets=792 duration=7.8s
+Nov 23 04:01:02 scan-worker-1 scanworker[1874]: INFO job=scan_91051 tenant=cust_pinecrest-gov assets=514 duration=36.6s
+Nov 23 04:01:36 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=111 cpu=94%
+Nov 23 04:01:46 scan-worker-3 scanworker[2211]: INFO job=scan_95425 tenant=cust_kestrel-media assets=705 duration=38.8s
+Nov 23 04:02:27 scan-worker-2 scanworker[1874]: INFO job=scan_87916 tenant=cust_medix-health assets=765 duration=51.0s
+Nov 23 04:02:31 scan-worker-2 scanworker[1874]: INFO job=scan_91467 tenant=cust_nordbank assets=296 duration=4.7s
+Nov 23 04:02:47 scan-worker-1 scanworker[1874]: INFO job=scan_88353 tenant=cust_bluefin-ins assets=374 duration=35.7s
+Nov 23 04:03:34 scan-worker-3 scanworker[2211]: INFO job=scan_97611 tenant=cust_orbit-energy assets=487 duration=40.9s
+Nov 23 04:03:39 scan-worker-2 scanworker[1874]: INFO job=scan_88365 tenant=cust_orbit-energy assets=532 duration=28.4s
+Nov 23 04:03:57 scan-worker-1 scanworker[1874]: INFO job=scan_85625 tenant=cust_nordbank assets=503 duration=39.5s
+Nov 23 04:04:15 scan-worker-3 scanworker[2211]: INFO job=scan_81069 tenant=cust_orbit-energy assets=719 duration=54.6s
+Nov 23 04:04:17 scan-worker-1 scanworker[1874]: INFO job=scan_94495 tenant=cust_nordbank assets=111 duration=15.0s
+Nov 23 04:04:36 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=200 cpu=89%
+Nov 23 04:05:09 scan-worker-1 scanworker[1874]: INFO job=scan_95085 tenant=cust_nordbank assets=882 duration=4.6s
+Nov 23 04:05:10 scan-worker-1 scanworker[1874]: INFO job=scan_96174 tenant=cust_kestrel-media assets=101 duration=46.5s
+Nov 23 04:05:12 scan-worker-3 scanworker[2211]: INFO job=scan_88634 tenant=cust_nordbank assets=112 duration=54.5s
+Nov 23 04:05:16 scan-worker-1 scanworker[1874]: INFO job=scan_96017 tenant=cust_orbit-energy assets=327 duration=27.6s
+Nov 23 04:05:22 scan-worker-3 scanworker[2211]: INFO job=scan_92623 tenant=cust_medix-health assets=432 duration=23.5s
+Nov 23 04:05:25 scan-worker-3 scanworker[2211]: INFO job=scan_97014 tenant=cust_bluefin-ins assets=871 duration=5.2s
+Nov 23 04:05:53 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=103 cpu=94%
+Nov 23 04:05:56 scan-worker-1 scanworker[1874]: INFO job=scan_99655 tenant=cust_tel-retail assets=527 duration=38.3s
+Nov 23 04:06:09 scan-worker-1 scanworker[1874]: INFO job=scan_96009 tenant=cust_tel-retail assets=211 duration=45.6s
+Nov 23 04:06:28 scan-worker-1 scanworker[1874]: INFO job=scan_84404 tenant=cust_harbor-edu assets=129 duration=58.3s
+Nov 23 04:06:36 scan-worker-1 scanworker[1874]: INFO job=scan_92172 tenant=cust_nordbank assets=316 duration=14.4s
+Nov 23 04:05:44 scan-worker-1 scanworker[1874]: INFO job=scan_93418 tenant=cust_medix-health assets=231 duration=57.5s
+Nov 23 04:07:23 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=180 cpu=91%
+Nov 23 04:07:30 scan-worker-1 scanworker[1874]: INFO job=scan_85364 tenant=cust_pinecrest-gov assets=487 duration=54.4s
+Nov 23 04:08:05 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=151 cpu=88%
+Nov 23 04:08:44 scan-worker-1 scanworker[1874]: INFO job=scan_89337 tenant=cust_nordbank assets=69 duration=39.5s
+Nov 23 04:08:45 scan-worker-2 scanworker[1874]: INFO job=scan_85035 tenant=cust_acme-logistics assets=658 duration=43.5s
+Nov 23 04:08:59 scan-worker-3 scanworker[2211]: INFO job=scan_82444 tenant=cust_harbor-edu assets=187 duration=17.8s
+Nov 23 04:09:05 scan-worker-3 scanworker[2211]: INFO job=scan_94374 tenant=cust_tel-retail assets=677 duration=26.6s
+Nov 23 04:09:18 scan-worker-2 scanworker[1874]: INFO job=scan_95449 tenant=cust_acme-logistics assets=591 duration=21.4s
+Nov 23 04:09:44 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=157 cpu=87%
+Nov 23 04:09:46 scan-worker-3 scanworker[2211]: INFO job=scan_96021 tenant=cust_kestrel-media assets=471 duration=58.3s
+Nov 23 04:09:46 scan-worker-3 scanworker[2211]: INFO job=scan_80423 tenant=cust_kestrel-media assets=484 duration=39.3s
+Nov 23 04:10:03 scan-worker-2 scanworker[1874]: INFO job=scan_92324 tenant=cust_medix-health assets=42 duration=51.2s
+Nov 23 04:10:11 scan-worker-2 scanworker[1874]: INFO job=scan_95993 tenant=cust_nordbank assets=334 duration=46.0s
+Nov 23 04:10:11 scan-worker-3 scanworker[2211]: INFO job=scan_90325 tenant=cust_bluefin-ins assets=374 duration=32.0s
+Nov 23 04:10:29 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=127 cpu=91%
+Nov 23 04:10:36 scan-worker-2 scanworker[1874]: INFO job=scan_93541 tenant=cust_nordbank assets=704 duration=57.9s
+Nov 23 04:11:25 scan-worker-1 scanworker[1874]: INFO job=scan_97613 tenant=cust_medix-health assets=274 duration=27.0s
+Nov 23 04:11:29 scan-worker-1 scanworker[1874]: INFO job=scan_99095 tenant=cust_harbor-edu assets=83 duration=21.2s
+Nov 23 04:11:49 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=203 cpu=86%
+Nov 23 04:12:18 scan-worker-1 scanworker[1874]: INFO job=scan_91084 tenant=cust_tel-retail assets=574 duration=7.4s
+Nov 23 04:12:28 scan-worker-3 scanworker[2211]: INFO job=scan_99055 tenant=cust_acme-logistics assets=467 duration=5.6s
+Nov 23 04:12:36 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=103 cpu=89%
+Nov 23 04:12:55 scan-worker-3 scanworker[2211]: INFO job=scan_97165 tenant=cust_medix-health assets=851 duration=59.6s
+Nov 23 04:13:27 scan-worker-3 scanworker[2211]: INFO job=scan_81773 tenant=cust_medix-health assets=205 duration=6.6s
+Nov 23 04:13:56 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=139 cpu=86%
+Nov 23 04:14:56 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=115 cpu=89%
+Nov 23 04:15:18 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=129 cpu=90%
+Nov 23 04:15:31 scan-worker-2 scanworker[1874]: INFO job=scan_98236 tenant=cust_acme-logistics assets=782 duration=38.4s
+Nov 23 04:15:31 scan-worker-1 scanworker[1874]: INFO job=scan_91412 tenant=cust_bluefin-ins assets=626 duration=18.3s
+Nov 23 04:15:48 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=181 cpu=93%
+Nov 23 04:15:50 scan-worker-1 scanworker[1874]: INFO job=scan_92878 tenant=cust_acme-logistics assets=23 duration=56.2s
+Nov 23 04:15:58 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=91 cpu=89%
+Nov 23 04:16:12 scan-worker-3 scanworker[2211]: INFO job=scan_89141 tenant=cust_nordbank assets=258 duration=36.0s
+Nov 23 04:16:26 scan-worker-3 scanworker[2211]: INFO job=scan_81807 tenant=cust_nordbank assets=146 duration=46.7s
+Nov 23 04:16:33 scan-worker-1 scanworker[1874]: INFO job=scan_87153 tenant=cust_pinecrest-gov assets=898 duration=34.2s
+Nov 23 04:16:41 scan-worker-1 scanworker[1874]: INFO job=scan_92901 tenant=cust_nordbank assets=456 duration=6.9s
+Nov 23 04:16:41 scan-worker-3 scanworker[2211]: INFO job=scan_96216 tenant=cust_medix-health assets=450 duration=50.0s
+Nov 23 04:17:09 scan-worker-3 scanworker[2211]: INFO job=scan_91581 tenant=cust_pinecrest-gov assets=824 duration=11.0s
+Nov 23 04:17:42 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=191 cpu=92%
+Nov 23 04:17:52 scan-worker-3 scanworker[2211]: INFO job=scan_97819 tenant=cust_acme-logistics assets=774 duration=23.6s
+Nov 23 04:18:13 scan-worker-1 scanworker[1874]: INFO job=scan_95881 tenant=cust_tel-retail assets=543 duration=7.4s
+Nov 23 04:18:29 scan-worker-2 scanworker[1874]: INFO job=scan_94787 tenant=cust_pinecrest-gov assets=276 duration=47.1s
+Nov 23 04:19:26 scan-worker-1 scanworker[1874]: INFO job=scan_81172 tenant=cust_orbit-energy assets=415 duration=7.3s
+Nov 23 04:19:45 scan-worker-3 scanworker[2211]: INFO job=scan_80014 tenant=cust_pinecrest-gov assets=393 duration=13.7s
+Nov 23 04:20:06 scan-worker-1 scanworker[1874]: INFO job=scan_91233 tenant=cust_pinecrest-gov assets=322 duration=5.9s
+Nov 23 04:20:16 scan-worker-1 scanworker[1874]: INFO job=scan_87389 tenant=cust_acme-logistics assets=549 duration=54.8s
+Nov 23 04:20:30 scan-worker-2 scanworker[1874]: INFO job=scan_91643 tenant=cust_nordbank assets=376 duration=38.9s
+Nov 23 04:20:38 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=128 cpu=93%
+Nov 23 04:21:01 scan-worker-2 scanworker[1874]: INFO job=scan_94174 tenant=cust_medix-health assets=99 duration=52.0s
+Nov 23 04:21:22 scan-worker-2 scanworker[1874]: INFO job=scan_93236 tenant=cust_orbit-energy assets=200 duration=19.9s
+Nov 23 04:21:34 scan-worker-3 scanworker[2211]: INFO job=scan_80433 tenant=cust_orbit-energy assets=433 duration=47.7s
+Nov 23 04:21:39 scan-worker-2 scanworker[1874]: INFO job=scan_80485 tenant=cust_nordbank assets=789 duration=33.2s
+Nov 23 04:21:46 scan-worker-2 scanworker[1874]: INFO job=scan_89994 tenant=cust_orbit-energy assets=228 duration=50.5s
+Nov 23 04:22:16 scan-worker-2 scanworker[1874]: INFO job=scan_87082 tenant=cust_acme-logistics assets=523 duration=58.7s
+Nov 23 04:22:58 scan-worker-1 scanworker[1874]: INFO job=scan_93940 tenant=cust_acme-logistics assets=486 duration=24.5s
+Nov 23 04:23:00 scan-worker-1 scanworker[1874]: INFO job=scan_88072 tenant=cust_orbit-energy assets=766 duration=56.5s
+Nov 23 04:23:07 scan-worker-3 scanworker[2211]: INFO job=scan_97537 tenant=cust_nordbank assets=407 duration=35.7s
+Nov 23 04:23:07 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=128 cpu=96%
+Nov 23 04:23:18 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=128 cpu=93%
+Nov 23 04:23:39 scan-worker-3 scanworker[2211]: INFO job=scan_82242 tenant=cust_bluefin-ins assets=715 duration=41.6s
+Nov 23 04:23:48 scan-worker-2 scanworker[1874]: INFO job=scan_85576 tenant=cust_medix-health assets=789 duration=14.4s
+Nov 23 04:24:19 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=146 cpu=94%
+Nov 23 04:24:25 scan-worker-2 scanworker[1874]: INFO job=scan_98039 tenant=cust_tel-retail assets=750 duration=11.2s
+Nov 23 04:24:34 scan-worker-1 scanworker[1874]: INFO job=scan_86239 tenant=cust_nordbank assets=460 duration=47.0s
+Nov 23 04:24:50 scan-worker-3 scanworker[2211]: INFO job=scan_98667 tenant=cust_tel-retail assets=737 duration=44.0s
+Nov 23 04:25:07 scan-worker-3 scanworker[2211]: INFO job=scan_93026 tenant=cust_bluefin-ins assets=204 duration=57.9s
+Nov 23 04:25:23 scan-worker-1 scanworker[1874]: INFO job=scan_85923 tenant=cust_kestrel-media assets=357 duration=44.5s
+Nov 23 04:25:32 scan-worker-1 scanworker[1874]: INFO job=scan_96806 tenant=cust_nordbank assets=183 duration=17.8s
+Nov 23 04:25:49 scan-worker-1 scanworker[1874]: INFO job=scan_94961 tenant=cust_medix-health assets=684 duration=49.1s
+Nov 23 04:26:05 scan-worker-3 scanworker[2211]: INFO job=scan_81838 tenant=cust_acme-logistics assets=487 duration=41.8s
+Nov 23 04:26:26 scan-worker-2 scanworker[1874]: INFO job=scan_84609 tenant=cust_nordbank assets=153 duration=28.1s
+Nov 23 04:26:54 scan-worker-2 scanworker[1874]: INFO job=scan_88382 tenant=cust_kestrel-media assets=173 duration=7.2s
+Nov 23 04:27:08 scan-worker-1 scanworker[1874]: INFO job=scan_89671 tenant=cust_medix-health assets=744 duration=32.3s
+Nov 23 04:27:21 scan-worker-3 scanworker[2211]: INFO job=scan_87005 tenant=cust_bluefin-ins assets=888 duration=55.2s
+Nov 23 04:27:41 scan-worker-1 scanworker[1874]: INFO job=scan_86138 tenant=cust_harbor-edu assets=194 duration=23.2s
+Nov 23 04:28:27 scan-worker-2 scanworker[1874]: INFO job=scan_90556 tenant=cust_orbit-energy assets=112 duration=20.3s
+Nov 23 04:28:30 scan-worker-2 scanworker[1874]: INFO job=scan_87179 tenant=cust_kestrel-media assets=648 duration=18.5s
+Nov 23 04:29:24 scan-worker-1 scanworker[1874]: INFO job=scan_95503 tenant=cust_tel-retail assets=793 duration=41.8s
+Nov 23 04:30:04 scan-worker-3 scanworker[2211]: INFO job=scan_99927 tenant=cust_orbit-energy assets=693 duration=15.8s
+Nov 23 04:31:08 scan-worker-2 scanworker[1874]: INFO job=scan_86648 tenant=cust_pinecrest-gov assets=276 duration=57.0s
+Nov 23 04:31:25 scan-worker-1 scanworker[1874]: INFO job=scan_86008 tenant=cust_nordbank assets=187 duration=4.1s
+Nov 23 04:31:29 scan-worker-2 scanworker[1874]: INFO job=scan_81717 tenant=cust_bluefin-ins assets=891 duration=53.0s
+Nov 23 04:31:36 scan-worker-3 scanworker[2211]: INFO job=scan_80126 tenant=cust_nordbank assets=710 duration=59.4s
+Nov 23 04:31:45 scan-worker-2 scanworker[1874]: INFO job=scan_86563 tenant=cust_medix-health assets=640 duration=26.2s
+Nov 23 04:31:56 scan-worker-3 scanworker[2211]: INFO job=scan_88724 tenant=cust_acme-logistics assets=847 duration=36.2s
+Nov 23 04:32:07 scan-worker-3 scanworker[2211]: INFO job=scan_90826 tenant=cust_harbor-edu assets=547 duration=55.5s
+Nov 23 04:32:16 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=215 cpu=90%
+Nov 23 04:32:17 scan-worker-1 scanworker[1874]: INFO job=scan_87660 tenant=cust_kestrel-media assets=374 duration=5.7s
+Nov 23 04:32:21 scan-worker-1 scanworker[1874]: INFO job=scan_80585 tenant=cust_tel-retail assets=216 duration=10.7s
+Nov 23 04:32:24 scan-worker-3 scanworker[2211]: INFO job=scan_81726 tenant=cust_medix-health assets=698 duration=59.0s
+Nov 23 04:32:40 scan-worker-2 scanworker[1874]: INFO job=scan_93541 tenant=cust_nordbank assets=715 duration=19.4s
+Nov 23 04:32:43 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=120 cpu=95%
+Nov 23 04:33:20 scan-worker-3 scanworker[2211]: INFO job=scan_93165 tenant=cust_harbor-edu assets=879 duration=30.0s
+Nov 23 04:33:26 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=126 cpu=89%
+Nov 23 04:34:14 scan-worker-2 scanworker[1874]: INFO job=scan_85441 tenant=cust_tel-retail assets=872 duration=54.8s
+Nov 23 04:34:31 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=102 cpu=89%
+Nov 23 04:34:39 scan-worker-3 scanworker[2211]: INFO job=scan_81785 tenant=cust_nordbank assets=754 duration=25.0s
+Nov 23 04:35:11 scan-worker-1 scanworker[1874]: INFO job=scan_94493 tenant=cust_medix-health assets=602 duration=41.6s
+Nov 23 04:35:59 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=168 cpu=94%
+Nov 23 04:36:12 scan-worker-1 scanworker[1874]: INFO job=scan_93860 tenant=cust_bluefin-ins assets=726 duration=19.3s
+Nov 23 04:36:37 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=109 cpu=95%
+Nov 23 04:36:49 scan-worker-1 scanworker[1874]: INFO job=scan_94221 tenant=cust_medix-health assets=748 duration=53.9s
+Nov 23 04:36:55 scan-worker-1 scanworker[1874]: INFO job=scan_83179 tenant=cust_pinecrest-gov assets=589 duration=59.4s
+Nov 23 04:36:57 scan-worker-2 scanworker[1874]: INFO job=scan_93411 tenant=cust_tel-retail assets=522 duration=7.1s
+Nov 23 04:37:02 scan-worker-1 scanworker[1874]: INFO job=scan_95404 tenant=cust_kestrel-media assets=188 duration=22.6s
+Nov 23 04:37:02 scan-worker-3 scanworker[2211]: INFO job=scan_89458 tenant=cust_orbit-energy assets=649 duration=40.6s
+Nov 23 04:37:04 scan-worker-2 scanworker[1874]: INFO job=scan_97456 tenant=cust_orbit-energy assets=379 duration=34.6s
+Nov 23 04:37:59 scan-worker-2 scanworker[1874]: INFO job=scan_94587 tenant=cust_nordbank assets=324 duration=7.7s
+Nov 23 04:38:06 scan-worker-1 scanworker[1874]: INFO job=scan_99012 tenant=cust_harbor-edu assets=460 duration=43.9s
+Nov 23 04:38:11 scan-worker-1 scanworker[1874]: INFO job=scan_94174 tenant=cust_bluefin-ins assets=525 duration=14.5s
+Nov 23 04:38:54 scan-worker-1 scanworker[1874]: INFO job=scan_98765 tenant=cust_nordbank assets=787 duration=29.2s
+Nov 23 04:39:13 scan-worker-2 scanworker[1874]: INFO job=scan_85863 tenant=cust_acme-logistics assets=184 duration=51.7s
+Nov 23 04:39:46 scan-worker-2 scanworker[1874]: INFO job=scan_88518 tenant=cust_medix-health assets=400 duration=57.8s
+Nov 23 04:39:51 scan-worker-3 scanworker[2211]: INFO job=scan_95130 tenant=cust_medix-health assets=661 duration=40.1s
+Nov 23 04:41:04 scan-worker-3 scanworker[2211]: INFO job=scan_84856 tenant=cust_acme-logistics assets=123 duration=21.6s
+Nov 23 04:41:37 scan-worker-1 scanworker[1874]: INFO job=scan_95497 tenant=cust_orbit-energy assets=332 duration=21.6s
+Nov 23 04:41:57 scan-worker-3 scanworker[2211]: INFO job=scan_93300 tenant=cust_nordbank assets=512 duration=32.4s
+Nov 23 04:43:05 scan-worker-3 scanworker[2211]: INFO job=scan_84753 tenant=cust_medix-health assets=728 duration=21.3s
+Nov 23 04:43:10 scan-worker-2 scanworker[1874]: INFO job=scan_90158 tenant=cust_medix-health assets=858 duration=57.5s
+Nov 23 04:43:22 scan-worker-1 scanworker[1874]: INFO job=scan_98120 tenant=cust_acme-logistics assets=87 duration=40.6s
+Nov 23 04:43:40 scan-worker-3 scanworker[2211]: INFO job=scan_98277 tenant=cust_harbor-edu assets=762 duration=32.6s
+Nov 23 04:44:02 scan-worker-2 scanworker[1874]: INFO job=scan_82229 tenant=cust_acme-logistics assets=356 duration=30.2s
+Nov 23 04:44:14 scan-worker-1 scanworker[1874]: INFO job=scan_88955 tenant=cust_kestrel-media assets=425 duration=50.5s
+Nov 23 04:44:25 scan-worker-3 scanworker[2211]: INFO job=scan_82021 tenant=cust_tel-retail assets=438 duration=53.3s
+Nov 23 04:44:34 scan-worker-2 scanworker[1874]: INFO job=scan_82444 tenant=cust_kestrel-media assets=241 duration=37.6s
+Nov 23 04:44:44 scan-worker-2 scanworker[1874]: INFO job=scan_80528 tenant=cust_nordbank assets=859 duration=46.9s
+Nov 23 04:44:53 scan-worker-3 scanworker[2211]: INFO job=scan_96755 tenant=cust_acme-logistics assets=826 duration=40.0s
+Nov 23 04:45:36 scan-worker-1 scanworker[1874]: INFO job=scan_82596 tenant=cust_nordbank assets=226 duration=31.2s
+Nov 23 04:45:40 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=113 cpu=94%
+Nov 23 04:45:51 scan-worker-2 scanworker[1874]: INFO job=scan_90853 tenant=cust_acme-logistics assets=393 duration=59.6s
+Nov 23 04:45:58 scan-worker-3 scanworker[2211]: INFO job=scan_97182 tenant=cust_nordbank assets=506 duration=21.2s
+Nov 23 04:46:46 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=138 cpu=89%
+Nov 23 04:46:47 scan-worker-1 scanworker[1874]: INFO job=scan_91066 tenant=cust_acme-logistics assets=636 duration=13.3s
+Nov 23 04:47:33 scan-worker-3 scanworker[2211]: INFO job=scan_84970 tenant=cust_tel-retail assets=573 duration=34.8s
+Nov 23 04:47:34 scan-worker-2 scanworker[1874]: INFO job=scan_86173 tenant=cust_tel-retail assets=550 duration=49.1s
+Nov 23 04:47:56 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=129 cpu=97%
+Nov 23 04:48:25 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=217 cpu=92%
+Nov 23 04:48:27 scan-worker-1 scanworker[1874]: INFO job=scan_93625 tenant=cust_bluefin-ins assets=29 duration=52.4s
+Nov 23 04:48:48 scan-worker-2 scanworker[1874]: INFO job=scan_87849 tenant=cust_nordbank assets=113 duration=9.9s
+Nov 23 04:50:31 scan-worker-3 scanworker[2211]: INFO job=scan_99861 tenant=cust_bluefin-ins assets=545 duration=33.1s
+Nov 23 04:50:38 scan-worker-2 scanworker[1874]: INFO job=scan_97108 tenant=cust_bluefin-ins assets=754 duration=48.2s
+Nov 23 04:51:08 scan-worker-2 scanworker[1874]: INFO job=scan_82984 tenant=cust_nordbank assets=807 duration=7.8s
+Nov 23 04:51:16 scan-worker-3 scanworker[2211]: INFO job=scan_98664 tenant=cust_kestrel-media assets=355 duration=5.0s
+Nov 23 04:51:23 scan-worker-1 scanworker[1874]: INFO job=scan_84613 tenant=cust_orbit-energy assets=659 duration=54.9s
+Nov 23 04:51:34 scan-worker-2 scanworker[1874]: INFO job=scan_98803 tenant=cust_harbor-edu assets=504 duration=41.3s
+Nov 23 04:52:10 scan-worker-1 scanworker[1874]: INFO job=scan_98528 tenant=cust_bluefin-ins assets=723 duration=19.9s
+Nov 23 04:52:15 scan-worker-2 scanworker[1874]: INFO job=scan_88324 tenant=cust_tel-retail assets=254 duration=19.1s
+Nov 23 04:52:20 scan-worker-1 scanworker[1874]: INFO job=scan_90319 tenant=cust_kestrel-media assets=631 duration=52.4s
+Nov 23 04:52:21 scan-worker-3 scanworker[2211]: INFO job=scan_90884 tenant=cust_orbit-energy assets=827 duration=15.2s
+Nov 23 04:52:23 scan-worker-2 scanworker[1874]: INFO job=scan_83985 tenant=cust_acme-logistics assets=304 duration=50.5s
+Nov 23 04:52:29 scan-worker-1 scanworker[1874]: INFO job=scan_83238 tenant=cust_nordbank assets=599 duration=7.3s
+Nov 23 04:52:48 scan-worker-3 scanworker[2211]: INFO job=scan_80152 tenant=cust_acme-logistics assets=357 duration=21.0s
+Nov 23 04:52:56 scan-worker-1 scanworker[1874]: INFO job=scan_97150 tenant=cust_bluefin-ins assets=129 duration=53.5s
+Nov 23 04:53:34 scan-worker-2 scanworker[1874]: INFO job=scan_83537 tenant=cust_bluefin-ins assets=360 duration=46.2s
+Nov 23 04:53:36 scan-worker-1 scanworker[1874]: INFO job=scan_82112 tenant=cust_pinecrest-gov assets=150 duration=40.8s
+Nov 23 04:53:40 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=131 cpu=87%
+Nov 23 04:53:55 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=111 cpu=93%
+Nov 23 04:54:18 scan-worker-1 scanworker[1874]: INFO job=scan_90501 tenant=cust_pinecrest-gov assets=792 duration=50.5s
+Nov 23 04:55:31 scan-worker-1 scanworker[1874]: INFO job=scan_94703 tenant=cust_acme-logistics assets=672 duration=57.0s
+Nov 23 04:56:05 scan-worker-1 scanworker[1874]: INFO job=scan_82962 tenant=cust_harbor-edu assets=405 duration=42.9s
+Nov 23 04:56:31 scan-worker-1 scanworker[1874]: INFO job=scan_80249 tenant=cust_nordbank assets=738 duration=31.0s
+Nov 23 04:57:16 scan-worker-3 scanworker[2211]: INFO job=scan_91676 tenant=cust_nordbank assets=465 duration=56.4s
+Nov 23 04:57:24 scan-worker-2 scanworker[1874]: INFO job=scan_86760 tenant=cust_nordbank assets=702 duration=39.9s
+Nov 23 04:57:27 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=110 cpu=87%
+Nov 23 04:57:28 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=162 cpu=90%
+Nov 23 04:57:36 scan-worker-1 scanworker[1874]: INFO job=scan_90218 tenant=cust_harbor-edu assets=281 duration=5.1s
+Nov 23 04:57:56 scan-worker-1 scanworker[1874]: INFO job=scan_92573 tenant=cust_pinecrest-gov assets=620 duration=23.4s
+Nov 23 04:58:04 scan-worker-2 scanworker[1874]: INFO job=scan_89965 tenant=cust_acme-logistics assets=315 duration=26.0s
+Nov 23 04:58:21 scan-worker-3 scanworker[2211]: INFO job=scan_95003 tenant=cust_acme-logistics assets=864 duration=5.4s
+Nov 23 04:58:23 scan-worker-2 scanworker[1874]: INFO job=scan_90151 tenant=cust_acme-logistics assets=402 duration=31.4s
+Nov 23 04:58:33 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=168 cpu=86%
+Nov 23 04:58:35 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=130 cpu=89%
+Nov 23 04:58:41 scan-worker-2 scanworker[1874]: INFO job=scan_99054 tenant=cust_harbor-edu assets=328 duration=44.8s
+Nov 23 04:58:44 scan-worker-2 scanworker[1874]: INFO job=scan_88098 tenant=cust_tel-retail assets=86 duration=30.1s
+Nov 23 04:59:31 scan-worker-2 scanworker[1874]: INFO job=scan_87583 tenant=cust_nordbank assets=889 duration=53.9s
+Nov 23 04:59:55 scan-worker-2 scanworker[1874]: INFO job=scan_80583 tenant=cust_acme-logistics assets=822 duration=37.2s
+Nov 23 05:00:42 scan-worker-1 scanworker[1874]: INFO job=scan_97183 tenant=cust_acme-logistics assets=26 duration=55.5s
+Nov 23 05:00:55 scan-worker-1 scanworker[1874]: INFO job=scan_93007 tenant=cust_medix-health assets=377 duration=49.2s
+Nov 23 05:01:14 scan-worker-3 scanworker[2211]: INFO job=scan_88621 tenant=cust_nordbank assets=189 duration=47.3s
+Nov 23 05:01:16 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=106 cpu=90%
+Nov 23 05:01:25 scan-worker-2 scanworker[1874]: INFO job=scan_94954 tenant=cust_medix-health assets=92 duration=50.5s
+Nov 23 05:01:34 scan-worker-2 scanworker[1874]: INFO job=scan_98573 tenant=cust_nordbank assets=792 duration=44.5s
+Nov 23 05:01:53 scan-worker-2 scanworker[1874]: INFO job=scan_95960 tenant=cust_orbit-energy assets=330 duration=29.1s
+Nov 23 05:02:00 scan-worker-2 scanworker[1874]: INFO job=scan_89394 tenant=cust_kestrel-media assets=724 duration=20.0s
+Nov 23 05:02:16 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=201 cpu=91%
+Nov 23 05:02:16 scan-worker-1 scanworker[1874]: INFO job=scan_82418 tenant=cust_nordbank assets=269 duration=49.3s
+Nov 23 05:02:26 scan-worker-2 scanworker[1874]: INFO job=scan_85058 tenant=cust_nordbank assets=430 duration=37.9s
+Nov 23 05:02:28 scan-worker-1 scanworker[1874]: INFO job=scan_92356 tenant=cust_nordbank assets=727 duration=59.4s
+Nov 23 05:03:16 scan-worker-2 scanworker[1874]: INFO job=scan_85404 tenant=cust_tel-retail assets=888 duration=25.6s
+Nov 23 05:03:22 scan-worker-1 scanworker[1874]: INFO job=scan_94818 tenant=cust_acme-logistics assets=804 duration=39.0s
+Nov 23 05:03:45 scan-worker-1 scanworker[1874]: INFO job=scan_95051 tenant=cust_orbit-energy assets=536 duration=6.8s
+Nov 23 05:04:01 scan-worker-1 scanworker[1874]: INFO job=scan_94922 tenant=cust_harbor-edu assets=245 duration=56.3s
+Nov 23 05:04:07 scan-worker-1 scanworker[1874]: INFO job=scan_82470 tenant=cust_pinecrest-gov assets=107 duration=51.3s
+Nov 23 05:04:36 scan-worker-2 scanworker[1874]: INFO job=scan_97039 tenant=cust_bluefin-ins assets=227 duration=47.6s
+Nov 23 05:04:47 scan-worker-3 scanworker[2211]: INFO job=scan_82059 tenant=cust_nordbank assets=291 duration=7.0s
+Nov 23 05:03:46 scan-worker-1 scanworker[1874]: INFO job=scan_98782 tenant=cust_medix-health assets=332 duration=59.8s
+Nov 23 05:05:21 scan-worker-2 scanworker[1874]: INFO job=scan_95269 tenant=cust_harbor-edu assets=113 duration=38.4s
+Nov 23 05:06:38 scan-worker-3 scanworker[2211]: INFO job=scan_99696 tenant=cust_tel-retail assets=249 duration=8.0s
+Nov 23 05:07:04 scan-worker-2 scanworker[1874]: INFO job=scan_80790 tenant=cust_kestrel-media assets=718 duration=55.2s
+Nov 23 05:07:25 scan-worker-2 scanworker[1874]: INFO job=scan_81087 tenant=cust_nordbank assets=408 duration=18.0s
+Nov 23 05:05:05 scan-worker-1 scanworker[1874]: INFO job=scan_90521 tenant=cust_acme-logistics assets=47 duration=30.8s
+Nov 23 05:07:41 scan-worker-1 scanworker[1874]: INFO job=scan_97052 tenant=cust_nordbank assets=900 duration=33.5s
+Nov 23 05:08:15 scan-worker-2 scanworker[1874]: INFO job=scan_80731 tenant=cust_harbor-edu assets=559 duration=12.7s
+Nov 23 05:08:28 scan-worker-2 scanworker[1874]: INFO job=scan_81750 tenant=cust_medix-health assets=812 duration=22.3s
+Nov 23 05:08:59 scan-worker-2 scanworker[1874]: INFO job=scan_98506 tenant=cust_kestrel-media assets=130 duration=24.0s
+Nov 23 05:09:00 scan-worker-3 scanworker[2211]: INFO job=scan_86167 tenant=cust_nordbank assets=682 duration=40.9s
+Nov 23 05:09:52 scan-worker-1 scanworker[1874]: INFO job=scan_99970 tenant=cust_acme-logistics assets=192 duration=31.1s
+Nov 23 05:09:53 scan-worker-2 scanworker[1874]: INFO job=scan_84104 tenant=cust_acme-logistics assets=579 duration=54.9s
+Nov 23 05:09:57 scan-worker-3 scanworker[2211]: INFO job=scan_95192 tenant=cust_orbit-energy assets=464 duration=4.4s
+Nov 23 05:09:58 scan-worker-1 scanworker[1874]: INFO job=scan_96804 tenant=cust_orbit-energy assets=401 duration=40.5s
+Nov 23 05:10:08 scan-worker-2 scanworker[1874]: INFO job=scan_93741 tenant=cust_medix-health assets=547 duration=46.8s
+Nov 23 05:10:30 scan-worker-2 scanworker[1874]: INFO job=scan_99152 tenant=cust_nordbank assets=847 duration=22.2s
+Nov 23 05:10:58 scan-worker-3 scanworker[2211]: INFO job=scan_95628 tenant=cust_bluefin-ins assets=673 duration=6.8s
+Nov 23 05:11:29 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=164 cpu=90%
+Nov 23 05:11:29 scan-worker-1 scanworker[1874]: INFO job=scan_94582 tenant=cust_nordbank assets=659 duration=57.3s
+Nov 23 05:11:30 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=187 cpu=96%
+Nov 23 05:12:01 scan-worker-3 scanworker[2211]: INFO job=scan_85971 tenant=cust_tel-retail assets=294 duration=9.6s
+Nov 23 05:12:06 scan-worker-3 scanworker[2211]: INFO job=scan_99879 tenant=cust_pinecrest-gov assets=410 duration=29.0s
+Nov 23 05:12:13 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=107 cpu=96%
+Nov 23 05:12:19 scan-worker-1 scanworker[1874]: INFO job=scan_93530 tenant=cust_nordbank assets=202 duration=55.1s
+Nov 23 05:12:28 scan-worker-1 scanworker[1874]: INFO job=scan_81970 tenant=cust_orbit-energy assets=632 duration=56.2s
+Nov 23 05:12:41 scan-worker-2 scanworker[1874]: INFO job=scan_90628 tenant=cust_acme-logistics assets=852 duration=8.2s
+Nov 23 05:12:55 scan-worker-1 scanworker[1874]: INFO job=scan_94470 tenant=cust_orbit-energy assets=650 duration=14.8s
+Nov 23 05:13:04 scan-worker-1 scanworker[1874]: INFO job=scan_81939 tenant=cust_nordbank assets=865 duration=45.2s
+Nov 23 05:13:04 scan-worker-2 scanworker[1874]: INFO job=scan_80386 tenant=cust_tel-retail assets=323 duration=19.2s
+Nov 23 05:13:19 scan-worker-3 scanworker[2211]: INFO job=scan_91843 tenant=cust_medix-health assets=448 duration=20.7s
+Nov 23 05:13:25 scan-worker-3 scanworker[2211]: INFO job=scan_81237 tenant=cust_acme-logistics assets=288 duration=14.3s
+Nov 23 05:13:32 scan-worker-2 scanworker[1874]: INFO job=scan_93934 tenant=cust_kestrel-media assets=612 duration=10.5s
+Nov 23 05:14:08 scan-worker-1 scanworker[1874]: INFO job=scan_91425 tenant=cust_medix-health assets=504 duration=7.4s
+Nov 23 05:14:45 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=211 cpu=93%
+Nov 23 05:14:47 scan-worker-1 scanworker[1874]: INFO job=scan_94220 tenant=cust_medix-health assets=693 duration=10.9s
+Nov 23 05:14:51 scan-worker-2 scanworker[1874]: INFO job=scan_93885 tenant=cust_kestrel-media assets=632 duration=16.7s
+Nov 23 05:15:05 scan-worker-1 scanworker[1874]: INFO job=scan_96602 tenant=cust_nordbank assets=604 duration=31.2s
+Nov 23 05:15:20 scan-worker-3 scanworker[2211]: INFO job=scan_96735 tenant=cust_acme-logistics assets=700 duration=47.4s
+Nov 23 05:15:35 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=203 cpu=93%
+Nov 23 05:15:38 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=144 cpu=89%
+Nov 23 05:15:41 scan-worker-2 scanworker[1874]: INFO job=scan_89465 tenant=cust_pinecrest-gov assets=73 duration=35.8s
+Nov 23 05:15:54 scan-worker-2 scanworker[1874]: INFO job=scan_89278 tenant=cust_tel-retail assets=672 duration=10.5s
+Nov 23 05:15:54 scan-worker-1 scanworker[1874]: INFO job=scan_87928 tenant=cust_tel-retail assets=102 duration=32.2s
+Nov 23 05:16:02 scan-worker-2 scanworker[1874]: INFO job=scan_99949 tenant=cust_bluefin-ins assets=390 duration=58.8s
+Nov 23 05:16:13 scan-worker-2 scanworker[1874]: INFO job=scan_83248 tenant=cust_nordbank assets=765 duration=27.9s
+Nov 23 05:16:20 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=121 cpu=91%
+Nov 23 05:16:27 scan-worker-3 scanworker[2211]: INFO job=scan_90564 tenant=cust_tel-retail assets=226 duration=30.9s
+Nov 23 05:16:44 scan-worker-1 scanworker[1874]: INFO job=scan_85478 tenant=cust_acme-logistics assets=745 duration=14.4s
+Nov 23 05:17:04 scan-worker-1 scanworker[1874]: INFO job=scan_90798 tenant=cust_medix-health assets=841 duration=32.1s
+Nov 23 05:16:36 scan-worker-2 scanworker[1874]: INFO job=scan_84883 tenant=cust_tel-retail assets=735 duration=26.5s
+Nov 23 05:17:04 scan-worker-1 scanworker[1874]: INFO job=scan_90651 tenant=cust_nordbank assets=426 duration=9.4s
+Nov 23 05:17:42 scan-worker-3 scanworker[2211]: INFO job=scan_81995 tenant=cust_bluefin-ins assets=422 duration=45.1s
+Nov 23 05:17:43 scan-worker-1 scanworker[1874]: INFO job=scan_82290 tenant=cust_pinecrest-gov assets=24 duration=29.0s
+Nov 23 05:17:48 scan-worker-3 scanworker[2211]: INFO job=scan_83937 tenant=cust_kestrel-media assets=28 duration=18.1s
+Nov 23 05:18:24 scan-worker-2 scanworker[1874]: INFO job=scan_83457 tenant=cust_orbit-energy assets=271 duration=37.1s
+Nov 23 05:18:34 scan-worker-2 scanworker[1874]: INFO job=scan_95209 tenant=cust_harbor-edu assets=553 duration=55.5s
+Nov 23 05:18:42 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=129 cpu=92%
+Nov 23 05:18:44 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=146 cpu=96%
+Nov 23 05:18:53 scan-worker-3 scanworker[2211]: INFO job=scan_98143 tenant=cust_nordbank assets=299 duration=15.9s
+Nov 23 05:19:37 scan-worker-3 scanworker[2211]: INFO job=scan_95072 tenant=cust_acme-logistics assets=507 duration=37.0s
+Nov 23 05:19:48 scan-worker-2 scanworker[1874]: INFO job=scan_95256 tenant=cust_acme-logistics assets=658 duration=17.5s
+Nov 23 05:19:55 scan-worker-1 scanworker[1874]: INFO job=scan_95079 tenant=cust_medix-health assets=733 duration=54.6s
+Nov 23 05:20:18 scan-worker-3 scanworker[2211]: INFO job=scan_94713 tenant=cust_acme-logistics assets=170 duration=33.1s
+Nov 23 05:20:38 scan-worker-1 scanworker[1874]: INFO job=scan_86831 tenant=cust_orbit-energy assets=689 duration=22.9s
+Nov 23 05:20:53 scan-worker-2 scanworker[1874]: INFO job=scan_92315 tenant=cust_tel-retail assets=499 duration=49.5s
+Nov 23 05:20:58 scan-worker-2 scanworker[1874]: INFO job=scan_93582 tenant=cust_bluefin-ins assets=598 duration=59.5s
+Nov 23 05:21:08 scan-worker-3 scanworker[2211]: INFO job=scan_91522 tenant=cust_nordbank assets=853 duration=4.8s
+Nov 23 05:21:27 scan-worker-3 scanworker[2211]: INFO job=scan_85886 tenant=cust_tel-retail assets=313 duration=56.6s
+Nov 23 05:21:41 scan-worker-3 scanworker[2211]: INFO job=scan_87064 tenant=cust_tel-retail assets=885 duration=10.2s
+Nov 23 05:22:25 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=103 cpu=87%
+Nov 23 05:22:59 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=181 cpu=87%
+Nov 23 05:23:08 scan-worker-2 scanworker[1874]: INFO job=scan_96393 tenant=cust_bluefin-ins assets=55 duration=34.3s
+Nov 23 05:23:09 scan-worker-2 scanworker[1874]: INFO job=scan_94207 tenant=cust_nordbank assets=727 duration=57.9s
+Nov 23 05:23:27 scan-worker-3 scanworker[2211]: INFO job=scan_89942 tenant=cust_nordbank assets=492 duration=46.8s
+Nov 23 05:23:32 scan-worker-3 scanworker[2211]: INFO job=scan_95644 tenant=cust_pinecrest-gov assets=299 duration=49.4s
+Nov 23 05:23:36 scan-worker-1 scanworker[1874]: INFO job=scan_99466 tenant=cust_bluefin-ins assets=121 duration=22.4s
+Nov 23 05:24:19 scan-worker-1 scanworker[1874]: INFO job=scan_86317 tenant=cust_tel-retail assets=790 duration=45.2s
+Nov 23 05:24:27 scan-worker-3 scanworker[2211]: INFO job=scan_85754 tenant=cust_orbit-energy assets=609 duration=27.0s
+Nov 23 05:25:03 scan-worker-3 scanworker[2211]: INFO job=scan_82824 tenant=cust_nordbank assets=54 duration=55.7s
+Nov 23 05:25:23 scan-worker-1 scanworker[1874]: INFO job=scan_83569 tenant=cust_medix-health assets=564 duration=36.3s
+Nov 23 05:25:43 scan-worker-1 scanworker[1874]: INFO job=scan_86895 tenant=cust_nordbank assets=426 duration=31.4s
+Nov 23 05:26:17 scan-worker-1 scanworker[1874]: INFO job=scan_84407 tenant=cust_medix-health assets=706 duration=40.4s
+Nov 23 05:26:44 scan-worker-2 scanworker[1874]: INFO job=scan_82436 tenant=cust_medix-health assets=91 duration=52.9s
+Nov 23 05:26:52 scan-worker-2 scanworker[1874]: INFO job=scan_81883 tenant=cust_nordbank assets=28 duration=28.6s
+Nov 23 05:27:26 scan-worker-2 scanworker[1874]: INFO job=scan_83911 tenant=cust_medix-health assets=675 duration=26.6s
+Nov 23 05:28:09 scan-worker-3 scanworker[2211]: INFO job=scan_86643 tenant=cust_bluefin-ins assets=867 duration=14.6s
+Nov 23 05:28:16 scan-worker-3 scanworker[2211]: INFO job=scan_81093 tenant=cust_acme-logistics assets=709 duration=25.2s
+Nov 23 05:28:18 scan-worker-3 scanworker[2211]: INFO job=scan_95482 tenant=cust_tel-retail assets=585 duration=23.4s
+Nov 23 05:28:34 scan-worker-3 scanworker[2211]: INFO job=scan_86826 tenant=cust_tel-retail assets=162 duration=48.8s
+Nov 23 05:28:40 scan-worker-1 scanworker[1874]: INFO job=scan_89889 tenant=cust_nordbank assets=583 duration=53.0s
+Nov 23 05:28:40 scan-worker-3 scanworker[2211]: INFO job=scan_84073 tenant=cust_acme-logistics assets=860 duration=18.1s
+Nov 23 05:28:48 scan-worker-3 scanworker[2211]: INFO job=scan_90804 tenant=cust_medix-health assets=847 duration=23.6s
+Nov 23 05:29:13 scan-worker-3 scanworker[2211]: INFO job=scan_87015 tenant=cust_kestrel-media assets=104 duration=58.0s
+Nov 23 05:29:54 scan-worker-2 scanworker[1874]: INFO job=scan_95206 tenant=cust_orbit-energy assets=557 duration=32.8s
+Nov 23 05:30:09 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=198 cpu=87%
+Nov 23 05:30:11 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=184 cpu=88%
+Nov 23 05:30:55 scan-worker-3 scanworker[2211]: INFO job=scan_90154 tenant=cust_tel-retail assets=212 duration=16.1s
+Nov 23 05:31:00 scan-worker-2 scanworker[1874]: INFO job=scan_87542 tenant=cust_acme-logistics assets=228 duration=34.5s
+Nov 23 05:31:04 scan-worker-2 scanworker[1874]: INFO job=scan_88861 tenant=cust_bluefin-ins assets=411 duration=56.1s
+Nov 23 05:31:08 scan-worker-1 scanworker[1874]: INFO job=scan_84641 tenant=cust_orbit-energy assets=475 duration=22.5s
+Nov 23 05:31:23 scan-worker-1 scanworker[1874]: INFO job=scan_97706 tenant=cust_nordbank assets=331 duration=9.0s
+Nov 23 05:31:35 scan-worker-3 scanworker[2211]: INFO job=scan_92154 tenant=cust_medix-health assets=378 duration=57.0s
+Nov 23 05:31:48 scan-worker-2 scanworker[1874]: INFO job=scan_92109 tenant=cust_acme-logistics assets=688 duration=26.3s
+Nov 23 05:32:29 scan-worker-2 scanworker[1874]: INFO job=scan_98566 tenant=cust_harbor-edu assets=566 duration=27.7s
+Nov 23 05:33:11 scan-worker-1 scanworker[1874]: INFO job=scan_82235 tenant=cust_bluefin-ins assets=590 duration=13.3s
+Nov 23 05:34:11 scan-worker-3 scanworker[2211]: INFO job=scan_96973 tenant=cust_harbor-edu assets=510 duration=4.9s
+Nov 23 05:34:32 scan-worker-1 scanworker[1874]: INFO job=scan_82666 tenant=cust_acme-logistics assets=107 duration=51.7s
+Nov 23 05:34:54 scan-worker-3 scanworker[2211]: INFO job=scan_86379 tenant=cust_kestrel-media assets=374 duration=40.5s
+Nov 23 05:35:00 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=161 cpu=95%
+Nov 23 05:35:09 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=194 cpu=97%
+Nov 23 05:35:25 scan-worker-3 scanworker[2211]: INFO job=scan_99687 tenant=cust_medix-health assets=353 duration=34.9s
+Nov 23 05:35:32 scan-worker-1 scanworker[1874]: INFO job=scan_98457 tenant=cust_acme-logistics assets=718 duration=13.2s
+Nov 23 05:36:07 scan-worker-1 scanworker[1874]: INFO job=scan_93244 tenant=cust_bluefin-ins assets=653 duration=15.8s
+Nov 23 05:36:29 scan-worker-3 scanworker[2211]: INFO job=scan_97262 tenant=cust_pinecrest-gov assets=102 duration=29.6s
+Nov 23 05:36:33 scan-worker-2 scanworker[1874]: INFO job=scan_85156 tenant=cust_bluefin-ins assets=323 duration=44.2s
+Nov 23 05:37:21 scan-worker-2 scanworker[1874]: INFO job=scan_85272 tenant=cust_medix-health assets=652 duration=56.8s
+Nov 23 05:37:49 scan-worker-2 scanworker[1874]: INFO job=scan_85938 tenant=cust_nordbank assets=420 duration=16.3s
+Nov 23 05:38:00 scan-worker-3 scanworker[2211]: INFO job=scan_98463 tenant=cust_orbit-energy assets=83 duration=39.9s
+Nov 23 05:38:01 scan-worker-2 scanworker[1874]: INFO job=scan_98335 tenant=cust_medix-health assets=562 duration=6.7s
+Nov 23 05:38:06 scan-worker-1 scanworker[1874]: INFO job=scan_96524 tenant=cust_medix-health assets=166 duration=4.7s
+Nov 23 05:38:44 scan-worker-2 scanworker[1874]: INFO job=scan_84210 tenant=cust_tel-retail assets=293 duration=58.7s
+Nov 23 05:39:06 scan-worker-1 scanworker[1874]: INFO job=scan_94517 tenant=cust_bluefin-ins assets=482 duration=7.2s
+Nov 23 05:39:14 scan-worker-1 scanworker[1874]: INFO job=scan_92438 tenant=cust_medix-health assets=103 duration=29.5s
+Nov 23 05:39:25 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=98 cpu=92%
+Nov 23 05:39:56 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=209 cpu=88%
+Nov 23 05:40:42 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=125 cpu=87%
+Nov 23 05:41:09 scan-worker-3 scanworker[2211]: INFO job=scan_80881 tenant=cust_bluefin-ins assets=456 duration=9.7s
+Nov 23 05:41:31 scan-worker-3 scanworker[2211]: INFO job=scan_84712 tenant=cust_bluefin-ins assets=801 duration=28.7s
+Nov 23 05:42:04 scan-worker-1 scanworker[1874]: INFO job=scan_97249 tenant=cust_kestrel-media assets=848 duration=50.7s
+Nov 23 05:42:20 scan-worker-2 scanworker[1874]: INFO job=scan_81179 tenant=cust_medix-health assets=437 duration=48.9s
+Nov 23 05:42:46 scan-worker-1 scanworker[1874]: INFO job=scan_86424 tenant=cust_acme-logistics assets=431 duration=16.3s
+Nov 23 05:43:14 scan-worker-3 scanworker[2211]: INFO job=scan_87183 tenant=cust_bluefin-ins assets=151 duration=56.4s
+Nov 23 05:44:49 scan-worker-1 scanworker[1874]: INFO job=scan_98845 tenant=cust_bluefin-ins assets=38 duration=15.8s
+Nov 23 05:45:09 scan-worker-2 scanworker[1874]: INFO job=scan_82246 tenant=cust_medix-health assets=206 duration=45.4s
+Nov 23 05:45:18 scan-worker-3 scanworker[2211]: INFO job=scan_92297 tenant=cust_harbor-edu assets=882 duration=19.5s
+Nov 23 05:45:39 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=209 cpu=91%
+Nov 23 05:45:41 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=115 cpu=93%
+Nov 23 05:46:37 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=152 cpu=92%
+Nov 23 05:46:57 scan-worker-2 scanworker[1874]: INFO job=scan_82824 tenant=cust_medix-health assets=294 duration=40.7s
+Nov 23 05:47:01 scan-worker-2 scanworker[1874]: INFO job=scan_98741 tenant=cust_tel-retail assets=772 duration=9.4s
+Nov 23 05:47:06 scan-worker-1 scanworker[1874]: INFO job=scan_96965 tenant=cust_bluefin-ins assets=440 duration=58.1s
+Nov 23 05:47:24 scan-worker-2 scanworker[1874]: INFO job=scan_92926 tenant=cust_acme-logistics assets=313 duration=15.7s
+Nov 23 05:47:32 scan-worker-1 scanworker[1874]: INFO job=scan_97635 tenant=cust_acme-logistics assets=786 duration=35.5s
+Nov 23 05:47:35 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=122 cpu=93%
+Nov 23 05:47:52 scan-worker-2 scanworker[1874]: INFO job=scan_93551 tenant=cust_harbor-edu assets=861 duration=6.4s
+Nov 23 05:47:58 scan-worker-2 scanworker[1874]: INFO job=scan_90341 tenant=cust_acme-logistics assets=736 duration=51.2s
+Nov 23 05:48:03 scan-worker-2 scanworker[1874]: INFO job=scan_82483 tenant=cust_tel-retail assets=29 duration=42.7s
+Nov 23 05:48:15 scan-worker-1 scanworker[1874]: INFO job=scan_87932 tenant=cust_acme-logistics assets=501 duration=49.0s
+Nov 23 05:48:21 scan-worker-1 scanworker[1874]: INFO job=scan_94729 tenant=cust_harbor-edu assets=69 duration=12.3s
+Nov 23 05:48:23 scan-worker-1 scanworker[1874]: INFO job=scan_99373 tenant=cust_tel-retail assets=186 duration=49.0s
+Nov 23 05:48:26 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=108 cpu=95%
+Nov 23 05:48:31 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=181 cpu=95%
+Nov 23 05:48:52 scan-worker-3 scanworker[2211]: INFO job=scan_89210 tenant=cust_tel-retail assets=576 duration=42.1s
+Nov 23 05:49:18 scan-worker-2 scanworker[1874]: INFO job=scan_88736 tenant=cust_bluefin-ins assets=497 duration=41.3s
+Nov 23 05:49:36 scan-worker-1 scanworker[1874]: INFO job=scan_98989 tenant=cust_nordbank assets=215 duration=46.8s
+Nov 23 05:49:44 scan-worker-3 scanworker[2211]: INFO job=scan_89090 tenant=cust_nordbank assets=447 duration=9.5s
+Nov 23 05:50:19 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=99 cpu=96%
+Nov 23 05:50:27 scan-worker-2 scanworker[1874]: INFO job=scan_81908 tenant=cust_harbor-edu assets=100 duration=22.7s
+Nov 23 05:50:31 scan-worker-1 scanworker[1874]: INFO job=scan_99805 tenant=cust_bluefin-ins assets=54 duration=38.2s
+Nov 23 05:50:34 scan-worker-3 scanworker[2211]: INFO job=scan_93621 tenant=cust_nordbank assets=167 duration=13.3s
+Nov 23 05:50:34 scan-worker-2 scanworker[1874]: INFO job=scan_86416 tenant=cust_acme-logistics assets=544 duration=23.6s
+Nov 23 05:50:41 scan-worker-3 scanworker[2211]: INFO job=scan_98604 tenant=cust_medix-health assets=300 duration=48.4s
+Nov 23 05:50:54 scan-worker-2 scanworker[1874]: INFO job=scan_87794 tenant=cust_kestrel-media assets=323 duration=43.6s
+Nov 23 05:51:08 scan-worker-2 scanworker[1874]: INFO job=scan_92465 tenant=cust_acme-logistics assets=560 duration=26.8s
+Nov 23 05:51:15 scan-worker-1 scanworker[1874]: INFO job=scan_85086 tenant=cust_medix-health assets=893 duration=28.2s
+Nov 23 05:51:24 scan-worker-2 scanworker[1874]: INFO job=scan_95707 tenant=cust_medix-health assets=64 duration=13.7s
+Nov 23 05:51:40 scan-worker-1 scanworker[1874]: INFO job=scan_91079 tenant=cust_pinecrest-gov assets=645 duration=39.7s
+Nov 23 05:51:57 scan-worker-1 scanworker[1874]: INFO job=scan_92502 tenant=cust_pinecrest-gov assets=735 duration=43.4s
+Nov 23 05:51:57 scan-worker-2 scanworker[1874]: INFO job=scan_80119 tenant=cust_nordbank assets=466 duration=19.6s
+Nov 23 05:51:57 scan-worker-1 scanworker[1874]: INFO job=scan_80177 tenant=cust_tel-retail assets=665 duration=9.4s
+Nov 23 05:52:15 scan-worker-1 scanworker[1874]: INFO job=scan_93976 tenant=cust_tel-retail assets=413 duration=59.7s
+Nov 23 05:52:23 scan-worker-2 scanworker[1874]: INFO job=scan_85969 tenant=cust_nordbank assets=438 duration=41.8s
+Nov 23 05:52:30 scan-worker-3 scanworker[2211]: INFO job=scan_96283 tenant=cust_medix-health assets=780 duration=12.9s
+Nov 23 05:52:58 scan-worker-2 scanworker[1874]: INFO job=scan_95404 tenant=cust_nordbank assets=323 duration=32.7s
+Nov 23 05:53:04 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=108 cpu=94%
+Nov 23 05:53:13 scan-worker-1 scanworker[1874]: INFO job=scan_86378 tenant=cust_medix-health assets=670 duration=20.2s
+Nov 23 05:53:31 scan-worker-2 scanworker[1874]: INFO job=scan_90144 tenant=cust_medix-health assets=463 duration=56.6s
+Nov 23 05:53:46 scan-worker-2 scanworker[1874]: INFO job=scan_90918 tenant=cust_tel-retail assets=424 duration=37.8s
+Nov 23 05:53:53 scan-worker-3 scanworker[2211]: INFO job=scan_84221 tenant=cust_kestrel-media assets=183 duration=24.4s
+Nov 23 05:53:56 scan-worker-1 scanworker[1874]: INFO job=scan_83808 tenant=cust_acme-logistics assets=672 duration=39.3s
+Nov 23 05:54:27 scan-worker-2 scanworker[1874]: INFO job=scan_90865 tenant=cust_pinecrest-gov assets=305 duration=55.3s
+Nov 23 05:55:05 scan-worker-2 scanworker[1874]: INFO job=scan_83668 tenant=cust_nordbank assets=389 duration=18.7s
+Nov 23 05:55:05 scan-worker-3 scanworker[2211]: INFO job=scan_94424 tenant=cust_harbor-edu assets=273 duration=12.4s
+Nov 23 05:55:09 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=149 cpu=93%
+Nov 23 05:55:29 scan-worker-1 scanworker[1874]: INFO job=scan_95482 tenant=cust_nordbank assets=748 duration=4.8s
+Nov 23 05:55:15 scan-worker-3 scanworker[2211]: INFO job=scan_80315 tenant=cust_nordbank assets=78 duration=19.5s
+Nov 23 05:56:15 scan-worker-2 scanworker[1874]: INFO job=scan_81021 tenant=cust_acme-logistics assets=96 duration=32.3s
+Nov 23 05:56:36 scan-worker-1 scanworker[1874]: INFO job=scan_95327 tenant=cust_tel-retail assets=891 duration=4.4s
+Nov 23 05:56:47 scan-worker-1 scanworker[1874]: INFO job=scan_87457 tenant=cust_bluefin-ins assets=323 duration=21.1s
+Nov 23 05:57:14 scan-worker-2 scanworker[1874]: INFO job=scan_98386 tenant=cust_nordbank assets=165 duration=20.0s
+Nov 23 05:57:42 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=199 cpu=87%
+Nov 23 05:57:51 scan-worker-3 scanworker[2211]: INFO job=scan_84123 tenant=cust_orbit-energy assets=182 duration=45.8s
+Nov 23 05:58:51 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=134 cpu=93%
+Nov 23 05:59:36 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=157 cpu=88%
+Nov 23 06:00:03 scan-worker-2 scanworker[1874]: INFO job=scan_80329 tenant=cust_nordbank assets=365 duration=36.1s
+Nov 23 06:00:33 scan-worker-3 scanworker[2211]: INFO job=scan_96548 tenant=cust_medix-health assets=786 duration=19.0s
+Nov 23 06:00:36 scan-worker-1 scanworker[1874]: INFO job=scan_81041 tenant=cust_kestrel-media assets=492 duration=25.8s
+Nov 23 06:00:38 scan-worker-2 scanworker[1874]: INFO job=scan_96804 tenant=cust_tel-retail assets=143 duration=24.3s
+Nov 23 06:00:49 scan-worker-3 scanworker[2211]: INFO job=scan_96574 tenant=cust_tel-retail assets=496 duration=35.4s
+Nov 23 06:01:06 scan-worker-2 scanworker[1874]: INFO job=scan_99229 tenant=cust_nordbank assets=610 duration=16.1s
+Nov 23 06:01:21 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=111 cpu=86%
+Nov 23 06:01:58 scan-worker-1 scanworker[1874]: INFO job=scan_80741 tenant=cust_orbit-energy assets=470 duration=11.2s
+Nov 23 06:02:16 scan-worker-2 scanworker[1874]: INFO job=scan_90535 tenant=cust_kestrel-media assets=180 duration=8.6s
+Nov 23 06:02:21 scan-worker-2 scanworker[1874]: INFO job=scan_99787 tenant=cust_medix-health assets=614 duration=7.4s
+Nov 23 06:02:24 scan-worker-1 scanworker[1874]: INFO job=scan_84083 tenant=cust_orbit-energy assets=324 duration=58.6s
+Nov 23 06:02:28 scan-worker-1 scanworker[1874]: INFO job=scan_82153 tenant=cust_medix-health assets=616 duration=23.3s
+Nov 23 06:02:28 scan-worker-1 scanworker[1874]: INFO job=scan_96262 tenant=cust_medix-health assets=253 duration=4.1s
+Nov 23 06:02:33 scan-worker-2 scanworker[1874]: INFO job=scan_81083 tenant=cust_medix-health assets=439 duration=44.5s
+Nov 23 06:02:35 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=133 cpu=87%
+Nov 23 06:03:32 scan-worker-2 scanworker[1874]: INFO job=scan_85638 tenant=cust_nordbank assets=480 duration=11.4s
+Nov 23 06:03:38 scan-worker-2 scanworker[1874]: INFO job=scan_90392 tenant=cust_harbor-edu assets=735 duration=50.4s
+Nov 23 06:03:57 scan-worker-3 scanworker[2211]: INFO job=scan_83619 tenant=cust_nordbank assets=441 duration=16.8s
+Nov 23 06:04:26 scan-worker-3 scanworker[2211]: INFO job=scan_83256 tenant=cust_nordbank assets=252 duration=13.3s
+Nov 23 06:03:50 scan-worker-3 scanworker[2211]: INFO job=scan_91956 tenant=cust_harbor-edu assets=811 duration=37.7s
+Nov 23 06:04:51 scan-worker-3 scanworker[2211]: INFO job=scan_82331 tenant=cust_acme-logistics assets=202 duration=36.1s
+Nov 23 06:04:51 scan-worker-2 scanworker[1874]: INFO job=scan_96492 tenant=cust_kestrel-media assets=775 duration=32.7s
+Nov 23 06:05:26 scan-worker-2 scanworker[1874]: INFO job=scan_86313 tenant=cust_bluefin-ins assets=536 duration=56.8s
+Nov 23 06:06:09 scan-worker-3 scanworker[2211]: INFO job=scan_82614 tenant=cust_harbor-edu assets=583 duration=8.4s
+Nov 23 06:06:22 scan-worker-2 scanworker[1874]: INFO job=scan_88617 tenant=cust_tel-retail assets=867 duration=18.8s
+Nov 23 06:07:23 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=174 cpu=90%
+Nov 23 06:07:29 scan-worker-2 scanworker[1874]: INFO job=scan_96024 tenant=cust_acme-logistics assets=348 duration=9.0s
+Nov 23 06:07:41 scan-worker-2 scanworker[1874]: INFO job=scan_94765 tenant=cust_harbor-edu assets=243 duration=24.0s
+Nov 23 06:07:46 scan-worker-1 scanworker[1874]: INFO job=scan_88269 tenant=cust_pinecrest-gov assets=486 duration=34.9s
+Nov 23 06:07:53 scan-worker-3 scanworker[2211]: INFO job=scan_80955 tenant=cust_acme-logistics assets=21 duration=16.3s
+Nov 23 06:07:53 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=210 cpu=95%
+Nov 23 06:07:53 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=210 cpu=95%
+Nov 23 06:08:03 scan-worker-2 scanworker[1874]: INFO job=scan_85990 tenant=cust_tel-retail assets=293 duration=11.3s
+Nov 23 06:08:06 scan-worker-1 scanworker[1874]: INFO job=scan_91037 tenant=cust_kestrel-media assets=825 duration=10.8s
+Nov 23 06:08:23 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=181 cpu=87%
+Nov 23 06:09:02 scan-worker-2 scanworker[1874]: INFO job=scan_84191 tenant=cust_harbor-edu assets=726 duration=24.1s
+Nov 23 06:09:03 scan-worker-2 scanworker[1874]: INFO job=scan_89926 tenant=cust_acme-logistics assets=422 duration=24.8s
+Nov 23 06:09:37 scan-worker-3 scanworker[2211]: INFO job=scan_97433 tenant=cust_acme-logistics assets=455 duration=18.7s
+Nov 23 06:09:53 scan-worker-3 scanworker[2211]: INFO job=scan_84446 tenant=cust_nordbank assets=678 duration=37.6s
+Nov 23 06:09:58 scan-worker-3 scanworker[2211]: INFO job=scan_80262 tenant=cust_harbor-edu assets=380 duration=47.2s
+Nov 23 06:10:02 scan-worker-1 scanworker[1874]: INFO job=scan_80413 tenant=cust_medix-health assets=404 duration=18.7s
+Nov 23 06:10:03 scan-worker-2 scanworker[1874]: INFO job=scan_90858 tenant=cust_medix-health assets=853 duration=29.5s
+Nov 23 06:10:49 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=119 cpu=92%
+Nov 23 06:10:54 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=124 cpu=90%
+Nov 23 06:11:03 scan-worker-3 scanworker[2211]: INFO job=scan_83926 tenant=cust_nordbank assets=209 duration=11.7s
+Nov 23 06:11:30 scan-worker-1 scanworker[1874]: INFO job=scan_85923 tenant=cust_medix-health assets=822 duration=42.4s
+Nov 23 06:11:52 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=120 cpu=96%
+Nov 23 06:11:58 scan-worker-3 scanworker[2211]: INFO job=scan_81338 tenant=cust_tel-retail assets=538 duration=36.5s
+Nov 23 06:12:05 scan-worker-3 scanworker[2211]: INFO job=scan_80339 tenant=cust_orbit-energy assets=316 duration=6.3s
+Nov 23 06:12:06 scan-worker-1 scanworker[1874]: INFO job=scan_90852 tenant=cust_tel-retail assets=536 duration=43.1s
+Nov 23 06:12:28 scan-worker-1 scanworker[1874]: INFO job=scan_86090 tenant=cust_acme-logistics assets=351 duration=21.2s
+Nov 23 06:12:35 scan-worker-1 scanworker[1874]: INFO job=scan_90132 tenant=cust_bluefin-ins assets=476 duration=56.2s
+Nov 23 06:12:37 scan-worker-2 scanworker[1874]: INFO job=scan_97097 tenant=cust_medix-health assets=379 duration=42.1s
+Nov 23 06:13:13 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=110 cpu=94%
+Nov 23 06:13:26 scan-worker-1 scanworker[1874]: INFO job=scan_82535 tenant=cust_nordbank assets=94 duration=48.2s
+Nov 23 06:13:31 scan-worker-3 scanworker[2211]: INFO job=scan_80689 tenant=cust_acme-logistics assets=281 duration=33.2s
+Nov 23 06:13:41 scan-worker-2 scanworker[1874]: INFO job=scan_95470 tenant=cust_bluefin-ins assets=275 duration=27.6s
+Nov 23 06:13:44 scan-worker-3 scanworker[2211]: INFO job=scan_82523 tenant=cust_kestrel-media assets=291 duration=5.8s
+Nov 23 06:14:16 scan-worker-3 scanworker[2211]: INFO job=scan_95555 tenant=cust_medix-health assets=248 duration=19.2s
+Nov 23 06:14:28 scan-worker-3 scanworker[2211]: INFO job=scan_95638 tenant=cust_tel-retail assets=881 duration=52.7s
+Nov 23 06:14:37 scan-worker-1 scanworker[1874]: INFO job=scan_91282 tenant=cust_acme-logistics assets=213 duration=13.9s
+Nov 23 06:14:43 scan-worker-1 scanworker[1874]: INFO job=scan_85679 tenant=cust_nordbank assets=332 duration=13.3s
+Nov 23 06:14:46 scan-worker-3 scanworker[2211]: INFO job=scan_92494 tenant=cust_nordbank assets=192 duration=20.5s
+Nov 23 06:14:53 scan-worker-1 scanworker[1874]: INFO job=scan_84081 tenant=cust_pinecrest-gov assets=563 duration=8.5s
+Nov 23 06:16:03 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=151 cpu=91%
+Nov 23 06:16:09 scan-worker-1 scanworker[1874]: INFO job=scan_97694 tenant=cust_nordbank assets=405 duration=8.5s
+Nov 23 06:16:19 scan-worker-3 scanworker[2211]: INFO job=scan_81799 tenant=cust_bluefin-ins assets=834 duration=42.2s
+Nov 23 06:16:20 scan-worker-1 scanworker[1874]: INFO job=scan_97420 tenant=cust_medix-health assets=248 duration=11.3s
+Nov 23 06:17:01 scan-worker-3 scanworker[2211]: INFO job=scan_97434 tenant=cust_orbit-energy assets=121 duration=56.7s
+Nov 23 06:17:20 scan-worker-2 scanworker[1874]: INFO job=scan_97823 tenant=cust_bluefin-ins assets=554 duration=19.4s
+Nov 23 06:17:20 scan-worker-1 scanworker[1874]: INFO job=scan_80886 tenant=cust_bluefin-ins assets=703 duration=49.8s
+Nov 23 06:18:11 scan-worker-1 scanworker[1874]: INFO job=scan_92521 tenant=cust_acme-logistics assets=632 duration=23.1s
+Nov 23 06:18:26 scan-worker-2 scanworker[1874]: INFO job=scan_81330 tenant=cust_tel-retail assets=342 duration=5.9s
+Nov 23 06:18:32 scan-worker-1 scanworker[1874]: INFO job=scan_80450 tenant=cust_tel-retail assets=650 duration=50.7s
+Nov 23 06:19:03 scan-worker-2 scanworker[1874]: INFO job=scan_96087 tenant=cust_nordbank assets=464 duration=4.8s
+Nov 23 06:19:06 scan-worker-2 scanworker[1874]: INFO job=scan_87748 tenant=cust_medix-health assets=663 duration=45.3s
+Nov 23 06:20:09 scan-worker-2 scanworker[1874]: INFO job=scan_93584 tenant=cust_tel-retail assets=441 duration=47.0s
+Nov 23 06:22:58 scan-worker-1 scanworker[1874]: INFO job=scan_95176 tenant=cust_orbit-energy assets=424 duration=55.6s
+Nov 23 06:23:28 scan-worker-1 scanworker[1874]: INFO job=scan_86353 tenant=cust_kestrel-media assets=144 duration=53.6s
+Nov 23 06:23:31 scan-worker-1 scanworker[1874]: INFO job=scan_88528 tenant=cust_harbor-edu assets=808 duration=54.5s
+Nov 23 06:25:16 scan-worker-3 scanworker[2211]: INFO job=scan_93269 tenant=cust_orbit-energy assets=799 duration=50.5s
+Nov 23 06:25:40 scan-worker-1 scanworker[1874]: INFO job=scan_88754 tenant=cust_bluefin-ins assets=327 duration=56.9s
+Nov 23 06:25:51 scan-worker-1 scanworker[1874]: INFO job=scan_81594 tenant=cust_medix-health assets=689 duration=33.6s
+Nov 23 06:26:19 scan-worker-3 scanworker[2211]: INFO job=scan_94446 tenant=cust_tel-retail assets=277 duration=52.5s
+Nov 23 06:26:56 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=182 cpu=87%
+Nov 23 06:27:05 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=126 cpu=95%
+Nov 23 06:27:19 scan-worker-1 scanworker[1874]: INFO job=scan_98483 tenant=cust_nordbank assets=247 duration=26.9s
+Nov 23 06:27:20 scan-worker-1 scanworker[1874]: INFO job=scan_80079 tenant=cust_kestrel-media assets=150 duration=44.9s
+Nov 23 06:27:26 scan-worker-2 scanworker[1874]: INFO job=scan_92583 tenant=cust_medix-health assets=893 duration=42.0s
+Nov 23 06:27:37 scan-worker-2 scanworker[1874]: INFO job=scan_94376 tenant=cust_tel-retail assets=294 duration=49.1s
+Nov 23 06:27:45 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=159 cpu=88%
+Nov 23 06:27:53 scan-worker-1 scanworker[1874]: INFO job=scan_95745 tenant=cust_nordbank assets=222 duration=16.6s
+Nov 23 06:28:02 scan-worker-1 scanworker[1874]: INFO job=scan_84712 tenant=cust_bluefin-ins assets=57 duration=20.9s
+Nov 23 06:28:03 scan-worker-2 scanworker[1874]: INFO job=scan_92018 tenant=cust_bluefin-ins assets=456 duration=13.9s
+Nov 23 06:28:11 scan-worker-2 scanworker[1874]: INFO job=scan_86492 tenant=cust_acme-logistics assets=878 duration=25.9s
+Nov 23 06:28:27 scan-worker-1 scanworker[1874]: INFO job=scan_89738 tenant=cust_nordbank assets=776 duration=46.9s
+Nov 23 06:29:40 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=121 cpu=94%
+Nov 23 06:29:40 scan-worker-3 scanworker[2211]: INFO job=scan_96870 tenant=cust_acme-logistics assets=608 duration=32.3s
+Nov 23 06:29:44 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=117 cpu=88%
+Nov 23 06:30:10 scan-worker-1 scanworker[1874]: INFO job=scan_86713 tenant=cust_acme-logistics assets=202 duration=56.7s
+Nov 23 06:30:22 scan-worker-3 scanworker[2211]: INFO job=scan_99885 tenant=cust_harbor-edu assets=195 duration=14.0s
+Nov 23 06:30:40 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=172 cpu=89%
+Nov 23 06:30:42 scan-worker-1 scanworker[1874]: INFO job=scan_94424 tenant=cust_harbor-edu assets=523 duration=11.5s
+Nov 23 06:31:27 scan-worker-1 scanworker[1874]: INFO job=scan_85553 tenant=cust_nordbank assets=273 duration=39.9s
+Nov 23 06:31:43 scan-worker-2 scanworker[1874]: INFO job=scan_93502 tenant=cust_nordbank assets=802 duration=29.8s
+Nov 23 06:32:06 scan-worker-2 scanworker[1874]: INFO job=scan_80823 tenant=cust_acme-logistics assets=530 duration=28.4s
+Nov 23 06:32:43 scan-worker-2 scanworker[1874]: INFO job=scan_84797 tenant=cust_nordbank assets=846 duration=6.9s
+Nov 23 06:32:52 scan-worker-1 scanworker[1874]: INFO job=scan_83394 tenant=cust_medix-health assets=775 duration=41.8s
+Nov 23 06:33:25 scan-worker-3 scanworker[2211]: INFO job=scan_92297 tenant=cust_nordbank assets=325 duration=43.7s
+Nov 23 06:33:46 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=152 cpu=87%
+Nov 23 06:33:47 scan-worker-1 scanworker[1874]: INFO job=scan_91614 tenant=cust_acme-logistics assets=594 duration=40.8s
+Nov 23 06:34:04 scan-worker-1 scanworker[1874]: INFO job=scan_94287 tenant=cust_nordbank assets=678 duration=30.3s
+Nov 23 06:34:45 scan-worker-1 scanworker[1874]: INFO job=scan_99656 tenant=cust_acme-logistics assets=778 duration=9.1s
+Nov 23 06:34:47 scan-worker-2 scanworker[1874]: INFO job=scan_99584 tenant=cust_medix-health assets=141 duration=37.3s
+Nov 23 06:34:48 scan-worker-1 scanworker[1874]: INFO job=scan_83863 tenant=cust_bluefin-ins assets=400 duration=55.8s
+Nov 23 06:34:58 scan-worker-2 scanworker[1874]: INFO job=scan_99791 tenant=cust_acme-logistics assets=159 duration=59.4s
+Nov 23 06:35:05 scan-worker-3 scanworker[2211]: INFO job=scan_84131 tenant=cust_bluefin-ins assets=867 duration=35.8s
+Nov 23 06:35:07 scan-worker-2 scanworker[1874]: INFO job=scan_94979 tenant=cust_nordbank assets=507 duration=24.6s
+Nov 23 06:35:22 scan-worker-2 scanworker[1874]: INFO job=scan_85446 tenant=cust_acme-logistics assets=110 duration=16.3s
+Nov 23 06:35:35 scan-worker-3 scanworker[2211]: INFO job=scan_99266 tenant=cust_orbit-energy assets=329 duration=14.7s
+Nov 23 06:35:47 scan-worker-2 scanworker[1874]: INFO job=scan_90865 tenant=cust_medix-health assets=291 duration=33.4s
+Nov 23 06:36:28 scan-worker-2 scanworker[1874]: INFO job=scan_91969 tenant=cust_nordbank assets=541 duration=9.8s
+Nov 23 06:37:05 scan-worker-3 scanworker[2211]: INFO job=scan_96512 tenant=cust_nordbank assets=162 duration=18.8s
+Nov 23 06:37:28 scan-worker-1 scanworker[1874]: INFO job=scan_92340 tenant=cust_acme-logistics assets=300 duration=28.5s
+Nov 23 06:37:29 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=214 cpu=86%
+Nov 23 06:38:36 scan-worker-3 scanworker[2211]: INFO job=scan_88021 tenant=cust_pinecrest-gov assets=55 duration=26.0s
+Nov 23 06:38:51 scan-worker-3 scanworker[2211]: INFO job=scan_88489 tenant=cust_medix-health assets=692 duration=17.5s
+Nov 23 06:39:37 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=161 cpu=95%
+Nov 23 06:40:03 scan-worker-2 scanworker[1874]: INFO job=scan_97621 tenant=cust_nordbank assets=131 duration=16.5s
+Nov 23 06:40:14 scan-worker-1 scanworker[1874]: INFO job=scan_94933 tenant=cust_nordbank assets=485 duration=17.0s
+Nov 23 06:41:29 scan-worker-1 scanworker[1874]: INFO job=scan_93395 tenant=cust_nordbank assets=229 duration=25.0s
+Nov 23 06:41:41 scan-worker-2 scanworker[1874]: INFO job=scan_85308 tenant=cust_acme-logistics assets=445 duration=24.2s
+Nov 23 06:41:53 scan-worker-2 scanworker[1874]: INFO job=scan_86330 tenant=cust_orbit-energy assets=405 duration=9.0s
+Nov 23 06:42:02 scan-worker-2 scanworker[1874]: INFO job=scan_82459 tenant=cust_bluefin-ins assets=217 duration=32.4s
+Nov 23 06:42:44 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=117 cpu=86%
+Nov 23 06:42:47 scan-worker-3 scanworker[2211]: INFO job=scan_87050 tenant=cust_pinecrest-gov assets=898 duration=8.5s
+Nov 23 06:42:52 scan-worker-1 scanworker[1874]: INFO job=scan_80246 tenant=cust_pinecrest-gov assets=263 duration=20.7s
+Nov 23 06:43:41 scan-worker-1 scanworker[1874]: INFO job=scan_97552 tenant=cust_tel-retail assets=33 duration=10.2s
+Nov 23 06:44:12 scan-worker-3 scanworker[2211]: INFO job=scan_94511 tenant=cust_acme-logistics assets=216 duration=55.1s
+Nov 23 06:44:52 scan-worker-2 scanworker[1874]: INFO job=scan_84786 tenant=cust_orbit-energy assets=399 duration=8.9s
+Nov 23 06:44:56 scan-worker-3 scanworker[2211]: INFO job=scan_98961 tenant=cust_harbor-edu assets=160 duration=52.1s
+Nov 23 06:45:23 scan-worker-2 scanworker[1874]: INFO job=scan_91394 tenant=cust_orbit-energy assets=451 duration=51.3s
+Nov 23 06:46:05 scan-worker-3 scanworker[2211]: INFO job=scan_83447 tenant=cust_acme-logistics assets=795 duration=29.3s
+Nov 23 06:46:26 scan-worker-1 scanworker[1874]: INFO job=scan_87699 tenant=cust_bluefin-ins assets=214 duration=54.8s
+Nov 23 06:47:01 scan-worker-3 scanworker[2211]: INFO job=scan_91327 tenant=cust_acme-logistics assets=554 duration=45.8s
+Nov 23 06:47:10 scan-worker-1 scanworker[1874]: INFO job=scan_87067 tenant=cust_bluefin-ins assets=172 duration=59.1s
+Nov 23 06:47:19 scan-worker-3 scanworker[2211]: INFO job=scan_98284 tenant=cust_tel-retail assets=330 duration=21.8s
+Nov 23 06:47:28 scan-worker-1 scanworker[1874]: INFO job=scan_86375 tenant=cust_bluefin-ins assets=408 duration=12.7s
+Nov 23 06:47:29 scan-worker-1 scanworker[1874]: INFO job=scan_92099 tenant=cust_kestrel-media assets=79 duration=37.4s
+Nov 23 06:47:40 scan-worker-3 scanworker[2211]: INFO job=scan_99687 tenant=cust_nordbank assets=535 duration=13.7s
+Nov 23 06:48:23 scan-worker-1 scanworker[1874]: INFO job=scan_82350 tenant=cust_pinecrest-gov assets=339 duration=22.8s
+Nov 23 06:48:33 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=197 cpu=97%
+Nov 23 06:48:57 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=189 cpu=94%
+Nov 23 06:48:57 scan-worker-3 scanworker[2211]: INFO job=scan_98356 tenant=cust_harbor-edu assets=815 duration=39.9s
+Nov 23 06:49:07 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=202 cpu=87%
+Nov 23 06:49:46 scan-worker-2 scanworker[1874]: INFO job=scan_93293 tenant=cust_nordbank assets=92 duration=58.9s
+Nov 23 06:50:27 scan-worker-2 scanworker[1874]: INFO job=scan_82909 tenant=cust_tel-retail assets=708 duration=4.4s
+Nov 23 06:50:30 scan-worker-3 scanworker[2211]: INFO job=scan_97238 tenant=cust_orbit-energy assets=448 duration=24.4s
+Nov 23 06:50:43 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=219 cpu=87%
+Nov 23 06:51:03 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=180 cpu=94%
+Nov 23 06:51:03 scan-worker-1 scanworker[1874]: INFO job=scan_93185 tenant=cust_kestrel-media assets=684 duration=53.6s
+Nov 23 06:51:06 scan-worker-1 scanworker[1874]: INFO job=scan_94185 tenant=cust_orbit-energy assets=501 duration=34.8s
+Nov 23 06:51:06 scan-worker-1 scanworker[1874]: INFO job=scan_91706 tenant=cust_tel-retail assets=713 duration=50.7s
+Nov 23 06:51:23 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=135 cpu=91%
+Nov 23 06:51:26 scan-worker-2 scanworker[1874]: INFO job=scan_87825 tenant=cust_tel-retail assets=648 duration=49.4s
+Nov 23 06:51:29 scan-worker-1 scanworker[1874]: INFO job=scan_92531 tenant=cust_medix-health assets=591 duration=36.8s
+Nov 23 06:51:49 scan-worker-1 scanworker[1874]: INFO job=scan_93819 tenant=cust_medix-health assets=252 duration=43.8s
+Nov 23 06:51:50 scan-worker-3 scanworker[2211]: INFO job=scan_82938 tenant=cust_acme-logistics assets=67 duration=17.7s
+Nov 23 06:51:55 scan-worker-2 scanworker[1874]: INFO job=scan_85795 tenant=cust_medix-health assets=504 duration=37.5s
+Nov 23 06:51:55 scan-worker-2 scanworker[1874]: INFO job=scan_91951 tenant=cust_harbor-edu assets=69 duration=48.3s
+Nov 23 06:52:20 scan-worker-3 scanworker[2211]: INFO job=scan_95881 tenant=cust_acme-logistics assets=507 duration=32.3s
+Nov 23 06:52:28 scan-worker-2 scanworker[1874]: INFO job=scan_80332 tenant=cust_kestrel-media assets=886 duration=24.2s
+Nov 23 06:52:36 scan-worker-3 scanworker[2211]: INFO job=scan_90870 tenant=cust_nordbank assets=634 duration=21.3s
+Nov 23 06:53:39 scan-worker-3 scanworker[2211]: INFO job=scan_95893 tenant=cust_nordbank assets=135 duration=12.0s
+Nov 23 06:53:40 scan-worker-1 scanworker[1874]: INFO job=scan_87457 tenant=cust_medix-health assets=154 duration=40.6s
+Nov 23 06:53:45 scan-worker-1 scanworker[1874]: INFO job=scan_96175 tenant=cust_nordbank assets=646 duration=7.6s
+Nov 23 06:54:03 scan-worker-2 scanworker[1874]: INFO job=scan_92529 tenant=cust_acme-logistics assets=371 duration=57.2s
+Nov 23 06:54:31 scan-worker-2 scanworker[1874]: INFO job=scan_82653 tenant=cust_acme-logistics assets=232 duration=50.0s
+Nov 23 06:54:56 scan-worker-2 scanworker[1874]: INFO job=scan_90306 tenant=cust_harbor-edu assets=284 duration=38.3s
+Nov 23 06:55:04 scan-worker-2 scanworker[1874]: INFO job=scan_82599 tenant=cust_medix-health assets=331 duration=32.4s
+Nov 23 06:55:05 scan-worker-3 scanworker[2211]: INFO job=scan_86631 tenant=cust_kestrel-media assets=707 duration=25.0s
+Nov 23 06:55:14 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=99 cpu=88%
+Nov 23 06:55:18 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=193 cpu=90%
+Nov 23 06:55:30 scan-worker-1 scanworker[1874]: INFO job=scan_88125 tenant=cust_medix-health assets=144 duration=10.1s
+Nov 23 06:56:03 scan-worker-2 scanworker[1874]: INFO job=scan_93673 tenant=cust_acme-logistics assets=297 duration=25.3s
+Nov 23 06:56:19 scan-worker-1 scanworker[1874]: INFO job=scan_99777 tenant=cust_medix-health assets=379 duration=34.8s
+Nov 23 06:57:00 scan-worker-2 scanworker[1874]: INFO job=scan_98008 tenant=cust_acme-logistics assets=164 duration=48.1s
+Nov 23 06:57:18 scan-worker-1 scanworker[1874]: INFO job=scan_82115 tenant=cust_orbit-energy assets=232 duration=18.9s
+Nov 23 06:57:36 scan-worker-1 scanworker[1874]: INFO job=scan_83123 tenant=cust_acme-logistics assets=21 duration=18.0s
+Nov 23 06:57:52 scan-worker-1 scanworker[1874]: INFO job=scan_92492 tenant=cust_medix-health assets=872 duration=56.5s
+Nov 23 06:58:12 scan-worker-1 scanworker[1874]: INFO job=scan_95371 tenant=cust_acme-logistics assets=597 duration=46.9s
+Nov 23 06:58:42 scan-worker-2 scanworker[1874]: INFO job=scan_86149 tenant=cust_orbit-energy assets=873 duration=27.2s
+Nov 23 06:58:51 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=95 cpu=89%
+Nov 23 06:59:24 scan-worker-1 scanworker[1874]: INFO job=scan_88377 tenant=cust_acme-logistics assets=210 duration=29.3s
+Nov 23 06:59:58 scan-worker-2 scanworker[1874]: INFO job=scan_90408 tenant=cust_bluefin-ins assets=282 duration=7.6s
+Nov 23 06:59:59 scan-worker-1 scanworker[1874]: INFO job=scan_95818 tenant=cust_nordbank assets=744 duration=6.9s
+Nov 23 07:00:03 scan-worker-2 scanworker[1874]: INFO job=scan_90245 tenant=cust_acme-logistics assets=561 duration=15.8s
+Nov 23 07:00:40 scan-worker-1 scanworker[1874]: INFO job=scan_95576 tenant=cust_tel-retail assets=892 duration=53.2s
+Nov 23 07:00:45 scan-worker-3 scanworker[2211]: INFO job=scan_97841 tenant=cust_bluefin-ins assets=622 duration=29.7s
+Nov 23 07:00:48 scan-worker-2 scanworker[1874]: INFO job=scan_89014 tenant=cust_acme-logistics assets=899 duration=23.9s
+Nov 23 07:00:54 scan-worker-3 scanworker[2211]: INFO job=scan_97879 tenant=cust_nordbank assets=536 duration=6.9s
+Nov 23 07:01:26 scan-worker-1 scanworker[1874]: INFO job=scan_91248 tenant=cust_acme-logistics assets=877 duration=36.1s
+Nov 23 07:01:38 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=175 cpu=92%
+Nov 23 07:01:48 scan-worker-2 scanworker[1874]: INFO job=scan_91124 tenant=cust_kestrel-media assets=143 duration=17.7s
+Nov 23 07:01:54 scan-worker-3 scanworker[2211]: INFO job=scan_95648 tenant=cust_bluefin-ins assets=384 duration=8.7s
+Nov 23 07:02:05 scan-worker-1 scanworker[1874]: INFO job=scan_96395 tenant=cust_acme-logistics assets=657 duration=23.5s
+Nov 23 07:02:18 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=167 cpu=95%
+Nov 23 07:02:49 scan-worker-3 scanworker[2211]: INFO job=scan_95986 tenant=cust_medix-health assets=322 duration=39.8s
+Nov 23 07:02:59 scan-worker-1 scanworker[1874]: INFO job=scan_90351 tenant=cust_harbor-edu assets=647 duration=41.8s
+Nov 23 07:03:30 scan-worker-2 scanworker[1874]: INFO job=scan_81917 tenant=cust_nordbank assets=484 duration=8.6s
+Nov 23 07:03:43 scan-worker-2 scanworker[1874]: INFO job=scan_90019 tenant=cust_tel-retail assets=497 duration=22.4s
+Nov 23 07:03:54 scan-worker-3 scanworker[2211]: INFO job=scan_81606 tenant=cust_nordbank assets=705 duration=25.4s
+Nov 23 07:03:58 scan-worker-2 scanworker[1874]: INFO job=scan_95131 tenant=cust_kestrel-media assets=725 duration=53.6s
+Nov 23 07:04:00 scan-worker-2 scanworker[1874]: INFO job=scan_82429 tenant=cust_kestrel-media assets=640 duration=22.2s
+Nov 23 07:04:13 scan-worker-3 scanworker[2211]: INFO job=scan_86985 tenant=cust_acme-logistics assets=325 duration=7.6s
+Nov 23 07:04:20 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=91 cpu=87%
+Nov 23 07:04:26 scan-worker-2 scanworker[1874]: INFO job=scan_95937 tenant=cust_nordbank assets=585 duration=51.8s
+Nov 23 07:04:38 scan-worker-2 scanworker[1874]: INFO job=scan_94836 tenant=cust_kestrel-media assets=334 duration=19.8s
+Nov 23 07:04:48 scan-worker-3 scanworker[2211]: WARN pool saturated active=12/12 queue=107 cpu=94%
+Nov 23 07:04:51 scan-worker-2 scanworker[1874]: INFO job=scan_93697 tenant=cust_nordbank assets=483 duration=19.6s
+Nov 23 07:04:58 scan-worker-1 scanworker[1874]: INFO job=scan_89381 tenant=cust_medix-health assets=875 duration=57.6s

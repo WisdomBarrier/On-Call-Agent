@@ -1,0 +1,14 @@
+{
+ "id": "api-04-rate-limit-misconfig-429",
+ "title": "Rate Limit שגוי: 429 לרוב הלקוחות וסערת Retries",
+ "world": "api-mock",
+ "source": "generated",
+ "role": "dev",
+ "plan_scenario": null,
+ "origin": "mock-data/sources/api/cases/api-04-rate-limit-misconfig-429",
+ "window": {
+  "from": "2026-11-28T01:22:00Z",
+  "to": "2026-11-28T01:40:00Z"
+ },
+ "agent_view_cutoff": "2026-11-28T01:40:00Z"
+}

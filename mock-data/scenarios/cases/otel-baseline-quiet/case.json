@@ -1,0 +1,14 @@
+{
+ "id": "otel-baseline-quiet",
+ "title": "רבע שעה של מערכת תקינה",
+ "world": "otel-demo",
+ "source": "recorded",
+ "role": "test",
+ "plan_scenario": null,
+ "origin": "mock-data/sources/otel/cases/baseline-quiet",
+ "window": {
+  "from": "2026-12-06T21:48:41.599Z",
+  "to": "2026-12-06T22:03:41.599Z"
+ },
+ "agent_view_cutoff": "2026-12-06T22:03:41.599Z"
+}

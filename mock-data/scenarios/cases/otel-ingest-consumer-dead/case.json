@@ -1,0 +1,14 @@
+{
+ "id": "otel-ingest-consumer-dead",
+ "title": "צרכן Kafka עוזב את הקבוצה, וצנרת הקליטה נעצרת בשקט",
+ "world": "otel-demo",
+ "source": "recorded",
+ "role": "test",
+ "plan_scenario": "תרחיש 1 בתוכנית (צנרת הקליטה של דיווחי ה-Agents)",
+ "origin": "mock-data/sources/otel/cases/ingest-consumer-dead",
+ "window": {
+  "from": "2026-12-06T23:05:45.867Z",
+  "to": "2026-12-06T23:16:47.780Z"
+ },
+ "agent_view_cutoff": "2026-12-06T23:16:47.780Z"
+}

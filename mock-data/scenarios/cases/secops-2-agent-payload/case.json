@@ -1,0 +1,15 @@
+{
+ "id": "secops-2-agent-payload",
+ "title": "גרסת Agent חדשה נדחית ב-API אצל לקוח אחד",
+ "world": "secops-demo",
+ "source": "generated",
+ "role": "demo",
+ "plan_scenario": "תרחיש 2 בתוכנית",
+ "origin": "mock-data/sources/secops-extra/2-agent-payload-mismatch",
+ "window": {
+  "from": "2026-11-26T02:20:00Z",
+  "to": "2026-11-26T03:05:00Z"
+ },
+ "status": "draft",
+ "agent_view_cutoff": "2026-11-26T03:05:00Z"
+}

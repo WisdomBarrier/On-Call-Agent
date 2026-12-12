@@ -1,0 +1,214 @@
+[
+ {
+  "id": "chg_7701",
+  "at": "2026-11-27T19:40:00Z",
+  "type": "CONFIG",
+  "service": "auth-service",
+  "key": "jwt_clock_skew_seconds",
+  "from": "30",
+  "to": "60",
+  "by": "maya.r",
+  "ticket": "SEC-771"
+ },
+ {
+  "id": "chg_7702",
+  "at": "2026-11-28T03:05:00Z",
+  "type": "DEPLOY",
+  "service": "api-gateway",
+  "from_version": "v2.3.9",
+  "to_version": "v2.4.0",
+  "by": "deploy-controller",
+  "commits": [
+   "feat(ratelimit): per-route token buckets (default 500 rpm)",
+   "chore: envoy 1.31.2"
+  ],
+  "rollout": {
+   "deployment_id": "dep_94918827",
+   "release_id": "rel-2026.11.28-gw",
+   "started_at": "2026-11-28T03:05:00Z",
+   "regions": [
+    "us-east-1",
+    "eu-west-1"
+   ],
+   "stages": [
+    {
+     "stage": "canary-10pct",
+     "version": "v2.4.0",
+     "passed": true,
+     "error_rate": 0.0,
+     "rollback_threshold": 0.15,
+     "count_429_as_error": false,
+     "status_counts": {
+      "200": 12
+     },
+     "per_region": {
+      "us-east-1": {
+       "requests": 5,
+       "counted_errors": 0,
+       "error_rate": 0.0,
+       "passed": true
+      },
+      "eu-west-1": {
+       "requests": 7,
+       "counted_errors": 0,
+       "error_rate": 0.0,
+       "passed": true
+      }
+     },
+     "failed_regions": [],
+     "avg_duration_ms": 69.9,
+     "max_duration_ms": 125,
+     "sample_logs": [
+      {
+       "timestamp": "2026-11-28T03:05:00.000Z",
+       "level": "info",
+       "component": "api-gateway",
+       "region": "eu-west-1",
+       "request_id": "req_6aeba51f45",
+       "method": "POST",
+       "path": "/api/v2/auth/refresh",
+       "upstream": "auth-service",
+       "customer_id": "cust_tel-retail",
+       "status": 200,
+       "duration_ms": 110
+      },
+      {
+       "timestamp": "2026-11-28T03:05:15.000Z",
+       "level": "info",
+       "component": "api-gateway",
+       "region": "us-east-1",
+       "request_id": "req_38fb42eed8",
+       "method": "GET",
+       "path": "/api/v2/reports",
+       "upstream": "reports-service",
+       "customer_id": "cust_tel-retail",
+       "status": 200,
+       "duration_ms": 29
+      }
+     ],
+     "at": "2026-11-28T03:05:00Z"
+    },
+    {
+     "stage": "rolling-50pct",
+     "version": "v2.4.0",
+     "passed": true,
+     "error_rate": 0.0,
+     "rollback_threshold": 0.15,
+     "count_429_as_error": false,
+     "status_counts": {
+      "200": 12,
+      "429": 8
+     },
+     "per_region": {
+      "us-east-1": {
+       "requests": 11,
+       "counted_errors": 0,
+       "error_rate": 0.0,
+       "passed": true
+      },
+      "eu-west-1": {
+       "requests": 9,
+       "counted_errors": 0,
+       "error_rate": 0.0,
+       "passed": true
+      }
+     },
+     "failed_regions": [],
+     "avg_duration_ms": 57.6,
+     "max_duration_ms": 134,
+     "sample_logs": [
+      {
+       "timestamp": "2026-11-28T03:12:00.000Z",
+       "level": "info",
+       "component": "api-gateway",
+       "region": "eu-west-1",
+       "request_id": "req_4baf6de723",
+       "method": "POST",
+       "path": "/api/v2/auth/refresh",
+       "upstream": "auth-service",
+       "customer_id": "cust_tel-retail",
+       "status": 200,
+       "duration_ms": 63
+      },
+      {
+       "timestamp": "2026-11-28T03:12:15.000Z",
+       "level": "info",
+       "component": "api-gateway",
+       "region": "us-east-1",
+       "request_id": "req_fe40c1c7f6",
+       "method": "GET",
+       "path": "/api/v2/reports",
+       "upstream": "reports-service",
+       "customer_id": "cust_tel-retail",
+       "status": 200,
+       "duration_ms": 94
+      }
+     ],
+     "at": "2026-11-28T03:12:00Z"
+    },
+    {
+     "stage": "rolling-100pct",
+     "version": "v2.4.0",
+     "passed": true,
+     "error_rate": 0.05,
+     "rollback_threshold": 0.15,
+     "count_429_as_error": false,
+     "status_counts": {
+      "200": 19,
+      "502": 1
+     },
+     "per_region": {
+      "us-east-1": {
+       "requests": 11,
+       "counted_errors": 1,
+       "error_rate": 0.091,
+       "passed": true
+      },
+      "eu-west-1": {
+       "requests": 9,
+       "counted_errors": 0,
+       "error_rate": 0.0,
+       "passed": true
+      }
+     },
+     "failed_regions": [],
+     "avg_duration_ms": 232.2,
+     "max_duration_ms": 3035,
+     "sample_logs": [
+      {
+       "timestamp": "2026-11-28T03:20:00.000Z",
+       "level": "info",
+       "component": "api-gateway",
+       "region": "us-east-1",
+       "request_id": "req_4ed1d26c32",
+       "method": "POST",
+       "path": "/api/v2/auth/refresh",
+       "upstream": "auth-service",
+       "customer_id": "cust_tel-retail",
+       "status": 200,
+       "duration_ms": 132
+      },
+      {
+       "timestamp": "2026-11-28T03:20:15.000Z",
+       "level": "info",
+       "component": "api-gateway",
+       "region": "eu-west-1",
+       "request_id": "req_6df4832dd9",
+       "method": "POST",
+       "path": "/api/v2/agents/checkin",
+       "upstream": "agent-ingest",
+       "customer_id": "cust_tel-retail",
+       "status": 200,
+       "duration_ms": 136
+      }
+     ],
+     "at": "2026-11-28T03:20:00Z"
+    }
+   ],
+   "final_status": "SUCCEEDED",
+   "active_version": "v2.4.0",
+   "finished_at": "2026-11-28T03:26:30Z",
+   "service": "api-gateway"
+  }
+ }
+]

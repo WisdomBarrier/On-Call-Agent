@@ -1,0 +1,15 @@
+{
+ "id": "latency-3b-bundle",
+ "title": "הדשבורד איטי אחרי Deploy שהכפיל את ה-Bundle",
+ "world": "secops-demo",
+ "source": "generated",
+ "role": "demo",
+ "plan_scenario": "תרחיש 3ב בתוכנית",
+ "origin": "mock-data/sources/latency/3b-bundle",
+ "window": {
+  "from": "2026-11-22T23:00:00Z",
+  "to": "2026-11-23T07:00:00Z"
+ },
+ "status": "converted",
+ "agent_view_cutoff": "2026-11-23T07:00:00Z"
+}

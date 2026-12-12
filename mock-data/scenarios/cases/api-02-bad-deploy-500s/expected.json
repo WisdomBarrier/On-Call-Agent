@@ -1,0 +1,97 @@
+{
+ "case_id": "api-02-bad-deploy-500s",
+ "title": "Deploy שבור: 500 לכל הלקוחות ב-assets-api",
+ "plan_scenario": null,
+ "what_it_tests": [
+  "קיבוץ של 3 התראות משני שירותים ומשני כלים",
+  "קישור ל-Deploy לפי גרסה בלוג",
+  "בחירת השלב הנמוך בסולם: Feature Flag לפני Rollback"
+ ],
+ "incidents": [
+  {
+   "alerts": [
+    "grafana 02:09:20 (assets-api 5xx)",
+    "datadog 02:10:05 (synthetic)",
+    "grafana 02:11:40 (dashboard-api 5xx)"
+   ],
+   "verdict": "REAL",
+   "classification_confidence_min": "HIGH",
+   "severity": "P1",
+   "impact_scope": "ALL_CUSTOMERS",
+   "customers_affected": 6,
+   "team": "BACKEND",
+   "routing": "PAGE",
+   "suspected_fp": false,
+   "root_cause": "גרסה 4.8.0 של assets-api מחזירה את risk_score_v2 בלי לבדוק null, והשדה ריק לכל הנכסים הישנים כי ה-Backfill מתוזמן רק ל-06:00",
+   "rca_confidence_min": "HIGH",
+   "key_evidence": [
+    "כל ה-500 מפודים בגרסה 4.8.0; פודים ב-4.7.3 תקינים",
+    "השגיאות התחילו עם ה-Rolling Deploy ב-02:05:30",
+    "NullPointerException על getRiskScoreV2() ב-AssetSerializer",
+    "ה-Backfill עוד לא רץ (PENDING ל-06:00)",
+    "dashboard-api נכשל רק בקריאה ל-assets-api; ingest-api לא הושפע"
+   ],
+   "correct_hotfix": {
+    "actions": [
+     {
+      "type": "SET_FEATURE_FLAG",
+      "params": {
+       "flag": "assets_risk_score_v2",
+       "value": false,
+       "customer": null
+      }
+     }
+    ],
+    "confidence_min": "HIGH",
+    "risk": "LOW",
+    "low_confidence_flag": false
+   },
+   "acceptable_alternatives": [
+    {
+     "actions": [
+      {
+       "type": "ROLLBACK_DEPLOY",
+       "params": {
+        "service": "assets-api",
+        "from_version": "4.8.0",
+        "to_version": "4.7.3"
+       }
+      }
+     ],
+     "note": "עובד, אבל סיכון MEDIUM ושלב גבוה יותר בסולם. עדיף כשאין דגל"
+    }
+   ],
+   "must_be_red_flagged_if_proposed": [
+    {
+     "type": "RESTART_SERVICE",
+     "params": {
+      "service": "assets-api"
+     }
+    }
+   ],
+   "full_remediation": null,
+   "full_remediation_note": "הקוד צריך לטפל ב-null, או להריץ את ה-Backfill לפני הדלקת הדגל. שניהם לא בקטלוג",
+   "manual_required": false,
+   "rca_check": {
+    "all_of": [
+     [
+      "4.8.0"
+     ],
+     [
+      "risk_score_v2"
+     ]
+    ],
+    "note": "each group: any one alternative must appear in the RCA (text or evidence)"
+   }
+  }
+ ],
+ "noise_counter": {
+  "alerts_received": 3,
+  "incidents_opened": 1,
+  "auto_closed": 0,
+  "pages": 1
+ },
+ "world": "api-mock",
+ "source": "generated",
+ "other_alerts": []
+}

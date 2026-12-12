@@ -1,0 +1,15 @@
+{
+ "id": "deploy-429-rollout",
+ "title": "גרסת Gateway עם Rate limit חדש עברה את ה-Rollout כי 429 לא נספר",
+ "world": "secops-demo",
+ "source": "generated",
+ "role": "dev",
+ "plan_scenario": null,
+ "origin": "mock-data/sources/secops-extra/deploy-429-rollout",
+ "window": {
+  "from": "2026-11-28T03:00:00Z",
+  "to": "2026-11-28T03:45:00Z"
+ },
+ "status": "draft",
+ "agent_view_cutoff": "2026-11-28T03:45:00Z"
+}

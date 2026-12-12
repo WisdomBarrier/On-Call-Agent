@@ -1,0 +1,74 @@
+{
+ "world": "api-mock",
+ "log_sampling": {
+  "gateway-access.jsonl": "1:150 מכל הבקשות",
+  "ingest-api.jsonl": "רק לבקשות שנדגמו"
+ },
+ "services": {
+  "api-gateway": {
+   "kind": "edge proxy (Envoy)",
+   "route_timeout_ms": 5000
+  },
+  "ingest-api": {
+   "version": "2.14.1",
+   "language": "python",
+   "owner_team": "BACKEND",
+   "endpoints": [
+    "POST /api/v2/agents/{agent_id}/report",
+    "POST /api/v2/agents/{agent_id}/heartbeat"
+   ]
+  },
+  "dashboard-api": {
+   "version": "3.1.4",
+   "language": "java",
+   "owner_team": "BACKEND"
+  }
+ },
+ "tenants": {
+  "tenant-x": {
+   "machines": 2310,
+   "plan": "enterprise"
+  },
+  "tenant-alpha": {
+   "machines": 1840,
+   "plan": "enterprise"
+  },
+  "tenant-bravo": {
+   "machines": 2950,
+   "plan": "enterprise"
+  },
+  "tenant-delta": {
+   "machines": 1210,
+   "plan": "business"
+  },
+  "tenant-echo": {
+   "machines": 520,
+   "plan": "business"
+  },
+  "tenant-foxtrot": {
+   "machines": 4100,
+   "plan": "enterprise"
+  }
+ },
+ "feature_flags": [
+  {
+   "flag": "api_payload_backward_compat",
+   "description": "מקבל ב-API גם את פורמט ה-Payload החדש של ה-Agent וממפה אותו לישן",
+   "default": false,
+   "overrides": {}
+  }
+ ],
+ "maintenance_windows": [
+  {
+   "name": "nightly-backup",
+   "from": "01:00",
+   "to": "01:30",
+   "tz": "UTC",
+   "daily": true
+  }
+ ],
+ "runbooks_available": [
+  "API Errors Per Tenant",
+  "API Rate Limiting (429)"
+ ]
+}

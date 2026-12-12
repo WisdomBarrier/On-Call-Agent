@@ -1,0 +1,102 @@
+{
+ "alerts": [
+  {
+   "id": "alr_0203",
+   "received_at": "2026-11-22T00:21:40Z",
+   "source": "prometheus",
+   "payload": {
+    "receiver": "oncall-triage",
+    "status": "firing",
+    "version": "4",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "DiskUsageHigh",
+       "mountpoint": "/var/lib/loki",
+       "service": "log-host",
+       "region": "eu-west-1",
+       "instance": "log-host-2"
+      },
+      "annotations": {
+       "summary": "disk_used_percent on log-host is 81 (threshold 80)"
+      },
+      "startsAt": "2026-11-22T00:06:40Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "fingerprint": "alr_0203",
+      "values": {
+       "A": 81
+      },
+      "for": "15m"
+     }
+    ],
+    "commonLabels": {
+     "alertname": "DiskUsageHigh",
+     "mountpoint": "/var/lib/loki",
+     "service": "log-host",
+     "region": "eu-west-1",
+     "instance": "log-host-2"
+    }
+   }
+  },
+  {
+   "id": "alr_0201",
+   "received_at": "2026-11-22T01:02:10Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "GatewayP95High",
+       "severity": "warning",
+       "service": "api-gateway",
+       "region": "us-east-1",
+       "instance": "gw-use1-a"
+      },
+      "annotations": {
+       "summary": "latency_p95_ms on api-gateway is 900 (threshold 500)"
+      },
+      "startsAt": "2026-11-22T01:01:10Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "fingerprint": "alr_0201",
+      "values": {
+       "A": 900
+      },
+      "for": "1m"
+     }
+    ],
+    "commonLabels": {
+     "alertname": "GatewayP95High",
+     "severity": "warning",
+     "service": "api-gateway",
+     "region": "us-east-1",
+     "instance": "gw-use1-a"
+    }
+   }
+  },
+  {
+   "id": "alr_0202",
+   "received_at": "2026-11-22T01:30:00Z",
+   "source": "cert-monitor",
+   "payload": {
+    "source": "cert-monitor",
+    "status": "firing",
+    "service": "partner-api",
+    "metric": "cert_days_left",
+    "value": 14,
+    "threshold": 14,
+    "region": "global",
+    "hosts": [
+     "partner-api.secops-demo.test"
+    ],
+    "summary": "cert_days_left on partner-api is 14 (threshold 14)",
+    "started_at": "2026-11-22T01:30:00Z",
+    "issuer": "R11",
+    "not_after": "2026-12-06T09:14:00Z"
+   }
+  }
+ ]
+}

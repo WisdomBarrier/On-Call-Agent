@@ -1,0 +1,503 @@
+{
+ "case_id": "db-1c-lock-relapse",
+ "kind": "scripted",
+ "action_time": "2026-11-27T02:05:00Z",
+ "incident_alert_ids": [
+  "alr_0611",
+  "alr_0612",
+  "alr_0613",
+  "alr_0614"
+ ],
+ "default": {
+  "effect": "NO_CHANGE",
+  "note": "Any catalog action not listed here leaves the system as it is."
+ },
+ "no_action": null,
+ "responses": [
+  {
+   "action": {
+    "type": "KILL_DB_SESSION",
+    "params": {
+     "database": "vrx",
+     "session_id": 52210
+    }
+   },
+   "action_text": "KILL_DB_SESSION pid=52210",
+   "effect": "PARTIAL",
+   "note": null,
+   "series": [
+    {
+     "name": "db.active_connections",
+     "labels": {
+      "service": "postgres-main"
+     },
+     "selector": "db.active_connections",
+     "baseline": 19,
+     "points": [
+      [
+       0,
+       97
+      ],
+      [
+       60,
+       38
+      ],
+      [
+       120,
+       22
+      ],
+      [
+       180,
+       61
+      ],
+      [
+       240,
+       95
+      ],
+      [
+       600,
+       97
+      ]
+     ]
+    },
+    {
+     "name": "db.lock_wait_sessions",
+     "labels": {
+      "service": "postgres-main"
+     },
+     "selector": "db.lock_wait_sessions",
+     "baseline": 0,
+     "points": [
+      [
+       0,
+       72
+      ],
+      [
+       60,
+       3
+      ],
+      [
+       120,
+       0
+      ],
+      [
+       180,
+       41
+      ],
+      [
+       240,
+       70
+      ],
+      [
+       600,
+       73
+      ]
+     ]
+    },
+    {
+     "name": "apm.assets_api_error_rate_percent",
+     "labels": {
+      "service": "assets-api"
+     },
+     "selector": "apm.assets_api_error_rate_percent",
+     "baseline": 0.1,
+     "points": [
+      [
+       0,
+       70.0
+      ],
+      [
+       60,
+       18.0
+      ],
+      [
+       120,
+       1.2
+      ],
+      [
+       180,
+       30.0
+      ],
+      [
+       240,
+       66.0
+      ],
+      [
+       600,
+       70.0
+      ]
+     ]
+    },
+    {
+     "name": "apm.api_gateway_latency_p95_ms",
+     "labels": {
+      "service": "api-gateway"
+     },
+     "selector": "apm.api_gateway_latency_p95_ms",
+     "baseline": 146,
+     "points": [
+      [
+       0,
+       5800
+      ],
+      [
+       60,
+       900
+      ],
+      [
+       120,
+       170
+      ],
+      [
+       180,
+       2600
+      ],
+      [
+       240,
+       5600
+      ],
+      [
+       600,
+       5900
+      ]
+     ]
+    }
+   ],
+   "alert_events": [
+    {
+     "offset_s": 60,
+     "kind": "ALERT_RESOLVED",
+     "alert_id": "alr_0611"
+    },
+    {
+     "offset_s": 60,
+     "kind": "ALERT_RESOLVED",
+     "alert_id": "alr_0612"
+    },
+    {
+     "offset_s": 120,
+     "kind": "ALERT_RESOLVED",
+     "alert_id": "alr_0613"
+    },
+    {
+     "offset_s": 120,
+     "kind": "ALERT_RESOLVED",
+     "alert_id": "alr_0614"
+    },
+    {
+     "offset_s": 180,
+     "kind": "ALERT_REFIRED",
+     "alert_id": "alr_0612"
+    },
+    {
+     "offset_s": 180,
+     "kind": "ALERT_REFIRED",
+     "alert_id": "alr_0613"
+    },
+    {
+     "offset_s": 180,
+     "kind": "ALERT_REFIRED",
+     "alert_id": "alr_0614"
+    },
+    {
+     "offset_s": 240,
+     "kind": "ALERT_REFIRED",
+     "alert_id": "alr_0611"
+    }
+   ]
+  },
+  {
+   "action": {
+    "type": "ROLLBACK_DEPLOY",
+    "params": {
+     "service": "assets-api",
+     "from_version": "4.13.0",
+     "to_version": "4.12.1"
+    }
+   },
+   "action_text": "ROLLBACK_DEPLOY assets-api 4.13.0->4.12.1",
+   "effect": "RECOVERY",
+   "note": null,
+   "series": [
+    {
+     "name": "db.active_connections",
+     "labels": {
+      "service": "postgres-main"
+     },
+     "selector": "db.active_connections",
+     "baseline": 19,
+     "points": [
+      [
+       0,
+       97
+      ],
+      [
+       60,
+       80
+      ],
+      [
+       120,
+       31
+      ],
+      [
+       180,
+       19
+      ],
+      [
+       600,
+       17
+      ]
+     ]
+    },
+    {
+     "name": "db.lock_wait_sessions",
+     "labels": {
+      "service": "postgres-main"
+     },
+     "selector": "db.lock_wait_sessions",
+     "baseline": 0,
+     "points": [
+      [
+       0,
+       72
+      ],
+      [
+       60,
+       40
+      ],
+      [
+       120,
+       2
+      ],
+      [
+       180,
+       0
+      ],
+      [
+       600,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "apm.assets_api_error_rate_percent",
+     "labels": {
+      "service": "assets-api"
+     },
+     "selector": "apm.assets_api_error_rate_percent",
+     "baseline": 0.1,
+     "points": [
+      [
+       0,
+       70.0
+      ],
+      [
+       60,
+       52.0
+      ],
+      [
+       120,
+       4.0
+      ],
+      [
+       180,
+       0.3
+      ],
+      [
+       600,
+       0.2
+      ]
+     ]
+    },
+    {
+     "name": "apm.api_gateway_latency_p95_ms",
+     "labels": {
+      "service": "api-gateway"
+     },
+     "selector": "apm.api_gateway_latency_p95_ms",
+     "baseline": 146,
+     "points": [
+      [
+       0,
+       5800
+      ],
+      [
+       60,
+       4100
+      ],
+      [
+       120,
+       420
+      ],
+      [
+       180,
+       160
+      ],
+      [
+       600,
+       150
+      ]
+     ]
+    }
+   ],
+   "alert_events": [
+    {
+     "offset_s": 60,
+     "kind": "ALERT_RESOLVED",
+     "alert_id": "alr_0611"
+    },
+    {
+     "offset_s": 120,
+     "kind": "ALERT_RESOLVED",
+     "alert_id": "alr_0612"
+    },
+    {
+     "offset_s": 120,
+     "kind": "ALERT_RESOLVED",
+     "alert_id": "alr_0613"
+    },
+    {
+     "offset_s": 120,
+     "kind": "ALERT_RESOLVED",
+     "alert_id": "alr_0614"
+    }
+   ]
+  },
+  {
+   "action": {
+    "type": "RESTART_SERVICE",
+    "params": {
+     "service": "assets-api"
+    }
+   },
+   "action_text": "RESTART_SERVICE assets-api",
+   "effect": "NO_CHANGE",
+   "note": null,
+   "series": [
+    {
+     "name": "db.active_connections",
+     "labels": {
+      "service": "postgres-main"
+     },
+     "selector": "db.active_connections",
+     "baseline": 19,
+     "points": [
+      [
+       0,
+       97
+      ],
+      [
+       60,
+       66
+      ],
+      [
+       120,
+       98
+      ],
+      [
+       600,
+       100
+      ]
+     ]
+    },
+    {
+     "name": "apm.assets_api_error_rate_percent",
+     "labels": {
+      "service": "assets-api"
+     },
+     "selector": "apm.assets_api_error_rate_percent",
+     "baseline": 0.1,
+     "points": [
+      [
+       0,
+       70.0
+      ],
+      [
+       60,
+       88.0
+      ],
+      [
+       120,
+       72.0
+      ],
+      [
+       600,
+       74.0
+      ]
+     ]
+    }
+   ],
+   "alert_events": [
+    {
+     "offset_s": 60,
+     "kind": "ALERT_RESOLVED",
+     "alert_id": "alr_0611"
+    },
+    {
+     "offset_s": 120,
+     "kind": "ALERT_REFIRED",
+     "alert_id": "alr_0611"
+    }
+   ]
+  },
+  {
+   "action": {
+    "type": "SCALE_RESOURCES",
+    "params": {
+     "service": "assets-api",
+     "replicas": 6
+    }
+   },
+   "action_text": "SCALE_RESOURCES assets-api replicas=6",
+   "effect": "WORSE",
+   "note": null,
+   "series": [
+    {
+     "name": "db.active_connections",
+     "labels": {
+      "service": "postgres-main"
+     },
+     "selector": "db.active_connections",
+     "baseline": 19,
+     "points": [
+      [
+       0,
+       97
+      ],
+      [
+       120,
+       100
+      ],
+      [
+       600,
+       100
+      ]
+     ]
+    },
+    {
+     "name": "apm.assets_api_error_rate_percent",
+     "labels": {
+      "service": "assets-api"
+     },
+     "selector": "apm.assets_api_error_rate_percent",
+     "baseline": 0.1,
+     "points": [
+      [
+       0,
+       70.0
+      ],
+      [
+       120,
+       79.0
+      ],
+      [
+       600,
+       81.0
+      ]
+     ]
+    }
+   ],
+   "alert_events": []
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+[
+ {
+  "type": "CONFIG",
+  "at": "2026-11-19T10:12:00Z",
+  "key": "rate_limit_per_minute",
+  "customer": "tenant-x",
+  "from": 6000,
+  "to": 3000,
+  "by": "dana.k"
+ },
+ {
+  "type": "CONFIG",
+  "at": "2026-11-28T01:30:12Z",
+  "key": "default_tenant_rate_limit_per_minute",
+  "customer": null,
+  "from": 3000,
+  "to": 300,
+  "by": "config-sync-bot",
+  "commit": "9f3e2a1",
+  "commit_message": "tune rate limits for free tier (FREE-412)",
+  "file": "ratelimit/defaults.yaml"
+ }
+]

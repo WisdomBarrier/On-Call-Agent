@@ -1,0 +1,8 @@
+[
+ {
+  "at": "2026-12-06T23:09:45.872Z",
+  "type": "CONFIG",
+  "service": "flagd",
+  "summary": "flagd: kafkaConsumerDead -> on"
+ }
+]

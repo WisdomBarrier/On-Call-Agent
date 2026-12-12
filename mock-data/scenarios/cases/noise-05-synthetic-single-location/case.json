@@ -1,0 +1,14 @@
+{
+ "id": "noise-05-synthetic-single-location",
+ "title": "בדיקת Synthetic נכשלת ממיקום אחד בלבד",
+ "world": "api-mock",
+ "source": "generated",
+ "role": "dev",
+ "plan_scenario": null,
+ "origin": "mock-data/sources/api/cases/noise-05-synthetic-single-location",
+ "window": {
+  "from": "2026-11-29T02:55:00Z",
+  "to": "2026-11-29T03:10:00Z"
+ },
+ "agent_view_cutoff": "2026-11-29T03:10:00Z"
+}

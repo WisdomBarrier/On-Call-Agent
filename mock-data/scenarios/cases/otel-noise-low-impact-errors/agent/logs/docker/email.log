@@ -1,0 +1,70 @@
+2026-12-06T21:29:17.265286974Z Order confirmation email sent for order 17374bb0-f1bc-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:29:44.227577855Z Order confirmation email sent for order 2754680b-f1bc-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:30:09.935116862Z Order confirmation email sent for order 36b3f6ed-f1bc-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:30:52.642874575Z Order confirmation email sent for order 4fd597bc-f1bc-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:31:03.539857034Z Order confirmation email sent for order 56809669-f1bc-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:31:06.148366509Z Order confirmation email sent for order 570e373e-f1bc-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:31:40.300116644Z Order confirmation email sent for order 6c89b75c-f1bc-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:31:42.266735815Z Order confirmation email sent for order 6db14a9b-f1bc-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:31:42.513740328Z Order confirmation email sent for order 6ddfde3d-f1bc-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:31:56.866710473Z Order confirmation email sent for order 765aa6c6-f1bc-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:32:03.089457595Z Order confirmation email sent for order 7a0ec354-f1bc-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:32:25.720266399Z Order confirmation email sent for order 879e9ec0-f1bc-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:32:32.412901060Z Order confirmation email sent for order 8ba0044d-f1bc-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:33:40.406170656Z Order confirmation email sent for order b3cfdda3-f1bc-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:33:49.477086980Z Order confirmation email sent for order b98229c8-f1bc-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:33:51.932224459Z Order confirmation email sent for order babc64d9-f1bc-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:34:06.000009154Z Order confirmation email sent for order c36751b7-f1bc-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:34:07.411009179Z Order confirmation email sent for order c438c3be-f1bc-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:35:15.035246400Z Order confirmation email sent for order ec488a52-f1bc-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:35:42.031425440Z Order confirmation email sent for order fbcf7d13-f1bc-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:36:21.787021723Z Order confirmation email sent for order 14450559-f1bd-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:36:25.027752524Z Order confirmation email sent for order 16458426-f1bd-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:36:54.288883780Z Order confirmation email sent for order 27b1ff99-f1bd-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:37:05.396016939Z Order confirmation email sent for order 2e36854a-f1bd-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:37:20.823617206Z Order confirmation email sent for order 376bba30-f1bd-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:38:24.305996770Z Order confirmation email sent for order 5d5bafac-f1bd-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:38:49.437508118Z Order confirmation email sent for order 6c56b915-f1bd-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:39:23.225075306Z Order confirmation email sent for order 80656724-f1bd-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:39:26.281284834Z Order confirmation email sent for order 824cfd56-f1bd-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:39:29.295513391Z Order confirmation email sent for order 83d1d018-f1bd-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:39:49.741691221Z Order confirmation email sent for order 8fd10d23-f1bd-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:39:52.598393673Z Order confirmation email sent for order 91ea2dc2-f1bd-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:40:24.538310105Z Order confirmation email sent for order a4e60919-f1bd-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:40:42.314476695Z Order confirmation email sent for order af978afd-f1bd-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:40:44.452289349Z Order confirmation email sent for order b0dc722e-f1bd-11f1-9ef4-1a6beac2aa02
+2026-12-06T21:29:17.266112737Z 172.19.0.24 - - [06/Dec/2026:21:29:17 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0054
+2026-12-06T21:29:44.228239434Z 172.19.0.24 - - [06/Dec/2026:21:29:44 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0041
+2026-12-06T21:30:09.935510753Z 172.19.0.24 - - [06/Dec/2026:21:30:09 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0023
+2026-12-06T21:30:52.642200446Z 172.19.0.24 - - [06/Dec/2026:21:30:52 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0240
+2026-12-06T21:31:03.540352699Z 172.19.0.24 - - [06/Dec/2026:21:31:03 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0035
+2026-12-06T21:31:06.149603736Z 172.19.0.24 - - [06/Dec/2026:21:31:06 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0139
+2026-12-06T21:31:40.300535631Z 172.19.0.24 - - [06/Dec/2026:21:31:40 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0029
+2026-12-06T21:31:42.267780264Z 172.19.0.24 - - [06/Dec/2026:21:31:42 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0050
+2026-12-06T21:31:42.515031835Z 172.19.0.24 - - [06/Dec/2026:21:31:42 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0041
+2026-12-06T21:31:56.867235180Z 172.19.0.24 - - [06/Dec/2026:21:31:56 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0044
+2026-12-06T21:32:03.089845783Z 172.19.0.24 - - [06/Dec/2026:21:32:03 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0034
+2026-12-06T21:32:25.720512224Z 172.19.0.24 - - [06/Dec/2026:21:32:25 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0027
+2026-12-06T21:32:32.413230114Z 172.19.0.24 - - [06/Dec/2026:21:32:32 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0022
+2026-12-06T21:33:40.407233484Z 172.19.0.24 - - [06/Dec/2026:21:33:40 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0087
+2026-12-06T21:33:49.477463649Z 172.19.0.24 - - [06/Dec/2026:21:33:49 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0032
+2026-12-06T21:33:51.932858193Z 172.19.0.24 - - [06/Dec/2026:21:33:51 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0040
+2026-12-06T21:34:06.000314450Z 172.19.0.24 - - [06/Dec/2026:21:34:06 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0030
+2026-12-06T21:34:07.411595805Z 172.19.0.24 - - [06/Dec/2026:21:34:07 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0030
+2026-12-06T21:35:15.035331482Z 172.19.0.24 - - [06/Dec/2026:21:35:15 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0058
+2026-12-06T21:35:42.032724387Z 172.19.0.24 - - [06/Dec/2026:21:35:42 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0077
+2026-12-06T21:36:21.787288481Z 172.19.0.24 - - [06/Dec/2026:21:36:21 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0040
+2026-12-06T21:36:25.027993107Z 172.19.0.24 - - [06/Dec/2026:21:36:25 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0024
+2026-12-06T21:36:54.289706724Z 172.19.0.24 - - [06/Dec/2026:21:36:54 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0046
+2026-12-06T21:37:05.396602335Z 172.19.0.24 - - [06/Dec/2026:21:37:05 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0022
+2026-12-06T21:37:20.825616186Z 172.19.0.24 - - [06/Dec/2026:21:37:20 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0063
+2026-12-06T21:38:24.306363897Z 172.19.0.24 - - [06/Dec/2026:21:38:24 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0025
+2026-12-06T21:38:49.437986443Z 172.19.0.24 - - [06/Dec/2026:21:38:49 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0042
+2026-12-06T21:39:23.225781228Z 172.19.0.24 - - [06/Dec/2026:21:39:23 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0049
+2026-12-06T21:39:26.281583497Z 172.19.0.24 - - [06/Dec/2026:21:39:26 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0027
+2026-12-06T21:39:29.296282298Z 172.19.0.24 - - [06/Dec/2026:21:39:29 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0046
+2026-12-06T21:39:49.742432285Z 172.19.0.24 - - [06/Dec/2026:21:39:49 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0042
+2026-12-06T21:39:52.599577567Z 172.19.0.24 - - [06/Dec/2026:21:39:52 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0145
+2026-12-06T21:40:24.539036274Z 172.19.0.24 - - [06/Dec/2026:21:40:24 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0049
+2026-12-06T21:40:42.314968945Z 172.19.0.24 - - [06/Dec/2026:21:40:42 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0028
+2026-12-06T21:40:44.453083214Z 172.19.0.24 - - [06/Dec/2026:21:40:44 +0000] "POST /send_order_confirmation HTTP/1.1" 200 - 0.0050

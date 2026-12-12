@@ -1,0 +1,62 @@
+{
+ "alerts": [
+  {
+   "id": "wh_001",
+   "received_at": "2026-11-23T02:33:40Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "orgId": 1,
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "Gateway 4xx rate high",
+       "grafana_folder": "API",
+       "service": "api-gateway",
+       "env": "prod"
+      },
+      "annotations": {
+       "summary": "High 4xx rate on api-gateway",
+       "description": "4xx rate 11.2% (threshold 5%) for 2m"
+      },
+      "startsAt": "2026-11-23T02:32:40Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "https://grafana.oncall-mock.example/alerting/grafana/gw4xx/view?orgId=1",
+      "fingerprint": "6e0597ef1a25741b",
+      "silenceURL": "https://grafana.oncall-mock.example/alerting/silence/new?alertmanager=grafana&matcher=alertname%3DGateway+4xx+rate+high",
+      "dashboardURL": "https://grafana.oncall-mock.example/d/api-overview?orgId=1",
+      "panelURL": "https://grafana.oncall-mock.example/d/api-overview?orgId=1&viewPanel=2",
+      "values": {
+       "A": 11.2,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={service=api-gateway, env=prod} value=11.2 ], [ var='C' labels={service=api-gateway, env=prod} value=1 ]"
+     }
+    ],
+    "groupLabels": {
+     "alertname": "Gateway 4xx rate high",
+     "grafana_folder": "API"
+    },
+    "commonLabels": {
+     "alertname": "Gateway 4xx rate high",
+     "grafana_folder": "API",
+     "service": "api-gateway",
+     "env": "prod"
+    },
+    "commonAnnotations": {
+     "summary": "High 4xx rate on api-gateway",
+     "description": "4xx rate 11.2% (threshold 5%) for 2m"
+    },
+    "externalURL": "https://grafana.oncall-mock.example/",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"Gateway 4xx rate high\", grafana_folder=\"API\"}",
+    "truncatedAlerts": 0,
+    "title": "[FIRING:1] Gateway 4xx rate high API",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: [ var='A' labels={service=api-gateway, env=prod} value=11.2 ], [ var='C' labels={service=api-gateway, env=prod} value=1 ]\nLabels:\n - alertname = Gateway 4xx rate high\n - grafana_folder = API\n - service = api-gateway\n - env = prod\nAnnotations:\n - summary = High 4xx rate on api-gateway\n - description = 4xx rate 11.2% (threshold 5%) for 2m"
+   }
+  }
+ ]
+}

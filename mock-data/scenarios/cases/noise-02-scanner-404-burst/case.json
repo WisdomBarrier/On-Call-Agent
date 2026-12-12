@@ -1,0 +1,14 @@
+{
+ "id": "noise-02-scanner-404-burst",
+ "title": "פרץ 404 מסורק נתיבים",
+ "world": "api-mock",
+ "source": "generated",
+ "role": "dev",
+ "plan_scenario": null,
+ "origin": "mock-data/sources/api/cases/noise-02-scanner-404-burst",
+ "window": {
+  "from": "2026-11-23T02:28:00Z",
+  "to": "2026-11-23T02:42:00Z"
+ },
+ "agent_view_cutoff": "2026-11-23T02:42:00Z"
+}

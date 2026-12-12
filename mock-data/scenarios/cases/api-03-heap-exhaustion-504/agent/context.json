@@ -1,0 +1,68 @@
+{
+ "world": "api-mock",
+ "log_sampling": {
+  "gateway-access.jsonl": "1:60",
+  "dashboard-api.jsonl": "אירועי JVM ו-Cache במלואם",
+  "k8s-events.jsonl": "במלואם"
+ },
+ "services": {
+  "dashboard-api": {
+   "version": "3.2.0",
+   "language": "java",
+   "replicas": 4,
+   "heap_max_mib": 4096,
+   "probes": {
+    "readiness": "/healthz/ready timeout 1s",
+    "liveness": "/healthz/live timeout 10s, failureThreshold 6"
+   },
+   "owner_team": "BACKEND"
+  }
+ },
+ "tenants": {
+  "tenant-x": {
+   "machines": 2310,
+   "plan": "enterprise"
+  },
+  "tenant-alpha": {
+   "machines": 1840,
+   "plan": "enterprise"
+  },
+  "tenant-bravo": {
+   "machines": 2950,
+   "plan": "enterprise"
+  },
+  "tenant-delta": {
+   "machines": 1210,
+   "plan": "business"
+  },
+  "tenant-echo": {
+   "machines": 520,
+   "plan": "business"
+  },
+  "tenant-foxtrot": {
+   "machines": 4100,
+   "plan": "enterprise"
+  }
+ },
+ "feature_flags": [
+  {
+   "flag": "dashboard_widget_cache",
+   "default": true,
+   "hot_reload": false,
+   "note": "כיבוי דורש Restart כדי לשחרר את הזיכרון שכבר תפוס"
+  }
+ ],
+ "maintenance_windows": [
+  {
+   "name": "nightly-backup",
+   "from": "01:00",
+   "to": "01:30",
+   "tz": "UTC",
+   "daily": true
+  }
+ ],
+ "runbooks_available": [
+  "JVM Heap Exhaustion",
+  "Gateway 503/504 Triage"
+ ]
+}

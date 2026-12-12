@@ -1,0 +1,124 @@
+{
+ "alerts": [
+  {
+   "id": "alr_0403",
+   "received_at": "2026-11-26T02:30:00Z",
+   "source": "cert-monitor",
+   "payload": {
+    "source": "cert-monitor",
+    "status": "firing",
+    "service": "partner-api",
+    "metric": "cert_days_left",
+    "value": 10,
+    "threshold": 14,
+    "region": "global",
+    "hosts": [
+     "partner-api.secops-demo.test"
+    ],
+    "summary": "cert_days_left on partner-api is 10 (threshold 14)",
+    "started_at": "2026-11-26T02:30:00Z",
+    "issuer": "R11",
+    "not_after": "2026-12-06T09:14:00Z"
+   }
+  },
+  {
+   "id": "alr_0401",
+   "received_at": "2026-11-26T02:41:10Z",
+   "source": "datadog",
+   "payload": {
+    "id": "alr_0401",
+    "alert_id": 88410733,
+    "alert_transition": "Triggered",
+    "title": "[Triggered] http_4xx_rate_percent above 5.0 on agent-ingest",
+    "body": "http_4xx_rate_percent on agent-ingest is 21.6 (threshold 5.0)",
+    "date": 1795660870,
+    "tags": [
+     "env:prod",
+     "service:agent-ingest",
+     "tenant:cust_orbit-energy",
+     "region:us-east-1"
+    ],
+    "evaluation_window": "3m",
+    "value": 21.6,
+    "threshold": 5.0
+   }
+  },
+  {
+   "id": "alr_0402",
+   "received_at": "2026-11-26T02:41:40Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "TenantIngest5xxHigh",
+       "severity": "critical",
+       "tenant": "cust_orbit-energy",
+       "service": "agent-ingest",
+       "region": "us-east-1"
+      },
+      "annotations": {
+       "summary": "http_5xx_rate_percent on agent-ingest is 4.8 (threshold 2.0)"
+      },
+      "startsAt": "2026-11-26T02:39:40Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "fingerprint": "alr_0402",
+      "values": {
+       "A": 4.8
+      },
+      "for": "2m"
+     }
+    ],
+    "commonLabels": {
+     "alertname": "TenantIngest5xxHigh",
+     "severity": "critical",
+     "tenant": "cust_orbit-energy",
+     "service": "agent-ingest",
+     "region": "us-east-1"
+    }
+   }
+  },
+  {
+   "id": "alr_0404",
+   "received_at": "2026-11-26T02:50:20Z",
+   "source": "prometheus",
+   "payload": {
+    "receiver": "oncall-triage",
+    "status": "firing",
+    "version": "4",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "DiskUsageHigh",
+       "mountpoint": "/var/lib/loki",
+       "service": "log-host",
+       "region": "us-east-1",
+       "instance": "log-host-2"
+      },
+      "annotations": {
+       "summary": "disk_used_percent on log-host is 83 (threshold 80)"
+      },
+      "startsAt": "2026-11-26T02:35:20Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "fingerprint": "alr_0404",
+      "values": {
+       "A": 83
+      },
+      "for": "15m"
+     }
+    ],
+    "commonLabels": {
+     "alertname": "DiskUsageHigh",
+     "mountpoint": "/var/lib/loki",
+     "service": "log-host",
+     "region": "us-east-1",
+     "instance": "log-host-2"
+    }
+   }
+  }
+ ]
+}

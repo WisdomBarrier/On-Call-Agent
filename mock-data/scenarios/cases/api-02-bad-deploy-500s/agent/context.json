@@ -1,0 +1,83 @@
+{
+ "world": "api-mock",
+ "log_sampling": {
+  "gateway-access.jsonl": "assets-api ו-dashboard-api ב-1:60, ingest-api ב-1:400",
+  "assets-api.jsonl": "רק לבקשות שנדגמו, ואירועי מערכת במלואם",
+  "dashboard-api.jsonl": "רק לבקשות שנדגמו"
+ },
+ "services": {
+  "assets-api": {
+   "version_before": "4.7.3",
+   "language": "java",
+   "owner_team": "BACKEND",
+   "replicas": 4
+  },
+  "dashboard-api": {
+   "version": "3.1.4",
+   "depends_on": [
+    "assets-api"
+   ],
+   "owner_team": "BACKEND"
+  },
+  "ingest-api": {
+   "version": "2.14.1",
+   "owner_team": "BACKEND"
+  }
+ },
+ "tenants": {
+  "tenant-x": {
+   "machines": 2310,
+   "plan": "enterprise"
+  },
+  "tenant-alpha": {
+   "machines": 1840,
+   "plan": "enterprise"
+  },
+  "tenant-bravo": {
+   "machines": 2950,
+   "plan": "enterprise"
+  },
+  "tenant-delta": {
+   "machines": 1210,
+   "plan": "business"
+  },
+  "tenant-echo": {
+   "machines": 520,
+   "plan": "business"
+  },
+  "tenant-foxtrot": {
+   "machines": 4100,
+   "plan": "enterprise"
+  }
+ },
+ "scheduled_jobs": [
+  {
+   "name": "assets-backfill-risk-v2",
+   "description": "ממלא risk_score_v2 לנכסים קיימים",
+   "scheduled_for": "2026-11-24T06:00:00Z",
+   "status": "PENDING"
+  }
+ ],
+ "feature_flags": [
+  {
+   "flag": "assets_risk_score_v2",
+   "description": "מוסיף את risk_score_v2 לתשובות של assets-api",
+   "default": true,
+   "hot_reload": true,
+   "overrides": {}
+  }
+ ],
+ "maintenance_windows": [
+  {
+   "name": "weekly-deploy-window",
+   "day": "Wednesday",
+   "from": "22:00",
+   "to": "23:00",
+   "tz": "UTC"
+  }
+ ],
+ "runbooks_available": [
+  "Bad Deploy / Error Spike After Release",
+  "Feature Flag Kill Switch"
+ ]
+}

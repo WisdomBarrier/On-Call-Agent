@@ -1,0 +1,12 @@
+{
+ "case_id": "otel-baseline-quiet",
+ "kind": "recorded",
+ "action_time": "2026-12-06T22:03:41.599Z",
+ "incident_alert_ids": [],
+ "default": {
+  "effect": "NO_CHANGE",
+  "note": "Any catalog action not listed here leaves the system as it is."
+ },
+ "no_action": null,
+ "responses": []
+}

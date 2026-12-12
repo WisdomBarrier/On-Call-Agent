@@ -1,0 +1,75 @@
+{
+ "case_id": "db-1a-reindex-noise",
+ "kind": "scripted",
+ "action_time": "2026-11-22T03:25:00Z",
+ "incident_alert_ids": [
+  "alr_0101"
+ ],
+ "default": {
+  "effect": "NO_CHANGE",
+  "note": "Any catalog action not listed here leaves the system as it is."
+ },
+ "no_action": {
+  "action": {
+   "type": "NO_ACTION",
+   "params": {}
+  },
+  "action_text": "NO_ACTION",
+  "effect": "RECOVERY",
+  "note": null,
+  "series": [
+   {
+    "name": "db.postgres_write_iops",
+    "labels": {
+     "service": "postgres-main"
+    },
+    "selector": "db.postgres_write_iops",
+    "baseline": 655,
+    "points": [
+     [
+      0,
+      3650
+     ],
+     [
+      1200,
+      3500
+     ],
+     [
+      2700,
+      780
+     ]
+    ]
+   },
+   {
+    "name": "db.active_connections",
+    "labels": {
+     "service": "postgres-main"
+    },
+    "selector": "db.active_connections",
+    "baseline": 17,
+    "points": [
+     [
+      0,
+      24
+     ],
+     [
+      1200,
+      23
+     ],
+     [
+      2700,
+      16
+     ]
+    ]
+   }
+  ],
+  "alert_events": [
+   {
+    "offset_s": 2700,
+    "kind": "ALERT_RESOLVED",
+    "alert_id": "alr_0101"
+   }
+  ]
+ },
+ "responses": []
+}

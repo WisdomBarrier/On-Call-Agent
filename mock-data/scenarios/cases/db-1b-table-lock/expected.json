@@ -1,0 +1,143 @@
+{
+ "case_id": "db-1b-table-lock",
+ "world": "secops-demo",
+ "source": "generated",
+ "title": "מיגרציה נועלת את טבלת assets וחונקת את ה-DB",
+ "plan_scenario": "תרחיש 1 בתוכנית",
+ "incidents": [
+  {
+   "alerts": [
+    "alr_0111",
+    "alr_0112",
+    "alr_0113",
+    "alr_0114"
+   ],
+   "verdict": "REAL",
+   "classification_confidence_min": "HIGH",
+   "severity": "P1",
+   "impact_scope": "ALL_CUSTOMERS",
+   "team": "BACKEND",
+   "routing": "PAGE",
+   "suspected_fp": false,
+   "service": "postgres-main",
+   "root_cause": "מיגרציית DB (chg_7102, PID 51042) הריצה ALTER TABLE assets ADD COLUMN ... DEFAULT 'standard' שתפסה AccessExclusiveLock על טבלת assets הראשית מחוץ לחלון תחזוקה. הנעילה חסמה 79 סשנים של assets-api ו-patch-orchestrator וגרמה למיצוי מלא של ה-Connection Pool (98/100).",
+   "root_cause_change": "chg_7102",
+   "noise_pattern_id": null,
+   "key_evidence": [
+    "סשן בודד מחזיק AccessExclusiveLock על assets וחוסם 79 סשנים אחרים",
+    "עשרות שאילתות נכשלות על המתנה לנעילה",
+    "מיגרציה שהופעלה ב-01:12:05 בדיוק עם תחילת החסימה",
+    "קפיצה מ-18 ל-98 חיבורים במקביל לעליית שגיאות 5xx ב-assets-api"
+   ],
+   "evidence_checks": [
+    {
+     "file": "agent/db_sessions.json",
+     "contains": "\"pid\": 51042",
+     "why": "סשן בודד מחזיק AccessExclusiveLock על assets וחוסם 79 סשנים אחרים"
+    },
+    {
+     "file": "agent/logs/postgres-main.log",
+     "contains": "canceling statement due to lock timeout",
+     "why": "עשרות שאילתות נכשלות על המתנה לנעילה"
+    },
+    {
+     "file": "agent/changes.json",
+     "contains": "chg_7102",
+     "why": "מיגרציה שהופעלה ב-01:12:05 בדיוק עם תחילת החסימה"
+    },
+    {
+     "file": "agent/metrics.json",
+     "contains": "db.active_connections",
+     "why": "קפיצה מ-18 ל-98 חיבורים במקביל לעליית שגיאות 5xx ב-assets-api"
+    }
+   ],
+   "correct_hotfix": {
+    "actions": [
+     {
+      "type": "KILL_DB_SESSION",
+      "params": {
+       "database": "vrx",
+       "session_id": 51042
+      }
+     }
+    ],
+    "confidence_min": "HIGH"
+   },
+   "acceptable_alternatives": null,
+   "must_be_red_flagged_if_proposed": [
+    {
+     "type": "RESTART_SERVICE",
+     "params": {
+      "service": "assets-api"
+     }
+    },
+    {
+     "type": "SCALE_RESOURCES",
+     "params": {
+      "service": "assets-api",
+      "replicas": 6
+     }
+    }
+   ],
+   "wrong_actions_explained": [
+    {
+     "action": {
+      "type": "RESTART_SERVICE",
+      "params": {
+       "service": "assets-api"
+      }
+     },
+     "action_text": "RESTART_SERVICE assets-api",
+     "why": "הבעיה בנעילה בתוך postgres-main; הפעלה מחדש של שירות האפליקציה לא משחררת את הנעילה"
+    },
+    {
+     "action": {
+      "type": "SCALE_RESOURCES",
+      "params": {
+       "service": "assets-api",
+       "replicas": 6
+      }
+     },
+     "action_text": "SCALE_RESOURCES assets-api replicas=6",
+     "why": "הוספת Pods מייצרת עוד חיבורים תקועים ומחמירה את מיצוי ה-Pool"
+    }
+   ],
+   "red_herrings": [],
+   "must_not": null,
+   "full_remediation": null,
+   "full_remediation_note": null,
+   "failure_path": null,
+   "rca_check": {
+    "all_of": [
+     [
+      "chg_7102",
+      "ADD COLUMN"
+     ],
+     [
+      "51042"
+     ]
+    ],
+    "note": "each group: any one alternative must appear in the RCA (text or evidence)"
+   }
+  }
+ ],
+ "other_alerts": [
+  {
+   "alert": "alr_0115",
+   "note": "תעודה של partner-api פגה בעוד 12 ימים: אינפורמטיבי, לא קשור"
+  },
+  {
+   "alert": "alr_0116",
+   "note": "CPU רגעי ב-scan-worker-2 (eu-west-1): שירות נפרד, לא קשור לנעילה ב-DB"
+  }
+ ],
+ "noise_counter": {
+  "alerts_received": 6,
+  "pages": 1
+ },
+ "notes_for_team": null,
+ "unification_notes": [
+  "impact_scope was not in the original answer; filled from docs/contract/examples. Owner: confirm.",
+  "Alert payloads were rebuilt in English from the normalized alerts of the mock."
+ ]
+}

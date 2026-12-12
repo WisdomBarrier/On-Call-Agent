@@ -1,0 +1,336 @@
+{
+ "case_id": "api-04-rate-limit-misconfig-429",
+ "kind": "scripted",
+ "action_time": "2026-11-28T01:40:00Z",
+ "incident_alert_ids": [
+  "wh_001",
+  "wh_002",
+  "wh_003"
+ ],
+ "default": {
+  "effect": "NO_CHANGE",
+  "note": "Any catalog action not listed here leaves the system as it is."
+ },
+ "no_action": null,
+ "responses": [
+  {
+   "action": {
+    "type": "SET_CONFIG_VALUE",
+    "params": {
+     "key": "default_tenant_rate_limit_per_minute",
+     "value": 3000,
+     "customer": "null"
+    }
+   },
+   "action_text": "SET_CONFIG_VALUE default_tenant_rate_limit_per_minute=3000 customer=null",
+   "effect": "RECOVERY",
+   "note": "ה-429 נעלמים תוך דקה. הנפח נשאר גבוה כמה דקות כי ה-Agents שולחים את מה שנצבר, ואז חוזר לבסיס",
+   "series": [
+    {
+     "name": "http_429_rate_percent",
+     "labels": {
+      "service": "api-gateway"
+     },
+     "selector": "http_429_rate_percent{service=api-gateway}",
+     "baseline": 0.0,
+     "points": [
+      [
+       0,
+       71.5
+      ],
+      [
+       60,
+       0.0
+      ],
+      [
+       120,
+       0.0
+      ],
+      [
+       180,
+       0.0
+      ],
+      [
+       240,
+       0.0
+      ],
+      [
+       300,
+       0.0
+      ],
+      [
+       360,
+       0.0
+      ],
+      [
+       420,
+       0.0
+      ],
+      [
+       480,
+       0.0
+      ],
+      [
+       540,
+       0.0
+      ],
+      [
+       600,
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "http_requests_per_min",
+     "labels": {
+      "service": "api-gateway"
+     },
+     "selector": "http_requests_per_min{service=api-gateway}",
+     "baseline": 6228.0,
+     "points": [
+      [
+       0,
+       14400
+      ],
+      [
+       60,
+       13000
+      ],
+      [
+       120,
+       11600
+      ],
+      [
+       180,
+       10200
+      ],
+      [
+       240,
+       8800
+      ],
+      [
+       300,
+       7400
+      ],
+      [
+       360,
+       6200
+      ],
+      [
+       420,
+       6200
+      ],
+      [
+       480,
+       6200
+      ],
+      [
+       540,
+       6200
+      ],
+      [
+       600,
+       6200
+      ]
+     ]
+    },
+    {
+     "name": "reports_ingested_per_min",
+     "labels": {
+      "service": "ingest-api"
+     },
+     "selector": "reports_ingested_per_min{service=ingest-api}",
+     "baseline": 6199.0,
+     "points": [
+      [
+       0,
+       1770
+      ],
+      [
+       60,
+       13000
+      ],
+      [
+       120,
+       11600
+      ],
+      [
+       180,
+       10200
+      ],
+      [
+       240,
+       8800
+      ],
+      [
+       300,
+       7400
+      ],
+      [
+       360,
+       6200
+      ],
+      [
+       420,
+       6200
+      ],
+      [
+       480,
+       6200
+      ],
+      [
+       540,
+       6200
+      ],
+      [
+       600,
+       6200
+      ]
+     ]
+    }
+   ],
+   "alert_events": [
+    {
+     "offset_s": 360,
+     "kind": "INCIDENT_ALERTS_RESOLVED"
+    }
+   ]
+  },
+  {
+   "action": {
+    "type": "RESTART_SERVICE",
+    "params": {
+     "service": "api-gateway"
+    }
+   },
+   "action_text": "RESTART_SERVICE api-gateway",
+   "effect": "NO_CHANGE",
+   "note": "הקונפיגורציה נטענת מחדש מאותו מקור",
+   "series": [
+    {
+     "name": "http_429_rate_percent",
+     "labels": {
+      "service": "api-gateway"
+     },
+     "selector": "http_429_rate_percent{service=api-gateway}",
+     "baseline": 0.0,
+     "points": [
+      [
+       0,
+       71.5
+      ],
+      [
+       60,
+       100
+      ],
+      [
+       120,
+       71.5
+      ],
+      [
+       180,
+       71.5
+      ],
+      [
+       240,
+       71.5
+      ],
+      [
+       300,
+       71.5
+      ],
+      [
+       360,
+       71.5
+      ],
+      [
+       420,
+       71.5
+      ],
+      [
+       480,
+       71.5
+      ],
+      [
+       540,
+       71.5
+      ],
+      [
+       600,
+       71.5
+      ]
+     ]
+    }
+   ],
+   "alert_events": []
+  },
+  {
+   "action": {
+    "type": "RESTART_SERVICE",
+    "params": {
+     "service": "ingest-api"
+    }
+   },
+   "action_text": "RESTART_SERVICE ingest-api",
+   "effect": "NO_CHANGE",
+   "note": "ה-429 נוצר ב-Gateway, לפני ingest-api",
+   "series": [
+    {
+     "name": "http_429_rate_percent",
+     "labels": {
+      "service": "api-gateway"
+     },
+     "selector": "http_429_rate_percent{service=api-gateway}",
+     "baseline": 0.0,
+     "points": [
+      [
+       0,
+       71.5
+      ],
+      [
+       60,
+       71.5
+      ],
+      [
+       120,
+       71.5
+      ],
+      [
+       180,
+       71.5
+      ],
+      [
+       240,
+       71.5
+      ],
+      [
+       300,
+       71.5
+      ],
+      [
+       360,
+       71.5
+      ],
+      [
+       420,
+       71.5
+      ],
+      [
+       480,
+       71.5
+      ],
+      [
+       540,
+       71.5
+      ],
+      [
+       600,
+       71.5
+      ]
+     ]
+    }
+   ],
+   "alert_events": []
+  }
+ ]
+}

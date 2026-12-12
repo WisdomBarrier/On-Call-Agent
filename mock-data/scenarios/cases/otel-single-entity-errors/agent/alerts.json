@@ -1,0 +1,514 @@
+{
+ "alerts": [
+  {
+   "id": "wh_001",
+   "received_at": "2026-12-06T22:14:21.754Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "EndpointErrorRateHigh",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "service_name": "frontend",
+       "severity": "warning",
+       "span_name": "GET /api/recommendations"
+      },
+      "annotations": {
+       "description": "Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).",
+       "summary": "Error rate on frontend GET /api/recommendations is 43.64%"
+      },
+      "startsAt": "2026-12-06T22:13:50Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-endpoint-error-rate/view?orgId=1",
+      "fingerprint": "c679cd377df10e2e",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-endpoint-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dfrontend&matcher=severity%3Dwarning&matcher=span_name%3DGET+%2Fapi%2Frecommendations&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-endpoint-error-rate",
+      "values": {
+       "A": 43.63636363636364,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={service_name=frontend, span_name=GET /api/recommendations} type='query' value=43.63636363636364 ], [ var='C' labels={service_name=frontend, span_name=GET /api/recommendations} type='threshold' value=1 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "EndpointErrorRateHigh",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "frontend"
+    },
+    "commonLabels": {
+     "alertname": "EndpointErrorRateHigh",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "frontend",
+     "severity": "warning",
+     "span_name": "GET /api/recommendations"
+    },
+    "commonAnnotations": {
+     "description": "Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).",
+     "summary": "Error rate on frontend GET /api/recommendations is 43.64%"
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"EndpointErrorRateHigh\", grafana_folder=\"OnCallTriage\", service_name=\"frontend\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[FIRING:1] EndpointErrorRateHigh OnCallTriage frontend (demo warning GET /api/recommendations)",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: A=43.63636363636364, C=1\nLabels:\n - alertname = EndpointErrorRateHigh\n - env = demo\n - grafana_folder = OnCallTriage\n - service_name = frontend\n - severity = warning\n - span_name = GET /api/recommendations\nAnnotations:\n - description = Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).\n - summary = Error rate on frontend GET /api/recommendations is 43.64%\nSource: http://localhost/grafana/alerting/grafana/oncall-endpoint-error-rate/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-endpoint-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dfrontend&matcher=severity%3Dwarning&matcher=span_name%3DGET+%2Fapi%2Frecommendations&orgId=1\n"
+   }
+  },
+  {
+   "id": "wh_002",
+   "received_at": "2026-12-06T22:14:23.376Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "ServiceErrorRateHigh",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "service_name": "product-catalog",
+       "severity": "critical"
+      },
+      "annotations": {
+       "description": "Server/consumer span error ratio above 5% over the last 2 minutes.",
+       "summary": "Error rate on product-catalog is 7.903%"
+      },
+      "startsAt": "2026-12-06T22:13:50Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-svc-error-rate/view?orgId=1",
+      "fingerprint": "0ce6a8eaaef94163",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-svc-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dproduct-catalog&matcher=severity%3Dcritical&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-svc-error-rate",
+      "values": {
+       "A": 7.90273556231003,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={service_name=product-catalog} type='query' value=7.90273556231003 ], [ var='C' labels={service_name=product-catalog} type='threshold' value=1 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "ServiceErrorRateHigh",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "product-catalog"
+    },
+    "commonLabels": {
+     "alertname": "ServiceErrorRateHigh",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "product-catalog",
+     "severity": "critical"
+    },
+    "commonAnnotations": {
+     "description": "Server/consumer span error ratio above 5% over the last 2 minutes.",
+     "summary": "Error rate on product-catalog is 7.903%"
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"ServiceErrorRateHigh\", grafana_folder=\"OnCallTriage\", service_name=\"product-catalog\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[FIRING:1] ServiceErrorRateHigh OnCallTriage product-catalog (demo critical)",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: A=7.90273556231003, C=1\nLabels:\n - alertname = ServiceErrorRateHigh\n - env = demo\n - grafana_folder = OnCallTriage\n - service_name = product-catalog\n - severity = critical\nAnnotations:\n - description = Server/consumer span error ratio above 5% over the last 2 minutes.\n - summary = Error rate on product-catalog is 7.903%\nSource: http://localhost/grafana/alerting/grafana/oncall-svc-error-rate/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-svc-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dproduct-catalog&matcher=severity%3Dcritical&orgId=1\n"
+   }
+  },
+  {
+   "id": "wh_003",
+   "received_at": "2026-12-06T22:14:23.387Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "ServiceErrorRateHigh",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "service_name": "frontend",
+       "severity": "critical"
+      },
+      "annotations": {
+       "description": "Server/consumer span error ratio above 5% over the last 2 minutes.",
+       "summary": "Error rate on frontend is 7.636%"
+      },
+      "startsAt": "2026-12-06T22:13:50Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-svc-error-rate/view?orgId=1",
+      "fingerprint": "aa2a738feaab0e8a",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-svc-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dfrontend&matcher=severity%3Dcritical&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-svc-error-rate",
+      "values": {
+       "A": 7.63582966226138,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={service_name=frontend} type='query' value=7.63582966226138 ], [ var='C' labels={service_name=frontend} type='threshold' value=1 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "ServiceErrorRateHigh",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "frontend"
+    },
+    "commonLabels": {
+     "alertname": "ServiceErrorRateHigh",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "frontend",
+     "severity": "critical"
+    },
+    "commonAnnotations": {
+     "description": "Server/consumer span error ratio above 5% over the last 2 minutes.",
+     "summary": "Error rate on frontend is 7.636%"
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"ServiceErrorRateHigh\", grafana_folder=\"OnCallTriage\", service_name=\"frontend\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[FIRING:1] ServiceErrorRateHigh OnCallTriage frontend (demo critical)",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: A=7.63582966226138, C=1\nLabels:\n - alertname = ServiceErrorRateHigh\n - env = demo\n - grafana_folder = OnCallTriage\n - service_name = frontend\n - severity = critical\nAnnotations:\n - description = Server/consumer span error ratio above 5% over the last 2 minutes.\n - summary = Error rate on frontend is 7.636%\nSource: http://localhost/grafana/alerting/grafana/oncall-svc-error-rate/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-svc-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dfrontend&matcher=severity%3Dcritical&orgId=1\n"
+   }
+  },
+  {
+   "id": "wh_004",
+   "received_at": "2026-12-06T22:15:21.724Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "EndpointErrorRateHigh",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "service_name": "frontend",
+       "severity": "warning",
+       "span_name": "GET /api/products/[productId]/index"
+      },
+      "annotations": {
+       "description": "Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).",
+       "summary": "Error rate on frontend GET /api/products/[productId]/index is 11.54%"
+      },
+      "startsAt": "2026-12-06T22:14:50Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-endpoint-error-rate/view?orgId=1",
+      "fingerprint": "a6c87646cdf94778",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-endpoint-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dfrontend&matcher=severity%3Dwarning&matcher=span_name%3DGET+%2Fapi%2Fproducts%2F%5BproductId%5D%2Findex&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-endpoint-error-rate",
+      "values": {
+       "A": 11.538461538461538,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={service_name=frontend, span_name=GET /api/products/[productId]/index} type='query' value=11.538461538461538 ], [ var='C' labels={service_name=frontend, span_name=GET /api/products/[productId]/index} type='threshold' value=1 ]",
+      "orgId": 1
+     },
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "EndpointErrorRateHigh",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "service_name": "frontend",
+       "severity": "warning",
+       "span_name": "GET /api/recommendations"
+      },
+      "annotations": {
+       "description": "Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).",
+       "summary": "Error rate on frontend GET /api/recommendations is 48.21%"
+      },
+      "startsAt": "2026-12-06T22:13:50Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-endpoint-error-rate/view?orgId=1",
+      "fingerprint": "c679cd377df10e2e",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-endpoint-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dfrontend&matcher=severity%3Dwarning&matcher=span_name%3DGET+%2Fapi%2Frecommendations&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-endpoint-error-rate",
+      "values": {
+       "A": 48.21428571428572,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={service_name=frontend, span_name=GET /api/recommendations} type='query' value=48.21428571428572 ], [ var='C' labels={service_name=frontend, span_name=GET /api/recommendations} type='threshold' value=1 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "EndpointErrorRateHigh",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "frontend"
+    },
+    "commonLabels": {
+     "alertname": "EndpointErrorRateHigh",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "frontend",
+     "severity": "warning"
+    },
+    "commonAnnotations": {
+     "description": "Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s)."
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"EndpointErrorRateHigh\", grafana_folder=\"OnCallTriage\", service_name=\"frontend\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[FIRING:2] EndpointErrorRateHigh OnCallTriage frontend (demo warning)",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: A=11.538461538461538, C=1\nLabels:\n - alertname = EndpointErrorRateHigh\n - env = demo\n - grafana_folder = OnCallTriage\n - service_name = frontend\n - severity = warning\n - span_name = GET /api/products/[productId]/index\nAnnotations:\n - description = Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).\n - summary = Error rate on frontend GET /api/products/[productId]/index is 11.54%\nSource: http://localhost/grafana/alerting/grafana/oncall-endpoint-error-rate/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-endpoint-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dfrontend&matcher=severity%3Dwarning&matcher=span_name%3DGET+%2Fapi%2Fproducts%2F%5BproductId%5D%2Findex&orgId=1\n\nValue: A=48.21428571428572, C=1\nLabels:\n - alertname = EndpointErrorRateHigh\n - env = demo\n - grafana_folder = OnCallTriage\n - service_name = frontend\n - severity = warning\n - span_name = GET /api/recommendations\nAnnotations:\n - description = Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).\n - summary = Error rate on frontend GET /api/recommendations is 48.21%\nSource: http://localhost/grafana/alerting/grafana/oncall-endpoint-error-rate/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-endpoint-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dfrontend&matcher=severity%3Dwarning&matcher=span_name%3DGET+%2Fapi%2Frecommendations&orgId=1\n"
+   }
+  },
+  {
+   "id": "wh_005",
+   "received_at": "2026-12-06T22:15:21.750Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "EndpointErrorRateHigh",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "service_name": "product-catalog",
+       "severity": "warning",
+       "span_name": "oteldemo.ProductCatalogService/GetProduct"
+      },
+      "annotations": {
+       "description": "Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).",
+       "summary": "Error rate on product-catalog oteldemo.ProductCatalogService/GetProduct is 11.68%"
+      },
+      "startsAt": "2026-12-06T22:14:50Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-endpoint-error-rate/view?orgId=1",
+      "fingerprint": "e9c9be6937c1fe65",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-endpoint-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dproduct-catalog&matcher=severity%3Dwarning&matcher=span_name%3Doteldemo.ProductCatalogService%2FGetProduct&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-endpoint-error-rate",
+      "values": {
+       "A": 11.678832116788321,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={service_name=product-catalog, span_name=oteldemo.ProductCatalogService/GetProduct} type='query' value=11.678832116788321 ], [ var='C' labels={service_name=product-catalog, span_name=oteldemo.ProductCatalogService/GetProduct} type='threshold' value=1 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "EndpointErrorRateHigh",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "product-catalog"
+    },
+    "commonLabels": {
+     "alertname": "EndpointErrorRateHigh",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "product-catalog",
+     "severity": "warning",
+     "span_name": "oteldemo.ProductCatalogService/GetProduct"
+    },
+    "commonAnnotations": {
+     "description": "Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).",
+     "summary": "Error rate on product-catalog oteldemo.ProductCatalogService/GetProduct is 11.68%"
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"EndpointErrorRateHigh\", grafana_folder=\"OnCallTriage\", service_name=\"product-catalog\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[FIRING:1] EndpointErrorRateHigh OnCallTriage product-catalog (demo warning oteldemo.ProductCatalogService/GetProduct)",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: A=11.678832116788321, C=1\nLabels:\n - alertname = EndpointErrorRateHigh\n - env = demo\n - grafana_folder = OnCallTriage\n - service_name = product-catalog\n - severity = warning\n - span_name = oteldemo.ProductCatalogService/GetProduct\nAnnotations:\n - description = Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).\n - summary = Error rate on product-catalog oteldemo.ProductCatalogService/GetProduct is 11.68%\nSource: http://localhost/grafana/alerting/grafana/oncall-endpoint-error-rate/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-endpoint-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dproduct-catalog&matcher=severity%3Dwarning&matcher=span_name%3Doteldemo.ProductCatalogService%2FGetProduct&orgId=1\n"
+   }
+  },
+  {
+   "id": "wh_006",
+   "received_at": "2026-12-06T22:17:21.703Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "resolved",
+      "labels": {
+       "alertname": "EndpointErrorRateHigh",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "service_name": "frontend",
+       "severity": "warning",
+       "span_name": "GET /api/products/[productId]/index"
+      },
+      "annotations": {
+       "description": "Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).",
+       "summary": "Error rate on frontend GET /api/products/[productId]/index is 4.167%"
+      },
+      "startsAt": "2026-12-06T22:14:50Z",
+      "endsAt": "2026-12-06T22:16:50Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-endpoint-error-rate/view?orgId=1",
+      "fingerprint": "a6c87646cdf94778",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-endpoint-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dfrontend&matcher=severity%3Dwarning&matcher=span_name%3DGET+%2Fapi%2Fproducts%2F%5BproductId%5D%2Findex&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-endpoint-error-rate",
+      "values": {
+       "A": 4.166666666666667,
+       "C": 0
+      },
+      "valueString": "[ var='A' labels={service_name=frontend, span_name=GET /api/products/[productId]/index} type='query' value=4.166666666666667 ], [ var='C' labels={service_name=frontend, span_name=GET /api/products/[productId]/index} type='threshold' value=0 ]",
+      "orgId": 1
+     },
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "EndpointErrorRateHigh",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "service_name": "frontend",
+       "severity": "warning",
+       "span_name": "GET /api/recommendations"
+      },
+      "annotations": {
+       "description": "Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).",
+       "summary": "Error rate on frontend GET /api/recommendations is 30.19%"
+      },
+      "startsAt": "2026-12-06T22:13:50Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-endpoint-error-rate/view?orgId=1",
+      "fingerprint": "c679cd377df10e2e",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-endpoint-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dfrontend&matcher=severity%3Dwarning&matcher=span_name%3DGET+%2Fapi%2Frecommendations&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-endpoint-error-rate",
+      "values": {
+       "A": 30.18867924528302,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={service_name=frontend, span_name=GET /api/recommendations} type='query' value=30.18867924528302 ], [ var='C' labels={service_name=frontend, span_name=GET /api/recommendations} type='threshold' value=1 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "EndpointErrorRateHigh",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "frontend"
+    },
+    "commonLabels": {
+     "alertname": "EndpointErrorRateHigh",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "frontend",
+     "severity": "warning"
+    },
+    "commonAnnotations": {
+     "description": "Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s)."
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"EndpointErrorRateHigh\", grafana_folder=\"OnCallTriage\", service_name=\"frontend\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[FIRING:1, RESOLVED:1] EndpointErrorRateHigh OnCallTriage frontend (demo warning)",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: A=30.18867924528302, C=1\nLabels:\n - alertname = EndpointErrorRateHigh\n - env = demo\n - grafana_folder = OnCallTriage\n - service_name = frontend\n - severity = warning\n - span_name = GET /api/recommendations\nAnnotations:\n - description = Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).\n - summary = Error rate on frontend GET /api/recommendations is 30.19%\nSource: http://localhost/grafana/alerting/grafana/oncall-endpoint-error-rate/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-endpoint-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dfrontend&matcher=severity%3Dwarning&matcher=span_name%3DGET+%2Fapi%2Frecommendations&orgId=1\n\n\n**Resolved**\n\nValue: A=4.166666666666667, C=0\nLabels:\n - alertname = EndpointErrorRateHigh\n - env = demo\n - grafana_folder = OnCallTriage\n - service_name = frontend\n - severity = warning\n - span_name = GET /api/products/[productId]/index\nAnnotations:\n - description = Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).\n - summary = Error rate on frontend GET /api/products/[productId]/index is 4.167%\nSource: http://localhost/grafana/alerting/grafana/oncall-endpoint-error-rate/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-endpoint-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dfrontend&matcher=severity%3Dwarning&matcher=span_name%3DGET+%2Fapi%2Fproducts%2F%5BproductId%5D%2Findex&orgId=1\n"
+   }
+  },
+  {
+   "id": "wh_007",
+   "received_at": "2026-12-06T22:17:23.354Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "resolved",
+    "alerts": [
+     {
+      "status": "resolved",
+      "labels": {
+       "alertname": "ServiceErrorRateHigh",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "service_name": "frontend",
+       "severity": "critical"
+      },
+      "annotations": {
+       "description": "Server/consumer span error ratio above 5% over the last 2 minutes.",
+       "summary": "Error rate on frontend is 4.906%"
+      },
+      "startsAt": "2026-12-06T22:13:50Z",
+      "endsAt": "2026-12-06T22:16:50Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-svc-error-rate/view?orgId=1",
+      "fingerprint": "aa2a738feaab0e8a",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-svc-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dfrontend&matcher=severity%3Dcritical&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-svc-error-rate",
+      "values": {
+       "A": 4.906204906204906,
+       "C": 0
+      },
+      "valueString": "[ var='A' labels={service_name=frontend} type='query' value=4.906204906204906 ], [ var='C' labels={service_name=frontend} type='threshold' value=0 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "ServiceErrorRateHigh",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "frontend"
+    },
+    "commonLabels": {
+     "alertname": "ServiceErrorRateHigh",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "frontend",
+     "severity": "critical"
+    },
+    "commonAnnotations": {
+     "description": "Server/consumer span error ratio above 5% over the last 2 minutes.",
+     "summary": "Error rate on frontend is 4.906%"
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"ServiceErrorRateHigh\", grafana_folder=\"OnCallTriage\", service_name=\"frontend\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[RESOLVED] ServiceErrorRateHigh OnCallTriage frontend (demo critical)",
+    "state": "ok",
+    "message": "**Resolved**\n\nValue: A=4.906204906204906, C=0\nLabels:\n - alertname = ServiceErrorRateHigh\n - env = demo\n - grafana_folder = OnCallTriage\n - service_name = frontend\n - severity = critical\nAnnotations:\n - description = Server/consumer span error ratio above 5% over the last 2 minutes.\n - summary = Error rate on frontend is 4.906%\nSource: http://localhost/grafana/alerting/grafana/oncall-svc-error-rate/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-svc-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dfrontend&matcher=severity%3Dcritical&orgId=1\n"
+   }
+  }
+ ]
+}

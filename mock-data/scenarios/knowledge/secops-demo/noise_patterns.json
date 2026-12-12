@@ -1,0 +1,23 @@
+[
+  {
+    "id": "noise_latency_spike_during_backup",
+    "match": {
+      "metric": "latency_p95_ms",
+      "service": "api-gateway",
+      "inside_window": "nightly-backup",
+      "max_duration_minutes": 5,
+      "error_rate_must_stay_below_percent": 1.0,
+      "no_other_alerts_from_other_services": true
+    },
+    "added_after": "INC-2026-1030",
+    "added_by": "oncall review 2026-10-31"
+  },
+  {
+    "id": "noise_cert_expiry_over_7_days",
+    "match": {
+      "metric": "cert_days_left",
+      "min_value": 8
+    },
+    "note": "ticket only, never page"
+  }
+]

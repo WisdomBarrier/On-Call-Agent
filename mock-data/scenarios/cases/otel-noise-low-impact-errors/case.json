@@ -1,0 +1,14 @@
+{
+ "id": "otel-noise-low-impact-errors",
+ "title": "שגיאות ברכיב משני (פרסומות) בלי השפעה על הליבה",
+ "world": "otel-demo",
+ "source": "recorded",
+ "role": "test",
+ "plan_scenario": null,
+ "origin": "mock-data/sources/otel/cases/noise-low-impact-errors",
+ "window": {
+  "from": "2026-12-06T21:29:01.967Z",
+  "to": "2026-12-06T21:41:01.972Z"
+ },
+ "agent_view_cutoff": "2026-12-06T21:41:01.972Z"
+}

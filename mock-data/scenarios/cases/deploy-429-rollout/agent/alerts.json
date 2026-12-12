@@ -1,0 +1,123 @@
+{
+ "alerts": [
+  {
+   "id": "alr_0703",
+   "received_at": "2026-11-28T03:10:00Z",
+   "source": "cert-monitor",
+   "payload": {
+    "source": "cert-monitor",
+    "status": "firing",
+    "service": "partner-api",
+    "metric": "cert_days_left",
+    "value": 8,
+    "threshold": 14,
+    "region": "global",
+    "hosts": [
+     "partner-api.secops-demo.test"
+    ],
+    "summary": "cert_days_left on partner-api is 8 (threshold 14)",
+    "started_at": "2026-11-28T03:10:00Z",
+    "issuer": "R11",
+    "not_after": "2026-12-06T09:14:00Z"
+   }
+  },
+  {
+   "id": "alr_0704",
+   "received_at": "2026-11-28T03:22:00Z",
+   "source": "prometheus",
+   "payload": {
+    "receiver": "oncall-triage",
+    "status": "firing",
+    "version": "4",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "HostCPUHigh",
+       "instance": "scan-worker-2:9100",
+       "service": "scan-worker",
+       "region": "eu-west-1"
+      },
+      "annotations": {
+       "summary": "cpu_percent on scan-worker is 91 (threshold 90)"
+      },
+      "startsAt": "2026-11-28T03:17:00Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "fingerprint": "alr_0704",
+      "values": {
+       "A": 91
+      },
+      "for": "5m"
+     }
+    ],
+    "commonLabels": {
+     "alertname": "HostCPUHigh",
+     "instance": "scan-worker-2:9100",
+     "service": "scan-worker",
+     "region": "eu-west-1"
+    }
+   }
+  },
+  {
+   "id": "alr_0701",
+   "received_at": "2026-11-28T03:28:40Z",
+   "source": "datadog",
+   "payload": {
+    "id": "alr_0701",
+    "alert_id": 88410902,
+    "alert_transition": "Triggered",
+    "title": "[Triggered] http_429_rate_percent above 10.0 on api-gateway",
+    "body": "http_429_rate_percent on api-gateway is 86.1 (threshold 10.0)",
+    "date": 1795836520,
+    "tags": [
+     "env:prod",
+     "service:api-gateway",
+     "tenant:cust_tel-retail",
+     "region:us-east-1"
+    ],
+    "evaluation_window": "3m",
+    "value": 86.1,
+    "threshold": 10.0
+   }
+  },
+  {
+   "id": "alr_0702",
+   "received_at": "2026-11-28T03:31:00Z",
+   "source": "prometheus",
+   "payload": {
+    "receiver": "oncall-triage",
+    "status": "firing",
+    "version": "4",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "IngestBacklogHigh",
+       "severity": "warning",
+       "tenant": "cust_tel-retail",
+       "service": "agent-ingest",
+       "region": "us-east-1"
+      },
+      "annotations": {
+       "summary": "backlog_reports on agent-ingest is 17350 (threshold 10000)"
+      },
+      "startsAt": "2026-11-28T03:26:00Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "fingerprint": "alr_0702",
+      "values": {
+       "A": 17350
+      },
+      "for": "5m"
+     }
+    ],
+    "commonLabels": {
+     "alertname": "IngestBacklogHigh",
+     "severity": "warning",
+     "tenant": "cust_tel-retail",
+     "service": "agent-ingest",
+     "region": "us-east-1"
+    }
+   }
+  }
+ ]
+}

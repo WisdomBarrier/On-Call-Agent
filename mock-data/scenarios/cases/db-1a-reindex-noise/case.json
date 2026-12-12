@@ -1,0 +1,15 @@
+{
+ "id": "db-1a-reindex-noise",
+ "title": "קפיצת IOPS ב-DB בזמן Reindex מתוזמן (רעש)",
+ "world": "secops-demo",
+ "source": "generated",
+ "role": "dev",
+ "plan_scenario": null,
+ "origin": "mock-data/sources/db/1a-reindex-noise",
+ "window": {
+  "from": "2026-11-22T02:15:00Z",
+  "to": "2026-11-22T03:25:00Z"
+ },
+ "status": "converted",
+ "agent_view_cutoff": "2026-11-22T03:25:00Z"
+}

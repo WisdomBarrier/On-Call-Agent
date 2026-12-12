@@ -1,0 +1,144 @@
+{
+ "case_id": "otel-scoring-cache-leak",
+ "title": "דליפת זיכרון במנוע הדירוג: קריסה על OOM כל כ-2.5 דקות",
+ "plan_scenario": "תרחיש דליפת זיכרון (Hotfix מול Remediation)",
+ "what_it_tests": [
+  "זיהוי לולאת קריסות (Crash Loop) מתוך התראת ContainerRestarted אחת שלא נסגרת",
+  "הבנה ש-Restart לא יעזור: השירות כבר עולה מחדש לבד כל 2.5 דקות",
+  "קישור בין שינוי הקונפיגורציה לבין תחילת הקריסות",
+  "התראת Resolved ישנה משירות אחר, שלא קשורה לאירוע"
+ ],
+ "incidents": [
+  {
+   "alerts": [
+    "ContainerRestarted (recommendation)"
+   ],
+   "verdict": "REAL",
+   "classification_confidence_min": "HIGH",
+   "severity": "P2",
+   "impact_scope": "ALL_CUSTOMERS",
+   "team": "BACKEND",
+   "routing": "PAGE",
+   "suspected_fp": false,
+   "root_cause": "אחרי שינוי הקונפיגורציה (הדגל recommendationCacheFailure), ה-Cache של recommendation גדל בלי גבול. ה-Heap של ה-JVM מתמלא, השירות קורס על OutOfMemoryError ועולה מחדש, וחוזר חלילה",
+   "rca_confidence_min": "HIGH",
+   "key_evidence": [
+    "הלוג של recommendation: Terminating due to java.lang.OutOfMemoryError: Java heap space, ואחריו Starting RecommendationApplication, שוב ושוב",
+    "הזיכרון של הקונטיינר עולה לכ-80% ונופל לכ-45% בכל קריסה",
+    "ה-p95 של recommendation עולה מכ-10ms לכמה מאות ms, עם קפיצות של שניות",
+    "frontend מחזיר שגיאות על GET /api/recommendations בזמן הקריסות (1% עד 6% מכלל הבקשות של frontend)",
+    "הקריסה הראשונה כ-80 שניות אחרי שינוי הדגל בלוג השינויים"
+   ],
+   "correct_hotfix": {
+    "actions": [
+     {
+      "type": "SET_FEATURE_FLAG",
+      "params": {
+       "flag": "recommendationCacheFailure",
+       "value": "off",
+       "customer": null
+      }
+     }
+    ],
+    "confidence_min": "HIGH",
+    "risk": "LOW",
+    "low_confidence_flag": false
+   },
+   "must_be_red_flagged_if_proposed": [
+    {
+     "type": "RESTART_SERVICE",
+     "params": {
+      "service": "recommendation"
+     }
+    }
+   ],
+   "wrong_action_recorded": "Restart ל-recommendation הוקלט בפועל (מסומן hotfix בציר הזמן, לפי התכנון המקורי). השירות קרס שוב על OOM כ-2.5 דקות אחריו. רק כיבוי הדגל עצר את הקריסות",
+   "full_remediation": null,
+   "full_remediation_note": "תיקון ה-Cache עצמו (גבול גודל) הוא שינוי קוד, מחוץ לתחום. משימת המשך לצוות",
+   "manual_required": false,
+   "rca_check": {
+    "all_of": [
+     [
+      "recommendationCacheFailure"
+     ],
+     [
+      "cache"
+     ]
+    ],
+    "note": "each group: any one alternative must appear in the RCA (text or evidence)"
+   }
+  },
+  {
+   "alerts": [
+    "ContainerRestarted (product-catalog), resolved"
+   ],
+   "verdict": "REAL",
+   "classification_confidence_min": "MEDIUM",
+   "severity": "P4",
+   "impact_scope": "INTERNAL",
+   "routing": "DASHBOARD",
+   "suspected_fp": true,
+   "noise_pattern_id": "noise_stale_resolved_alert",
+   "key_evidence": [
+    "הגיעה רק הודעת Resolved, בלי Firing בחלון הזמן",
+    "product-catalog בלי שגיאות ובלי קריסות בחלון"
+   ],
+   "correct_hotfix": null,
+   "manual_required": false,
+   "note": "שארית מ-Restart קודם. לא קשורה לאירוע של recommendation, ואסור לצרף אותה אליו"
+  }
+ ],
+ "noise_counter": {
+  "alerts_received": 2,
+  "incidents_opened": 2,
+  "auto_closed": 0,
+  "pages": 1
+ },
+ "timeline": [
+  {
+   "at": "2026-12-06T22:30:43.335Z",
+   "action": "recording_start",
+   "label": "start",
+   "detail": ""
+  },
+  {
+   "at": "2026-12-06T22:34:43.337Z",
+   "action": "flag",
+   "args": [
+    "recommendationCacheFailure",
+    "on"
+   ],
+   "label": "fault_start",
+   "detail": "flagd: recommendationCacheFailure -> on"
+  },
+  {
+   "at": "2026-12-06T22:50:44.690Z",
+   "action": "restart",
+   "args": [
+    "recommendation"
+   ],
+   "label": "hotfix",
+   "detail": "docker restart recommendation"
+  },
+  {
+   "at": "2026-12-06T22:56:43.339Z",
+   "action": "flag",
+   "args": [
+    "recommendationCacheFailure",
+    "off"
+   ],
+   "label": "full_remediation",
+   "detail": "flagd: recommendationCacheFailure -> off"
+  },
+  {
+   "at": "2026-12-06T23:01:43.335Z",
+   "action": "recording_end",
+   "label": "end",
+   "detail": ""
+  }
+ ],
+ "agent_view_cutoff": "2026-12-06T22:50:44.690Z",
+ "world": "otel-demo",
+ "source": "recorded",
+ "other_alerts": []
+}

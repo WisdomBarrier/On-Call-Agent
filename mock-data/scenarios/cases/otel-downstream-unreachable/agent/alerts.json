@@ -1,0 +1,347 @@
+{
+ "alerts": [
+  {
+   "id": "wh_001",
+   "received_at": "2026-12-06T20:24:20.232Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "OpenTelemetryCollectorExporterDroppedMetrics",
+       "exporter": "otlp_http/prometheus",
+       "grafana_folder": "OpenTelemetryCollector",
+       "host_name": "docker-desktop",
+       "instance": "c83cd269-4cbd-4be1-90a9-3791e41f334c",
+       "job": "otelcol-contrib",
+       "server_address": "prometheus",
+       "server_port": "9090",
+       "service_instance_id": "c83cd269-4cbd-4be1-90a9-3791e41f334c",
+       "service_name": "otelcol-contrib",
+       "service_version": "0.166.0",
+       "severity": "critical",
+       "url_path": "/api/v1/otlp/v1/metrics"
+      },
+      "annotations": {
+       "description": "The otlp_http/prometheus exporter is dropping metrics at a rate of 1.245 per second ",
+       "runbook_url": "https://opentelemetry.io/docs/collector/internal-telemetry/#receive-failures"
+      },
+      "startsAt": "2026-12-06T20:23:50Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/59bb77a7-bac6-5068-9c89-0f04e58a9f37/view?orgId=1",
+      "fingerprint": "00b6eafde0fcd352",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3D59bb77a7-bac6-5068-9c89-0f04e58a9f37&matcher=exporter%3Dotlp_http%2Fprometheus&matcher=host_name%3Ddocker-desktop&matcher=instance%3Dc83cd269-4cbd-4be1-90a9-3791e41f334c&matcher=job%3Dotelcol-contrib&matcher=server_address%3Dprometheus&matcher=server_port%3D9090&matcher=service_instance_id%3Dc83cd269-4cbd-4be1-90a9-3791e41f334c&matcher=service_name%3Dotelcol-contrib&matcher=service_version%3D0.166.0&matcher=severity%3Dcritical&matcher=url_path%3D%2Fapi%2Fv1%2Fotlp%2Fv1%2Fmetrics&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "59bb77a7-bac6-5068-9c89-0f04e58a9f37",
+      "values": {
+       "A": 1.2445204984749068,
+       "B": 1.2445204984749068,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={exporter=otlp_http/prometheus, host_name=docker-desktop, instance=c83cd269-4cbd-4be1-90a9-3791e41f334c, job=otelcol-contrib, server_address=prometheus, server_port=9090, service_instance_id=c83cd269-4cbd-4be1-90a9-3791e41f334c, service_name=otelcol-contrib, service_version=0.166.0, url_path=/api/v1/otlp/v1/metrics} type='query' value=1.2445204984749068 ], [ var='B' labels={exporter=otlp_http/prometheus, host_name=docker-desktop, instance=c83cd269-4cbd-4be1-90a9-3791e41f334c, job=otelcol-contrib, server_address=prometheus, server_port=9090, service_instance_id=c83cd269-4cbd-4be1-90a9-3791e41f334c, service_name=otelcol-contrib, service_version=0.166.0, url_path=/api/v1/otlp/v1/metrics} type='reduce' value=1.2445204984749068 ], [ var='C' labels={exporter=otlp_http/prometheus, host_name=docker-desktop, instance=c83cd269-4cbd-4be1-90a9-3791e41f334c, job=otelcol-contrib, server_address=prometheus, server_port=9090, service_instance_id=c83cd269-4cbd-4be1-90a9-3791e41f334c, service_name=otelcol-contrib, service_version=0.166.0, url_path=/api/v1/otlp/v1/metrics} type='threshold' value=1 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "OpenTelemetryCollectorExporterDroppedMetrics",
+     "grafana_folder": "OpenTelemetryCollector",
+     "service_name": "otelcol-contrib"
+    },
+    "commonLabels": {
+     "alertname": "OpenTelemetryCollectorExporterDroppedMetrics",
+     "exporter": "otlp_http/prometheus",
+     "grafana_folder": "OpenTelemetryCollector",
+     "host_name": "docker-desktop",
+     "instance": "c83cd269-4cbd-4be1-90a9-3791e41f334c",
+     "job": "otelcol-contrib",
+     "server_address": "prometheus",
+     "server_port": "9090",
+     "service_instance_id": "c83cd269-4cbd-4be1-90a9-3791e41f334c",
+     "service_name": "otelcol-contrib",
+     "service_version": "0.166.0",
+     "severity": "critical",
+     "url_path": "/api/v1/otlp/v1/metrics"
+    },
+    "commonAnnotations": {
+     "description": "The otlp_http/prometheus exporter is dropping metrics at a rate of 1.245 per second ",
+     "runbook_url": "https://opentelemetry.io/docs/collector/internal-telemetry/#receive-failures"
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"OpenTelemetryCollectorExporterDroppedMetrics\", grafana_folder=\"OpenTelemetryCollector\", service_name=\"otelcol-contrib\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[FIRING:1] OpenTelemetryCollectorExporterDroppedMetrics OpenTelemetryCollector otelcol-contrib (otlp_http/prometheus docker-desktop c83cd269-4cbd-4be1-90a9-3791e41f334c otelcol-contrib prometheus 9090 c83cd269-4cbd-4be1-90a9-3791e41f334c 0.166.0 critical /api/v1/otlp/v1/metrics)",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: A=1.2445204984749068, B=1.2445204984749068, C=1\nLabels:\n - alertname = OpenTelemetryCollectorExporterDroppedMetrics\n - exporter = otlp_http/prometheus\n - grafana_folder = OpenTelemetryCollector\n - host_name = docker-desktop\n - instance = c83cd269-4cbd-4be1-90a9-3791e41f334c\n - job = otelcol-contrib\n - server_address = prometheus\n - server_port = 9090\n - service_instance_id = c83cd269-4cbd-4be1-90a9-3791e41f334c\n - service_name = otelcol-contrib\n - service_version = 0.166.0\n - severity = critical\n - url_path = /api/v1/otlp/v1/metrics\nAnnotations:\n - description = The otlp_http/prometheus exporter is dropping metrics at a rate of 1.245 per second \n - runbook_url = https://opentelemetry.io/docs/collector/internal-telemetry/#receive-failures\nSource: http://localhost/grafana/alerting/grafana/59bb77a7-bac6-5068-9c89-0f04e58a9f37/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3D59bb77a7-bac6-5068-9c89-0f04e58a9f37&matcher=exporter%3Dotlp_http%2Fprometheus&matcher=host_name%3Ddocker-desktop&matcher=instance%3Dc83cd269-4cbd-4be1-90a9-3791e41f334c&matcher=job%3Dotelcol-contrib&matcher=server_address%3Dprometheus&matcher=server_port%3D9090&matcher=service_instance_id%3Dc83cd269-4cbd-4be1-90a9-3791e41f334c&matcher=service_name%3Dotelcol-contrib&matcher=service_version%3D0.166.0&matcher=severity%3Dcritical&matcher=url_path%3D%2Fapi%2Fv1%2Fotlp%2Fv1%2Fmetrics&orgId=1\n"
+   }
+  },
+  {
+   "id": "wh_002",
+   "received_at": "2026-12-06T20:28:51.234Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "EndpointErrorRateHigh",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "service_name": "frontend",
+       "severity": "warning",
+       "span_name": "POST /api/checkout"
+      },
+      "annotations": {
+       "description": "Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).",
+       "summary": "Error rate on frontend POST /api/checkout is 100%"
+      },
+      "startsAt": "2026-12-06T20:28:20Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-endpoint-error-rate/view?orgId=1",
+      "fingerprint": "55b2d4642184c770",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-endpoint-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dfrontend&matcher=severity%3Dwarning&matcher=span_name%3DPOST+%2Fapi%2Fcheckout&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-endpoint-error-rate",
+      "values": {
+       "A": 100,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={service_name=frontend, span_name=POST /api/checkout} type='query' value=100 ], [ var='C' labels={service_name=frontend, span_name=POST /api/checkout} type='threshold' value=1 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "EndpointErrorRateHigh",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "frontend"
+    },
+    "commonLabels": {
+     "alertname": "EndpointErrorRateHigh",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "frontend",
+     "severity": "warning",
+     "span_name": "POST /api/checkout"
+    },
+    "commonAnnotations": {
+     "description": "Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).",
+     "summary": "Error rate on frontend POST /api/checkout is 100%"
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"EndpointErrorRateHigh\", grafana_folder=\"OnCallTriage\", service_name=\"frontend\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[FIRING:1] EndpointErrorRateHigh OnCallTriage frontend (demo warning POST /api/checkout)",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: A=100, C=1\nLabels:\n - alertname = EndpointErrorRateHigh\n - env = demo\n - grafana_folder = OnCallTriage\n - service_name = frontend\n - severity = warning\n - span_name = POST /api/checkout\nAnnotations:\n - description = Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).\n - summary = Error rate on frontend POST /api/checkout is 100%\nSource: http://localhost/grafana/alerting/grafana/oncall-endpoint-error-rate/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-endpoint-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dfrontend&matcher=severity%3Dwarning&matcher=span_name%3DPOST+%2Fapi%2Fcheckout&orgId=1\n"
+   }
+  },
+  {
+   "id": "wh_003",
+   "received_at": "2026-12-06T20:28:53.011Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "ServiceErrorRateHigh",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "service_name": "checkout",
+       "severity": "critical"
+      },
+      "annotations": {
+       "description": "Server/consumer span error ratio above 5% over the last 2 minutes.",
+       "summary": "Error rate on checkout is 31.25%"
+      },
+      "startsAt": "2026-12-06T20:28:20Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-svc-error-rate/view?orgId=1",
+      "fingerprint": "5387217b407305ca",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-svc-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dcheckout&matcher=severity%3Dcritical&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-svc-error-rate",
+      "values": {
+       "A": 31.25,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={service_name=checkout} type='query' value=31.25 ], [ var='C' labels={service_name=checkout} type='threshold' value=1 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "ServiceErrorRateHigh",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "checkout"
+    },
+    "commonLabels": {
+     "alertname": "ServiceErrorRateHigh",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "checkout",
+     "severity": "critical"
+    },
+    "commonAnnotations": {
+     "description": "Server/consumer span error ratio above 5% over the last 2 minutes.",
+     "summary": "Error rate on checkout is 31.25%"
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"ServiceErrorRateHigh\", grafana_folder=\"OnCallTriage\", service_name=\"checkout\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[FIRING:1] ServiceErrorRateHigh OnCallTriage checkout (demo critical)",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: A=31.25, C=1\nLabels:\n - alertname = ServiceErrorRateHigh\n - env = demo\n - grafana_folder = OnCallTriage\n - service_name = checkout\n - severity = critical\nAnnotations:\n - description = Server/consumer span error ratio above 5% over the last 2 minutes.\n - summary = Error rate on checkout is 31.25%\nSource: http://localhost/grafana/alerting/grafana/oncall-svc-error-rate/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-svc-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dcheckout&matcher=severity%3Dcritical&orgId=1\n"
+   }
+  },
+  {
+   "id": "wh_004",
+   "received_at": "2026-12-06T20:29:53.562Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "ServiceLatencyP95High",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "service_name": "checkout",
+       "severity": "warning"
+      },
+      "annotations": {
+       "description": "p95 server span duration above 1000ms for 2 minutes.",
+       "summary": "p95 latency on checkout is 3.05kms"
+      },
+      "startsAt": "2026-12-06T20:29:20Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-svc-latency/view?orgId=1",
+      "fingerprint": "b812ad5149f23f0c",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-svc-latency&matcher=env%3Ddemo&matcher=service_name%3Dcheckout&matcher=severity%3Dwarning&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-svc-latency",
+      "values": {
+       "A": 3049.9999999999973,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={service_name=checkout} type='query' value=3049.9999999999973 ], [ var='C' labels={service_name=checkout} type='threshold' value=1 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "ServiceLatencyP95High",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "checkout"
+    },
+    "commonLabels": {
+     "alertname": "ServiceLatencyP95High",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "checkout",
+     "severity": "warning"
+    },
+    "commonAnnotations": {
+     "description": "p95 server span duration above 1000ms for 2 minutes.",
+     "summary": "p95 latency on checkout is 3.05kms"
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"ServiceLatencyP95High\", grafana_folder=\"OnCallTriage\", service_name=\"checkout\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[FIRING:1] ServiceLatencyP95High OnCallTriage checkout (demo warning)",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: A=3049.9999999999973, C=1\nLabels:\n - alertname = ServiceLatencyP95High\n - env = demo\n - grafana_folder = OnCallTriage\n - service_name = checkout\n - severity = warning\nAnnotations:\n - description = p95 server span duration above 1000ms for 2 minutes.\n - summary = p95 latency on checkout is 3.05kms\nSource: http://localhost/grafana/alerting/grafana/oncall-svc-latency/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-svc-latency&matcher=env%3Ddemo&matcher=service_name%3Dcheckout&matcher=severity%3Dwarning&orgId=1\n"
+   }
+  },
+  {
+   "id": "wh_005",
+   "received_at": "2026-12-06T20:30:51.217Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "resolved",
+    "alerts": [
+     {
+      "status": "resolved",
+      "labels": {
+       "alertname": "EndpointErrorRateHigh",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "service_name": "frontend",
+       "severity": "warning",
+       "span_name": "POST /api/checkout"
+      },
+      "annotations": {
+       "description": "Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).",
+       "grafana_state_reason": "MissingSeries",
+       "summary": "Error rate on frontend POST /api/checkout is 100%"
+      },
+      "startsAt": "2026-12-06T20:28:20Z",
+      "endsAt": "2026-12-06T20:29:50Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-endpoint-error-rate/view?orgId=1",
+      "fingerprint": "55b2d4642184c770",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-endpoint-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dfrontend&matcher=severity%3Dwarning&matcher=span_name%3DPOST+%2Fapi%2Fcheckout&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-endpoint-error-rate",
+      "values": {
+       "A": 100,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={service_name=frontend, span_name=POST /api/checkout} type='query' value=100 ], [ var='C' labels={service_name=frontend, span_name=POST /api/checkout} type='threshold' value=1 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "EndpointErrorRateHigh",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "frontend"
+    },
+    "commonLabels": {
+     "alertname": "EndpointErrorRateHigh",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "frontend",
+     "severity": "warning",
+     "span_name": "POST /api/checkout"
+    },
+    "commonAnnotations": {
+     "description": "Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).",
+     "grafana_state_reason": "MissingSeries",
+     "summary": "Error rate on frontend POST /api/checkout is 100%"
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"EndpointErrorRateHigh\", grafana_folder=\"OnCallTriage\", service_name=\"frontend\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[RESOLVED] EndpointErrorRateHigh OnCallTriage frontend (demo warning POST /api/checkout)",
+    "state": "ok",
+    "message": "**Resolved**\n\nValue: A=100, C=1\nLabels:\n - alertname = EndpointErrorRateHigh\n - env = demo\n - grafana_folder = OnCallTriage\n - service_name = frontend\n - severity = warning\n - span_name = POST /api/checkout\nAnnotations:\n - description = Server span error ratio for one endpoint above 5% over 2 minutes (endpoints with more than 0.05 req/s).\n - grafana_state_reason = MissingSeries\n - summary = Error rate on frontend POST /api/checkout is 100%\nSource: http://localhost/grafana/alerting/grafana/oncall-endpoint-error-rate/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-endpoint-error-rate&matcher=env%3Ddemo&matcher=service_name%3Dfrontend&matcher=severity%3Dwarning&matcher=span_name%3DPOST+%2Fapi%2Fcheckout&orgId=1\n"
+   }
+  }
+ ]
+}

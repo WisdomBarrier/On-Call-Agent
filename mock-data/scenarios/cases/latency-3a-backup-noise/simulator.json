@@ -1,0 +1,53 @@
+{
+ "case_id": "latency-3a-backup-noise",
+ "kind": "scripted",
+ "action_time": "2026-11-22T01:20:00Z",
+ "incident_alert_ids": [
+  "alr_0201"
+ ],
+ "default": {
+  "effect": "NO_CHANGE",
+  "note": "Any catalog action not listed here leaves the system as it is."
+ },
+ "no_action": {
+  "action": {
+   "type": "NO_ACTION",
+   "params": {}
+  },
+  "action_text": "NO_ACTION",
+  "effect": "RECOVERY",
+  "note": null,
+  "series": [
+   {
+    "name": "apm.api_gateway_latency_p95_ms",
+    "labels": {
+     "service": "api-gateway"
+    },
+    "selector": "apm.api_gateway_latency_p95_ms",
+    "baseline": 156,
+    "points": [
+     [
+      0,
+      240
+     ],
+     [
+      600,
+      235
+     ],
+     [
+      1800,
+      230
+     ]
+    ]
+   }
+  ],
+  "alert_events": [
+   {
+    "offset_s": 0,
+    "kind": "ALERT_RESOLVED",
+    "alert_id": "alr_0201"
+   }
+  ]
+ },
+ "responses": []
+}

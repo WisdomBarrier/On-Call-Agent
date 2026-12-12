@@ -1,0 +1,151 @@
+{
+ "alerts": [
+  {
+   "id": "wh_001",
+   "received_at": "2026-11-21T03:38:40Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "orgId": 1,
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "Gateway unmatched route 404s",
+       "grafana_folder": "API",
+       "service": "api-gateway",
+       "route": "unmatched",
+       "env": "prod"
+      },
+      "annotations": {
+       "summary": "Unmatched-route 404s above threshold on api-gateway",
+       "description": "unmatched route 404 count 270/min (threshold 100/min)"
+      },
+      "startsAt": "2026-11-21T03:37:40Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "https://grafana.oncall-mock.example/alerting/grafana/gw404/view?orgId=1",
+      "fingerprint": "047188bafe8ab958",
+      "silenceURL": "https://grafana.oncall-mock.example/alerting/silence/new?alertmanager=grafana&matcher=alertname%3DGateway+unmatched+route+404s",
+      "dashboardURL": "https://grafana.oncall-mock.example/d/api-overview?orgId=1",
+      "panelURL": "https://grafana.oncall-mock.example/d/api-overview?orgId=1&viewPanel=2",
+      "values": {
+       "A": 270,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={service=api-gateway, route=unmatched, env=prod} value=270 ], [ var='C' labels={service=api-gateway, route=unmatched, env=prod} value=1 ]"
+     }
+    ],
+    "groupLabels": {
+     "alertname": "Gateway unmatched route 404s",
+     "grafana_folder": "API"
+    },
+    "commonLabels": {
+     "alertname": "Gateway unmatched route 404s",
+     "grafana_folder": "API",
+     "service": "api-gateway",
+     "route": "unmatched",
+     "env": "prod"
+    },
+    "commonAnnotations": {
+     "summary": "Unmatched-route 404s above threshold on api-gateway",
+     "description": "unmatched route 404 count 270/min (threshold 100/min)"
+    },
+    "externalURL": "https://grafana.oncall-mock.example/",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"Gateway unmatched route 404s\", grafana_folder=\"API\"}",
+    "truncatedAlerts": 0,
+    "title": "[FIRING:1] Gateway unmatched route 404s API",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: [ var='A' labels={service=api-gateway, route=unmatched, env=prod} value=270 ], [ var='C' labels={service=api-gateway, route=unmatched, env=prod} value=1 ]\nLabels:\n - alertname = Gateway unmatched route 404s\n - grafana_folder = API\n - service = api-gateway\n - route = unmatched\n - env = prod\nAnnotations:\n - summary = Unmatched-route 404s above threshold on api-gateway\n - description = unmatched route 404 count 270/min (threshold 100/min)"
+   }
+  },
+  {
+   "id": "wh_002",
+   "received_at": "2026-11-21T03:40:10Z",
+   "source": "datadog",
+   "payload": {
+    "id": "7575215267",
+    "title": "[Triggered] API 4xx error rate high for tenant tenant-x",
+    "alert_transition": "Triggered",
+    "alert_status": "Alert",
+    "alert_type": "error",
+    "alert_priority": "P2",
+    "event_type": "query_alert_monitor",
+    "date": 1795232410000,
+    "alert_id": "48213907",
+    "alert_query": "sum(last_5m):sum:trace.http.request.errors{service:api-gateway,env:prod,http.status_class:4xx} by {tenant}.as_count() / sum:trace.http.request.hits{service:api-gateway,env:prod} by {tenant}.as_count() * 100 > 5",
+    "alert_value": "38.2",
+    "tags": "env:prod,service:api-gateway,tenant:tenant-x,team:backend",
+    "link": "https://app.datadoghq.com/monitors/48213907",
+    "org": {
+     "id": "118242",
+     "name": "oncall-mock"
+    },
+    "body": "4xx error rate for tenant tenant-x is 38.2% (threshold 5%) over the last 5m.\n@webhook-oncall-triage"
+   }
+  },
+  {
+   "id": "wh_003",
+   "received_at": "2026-11-21T03:40:25Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "orgId": 1,
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "Tenant 5xx rate high",
+       "grafana_folder": "API",
+       "service": "api-gateway",
+       "tenant": "tenant-x",
+       "env": "prod"
+      },
+      "annotations": {
+       "summary": "High 5xx rate for tenant",
+       "description": "5xx rate 4.1% (threshold 2%)",
+       "runbook_url": "https://wiki.oncall-mock.example/runbooks/api-errors-per-tenant"
+      },
+      "startsAt": "2026-11-21T03:39:25Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "https://grafana.oncall-mock.example/alerting/grafana/t5xx/view?orgId=1",
+      "fingerprint": "18a662fab864bb51",
+      "silenceURL": "https://grafana.oncall-mock.example/alerting/silence/new?alertmanager=grafana&matcher=alertname%3DTenant+5xx+rate+high",
+      "dashboardURL": "https://grafana.oncall-mock.example/d/api-overview?orgId=1",
+      "panelURL": "https://grafana.oncall-mock.example/d/api-overview?orgId=1&viewPanel=2",
+      "values": {
+       "A": 4.1,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={service=api-gateway, tenant=tenant-x, env=prod} value=4.1 ], [ var='C' labels={service=api-gateway, tenant=tenant-x, env=prod} value=1 ]"
+     }
+    ],
+    "groupLabels": {
+     "alertname": "Tenant 5xx rate high",
+     "grafana_folder": "API"
+    },
+    "commonLabels": {
+     "alertname": "Tenant 5xx rate high",
+     "grafana_folder": "API",
+     "service": "api-gateway",
+     "tenant": "tenant-x",
+     "env": "prod"
+    },
+    "commonAnnotations": {
+     "summary": "High 5xx rate for tenant",
+     "description": "5xx rate 4.1% (threshold 2%)",
+     "runbook_url": "https://wiki.oncall-mock.example/runbooks/api-errors-per-tenant"
+    },
+    "externalURL": "https://grafana.oncall-mock.example/",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"Tenant 5xx rate high\", grafana_folder=\"API\"}",
+    "truncatedAlerts": 0,
+    "title": "[FIRING:1] Tenant 5xx rate high API",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: [ var='A' labels={service=api-gateway, tenant=tenant-x, env=prod} value=4.1 ], [ var='C' labels={service=api-gateway, tenant=tenant-x, env=prod} value=1 ]\nLabels:\n - alertname = Tenant 5xx rate high\n - grafana_folder = API\n - service = api-gateway\n - tenant = tenant-x\n - env = prod\nAnnotations:\n - summary = High 5xx rate for tenant\n - description = 5xx rate 4.1% (threshold 2%)\n - runbook_url = https://wiki.oncall-mock.example/runbooks/api-errors-per-tenant"
+   }
+  }
+ ]
+}

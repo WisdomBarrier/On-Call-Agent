@@ -1,0 +1,14 @@
+{
+ "id": "api-05-expired-tls-cert",
+ "title": "תעודת TLS פגה ב-API הציבורי",
+ "world": "api-mock",
+ "source": "generated",
+ "role": "dev",
+ "plan_scenario": null,
+ "origin": "mock-data/sources/api/cases/api-05-expired-tls-cert",
+ "window": {
+  "from": "2026-11-30T23:50:00Z",
+  "to": "2026-12-01T00:10:00Z"
+ },
+ "agent_view_cutoff": "2026-12-01T00:10:00Z"
+}

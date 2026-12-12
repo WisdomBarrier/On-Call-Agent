@@ -1,0 +1,15 @@
+{
+ "id": "db-1c-lock-relapse",
+ "title": "נעילת מיגרציה שחוזרת אחרי ביטול הסשן",
+ "world": "secops-demo",
+ "source": "generated",
+ "role": "test",
+ "plan_scenario": "כישלון Hotfix כפול (תוכנית: מסלול כישלון)",
+ "origin": "mock-data/sources/secops-extra/1c-migration-lock-relapse",
+ "window": {
+  "from": "2026-11-27T01:20:00Z",
+  "to": "2026-11-27T02:05:00Z"
+ },
+ "status": "draft",
+ "agent_view_cutoff": "2026-11-27T02:05:00Z"
+}

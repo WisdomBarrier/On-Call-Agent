@@ -1,0 +1,538 @@
+2026-11-26 02:20:02,663 INFO [ingest.reports] report stored tenant=cust_harbor-edu agent_version=7.2.4 findings=8
+2026-11-26 02:20:06,987 INFO [ingest.reports] report stored tenant=cust_harbor-edu agent_version=7.2.4 findings=30
+2026-11-26 02:20:09,460 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_pinecrest-gov
+2026-11-26 02:20:16,652 INFO [ingest.reports] report stored tenant=cust_nordbank agent_version=7.2.4 findings=39
+2026-11-26 02:20:23,965 INFO [ingest.reports] report stored tenant=cust_medix-health agent_version=7.2.4 findings=39
+2026-11-26 02:20:26,521 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=13
+2026-11-26 02:20:38,121 INFO [ingest.reports] report stored tenant=cust_harbor-edu agent_version=7.2.4 findings=2
+2026-11-26 02:20:43,767 INFO [ingest.reports] report stored tenant=cust_nordbank agent_version=7.2.4 findings=14
+2026-11-26 02:21:07,079 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=40
+2026-11-26 02:21:09,121 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=9
+2026-11-26 02:21:25,255 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=19
+2026-11-26 02:21:32,526 INFO [ingest.reports] report stored tenant=cust_harbor-edu agent_version=7.2.4 findings=30
+2026-11-26 02:21:35,086 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=27
+2026-11-26 02:21:48,178 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_acme-logistics
+2026-11-26 02:21:48,178 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=38
+2026-11-26 02:21:53,939 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=29
+2026-11-26 02:21:53,939 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=29
+2026-11-26 02:21:57,921 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=30
+2026-11-26 02:22:08,404 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=23
+2026-11-26 02:22:13,092 INFO [ingest.reports] report stored tenant=cust_nordbank agent_version=7.2.4 findings=7
+2026-11-26 02:22:17,786 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=22
+2026-11-26 02:22:29,910 INFO [ingest.reports] report stored tenant=cust_nordbank agent_version=7.2.4 findings=23
+2026-11-26 02:22:40,156 INFO [ingest.reports] report stored tenant=cust_pinecrest-gov agent_version=7.2.4 findings=37
+2026-11-26 02:23:03,636 INFO [ingest.reports] report stored tenant=cust_harbor-edu agent_version=7.2.4 findings=27
+2026-11-26 02:23:30,386 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_tel-retail
+2026-11-26 02:23:30,386 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=27
+2026-11-26 02:23:33,581 INFO [ingest.reports] report stored tenant=cust_medix-health agent_version=7.2.4 findings=32
+2026-11-26 02:23:42,220 INFO [ingest.reports] report stored tenant=cust_nordbank agent_version=7.2.4 findings=11
+2026-11-26 02:23:57,528 INFO [ingest.reports] report stored tenant=cust_nordbank agent_version=7.2.4 findings=37
+2026-11-26 02:24:01,172 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=0
+2026-11-26 02:24:07,829 INFO [ingest.reports] report stored tenant=cust_harbor-edu agent_version=7.2.4 findings=0
+2026-11-26 02:24:12,459 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=30
+2026-11-26 02:24:24,159 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=24
+2026-11-26 02:24:40,931 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_nordbank
+2026-11-26 02:24:40,931 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=15
+2026-11-26 02:24:45,510 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=12
+2026-11-26 02:24:47,532 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=23
+2026-11-26 02:25:03,719 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=6
+2026-11-26 02:25:10,859 INFO [ingest.reports] report stored tenant=cust_pinecrest-gov agent_version=7.2.4 findings=36
+2026-11-26 02:25:18,353 INFO [ingest.reports] report stored tenant=cust_nordbank agent_version=7.2.4 findings=19
+2026-11-26 02:25:26,180 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=7
+2026-11-26 02:25:31,555 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=5
+2026-11-26 02:26:12,616 INFO [ingest.reports] report stored tenant=cust_nordbank agent_version=7.2.4 findings=5
+2026-11-26 02:26:23,007 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=0
+2026-11-26 02:26:27,183 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=20
+2026-11-26 02:26:34,582 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=38
+2026-11-26 02:26:44,929 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=29
+2026-11-26 02:26:55,755 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-26 02:26:58,619 INFO [ingest.reports] report stored tenant=cust_harbor-edu agent_version=7.2.4 findings=13
+2026-11-26 02:27:38,422 INFO [ingest.reports] report stored tenant=cust_harbor-edu agent_version=7.2.4 findings=37
+2026-11-26 02:27:46,483 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_tel-retail
+2026-11-26 02:28:11,714 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-26 02:28:11,714 INFO [ingest.reports] report stored tenant=cust_nordbank agent_version=7.2.4 findings=7
+2026-11-26 02:28:26,965 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=19
+2026-11-26 02:28:33,780 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=5
+2026-11-26 02:28:41,225 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=28
+2026-11-26 02:28:45,796 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=32
+2026-11-26 02:28:49,370 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=6
+2026-11-26 02:29:01,966 INFO [ingest.reports] report stored tenant=cust_harbor-edu agent_version=7.2.4 findings=34
+2026-11-26 02:29:17,109 INFO [ingest.reports] report stored tenant=cust_harbor-edu agent_version=7.2.4 findings=13
+2026-11-26 02:29:29,128 INFO [ingest.reports] report stored tenant=cust_medix-health agent_version=7.2.4 findings=36
+2026-11-26 02:29:34,817 INFO [ingest.reports] report stored tenant=cust_pinecrest-gov agent_version=7.2.4 findings=10
+2026-11-26 02:29:39,778 INFO [ingest.reports] report stored tenant=cust_pinecrest-gov agent_version=7.2.4 findings=18
+2026-11-26 02:29:55,520 INFO [ingest.reports] report stored tenant=cust_medix-health agent_version=7.2.4 findings=9
+2026-11-26 02:30:10,451 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=9
+2026-11-26 02:30:16,202 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_tel-retail
+2026-11-26 02:30:28,301 INFO [ingest.reports] report stored tenant=cust_harbor-edu agent_version=7.2.4 findings=27
+2026-11-26 02:30:32,954 INFO [ingest.reports] report stored tenant=cust_pinecrest-gov agent_version=7.2.4 findings=7
+2026-11-26 02:30:39,741 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=17
+2026-11-26 02:30:42,766 INFO [ingest.reports] report stored tenant=cust_medix-health agent_version=7.2.4 findings=24
+2026-11-26 02:30:59,557 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=36
+2026-11-26 02:31:10,810 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=34
+2026-11-26 02:31:47,360 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=26
+2026-11-26 02:31:34,886 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=32
+2026-11-26 02:31:54,754 INFO [ingest.reports] report stored tenant=cust_medix-health agent_version=7.2.4 findings=5
+2026-11-26 02:31:57,910 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_tel-retail
+2026-11-26 02:32:05,568 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_acme-logistics
+2026-11-26 02:32:14,250 INFO [ingest.reports] report stored tenant=cust_harbor-edu agent_version=7.2.4 findings=0
+2026-11-26 02:32:28,038 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_acme-logistics
+2026-11-26 02:32:21,249 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=33
+2026-11-26 02:32:36,211 INFO [ingest.reports] report stored tenant=cust_harbor-edu agent_version=7.2.4 findings=8
+2026-11-26 02:32:41,807 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=7
+2026-11-26 02:32:54,178 INFO [ingest.reports] report stored tenant=cust_nordbank agent_version=7.2.4 findings=40
+2026-11-26 02:33:06,660 INFO [ingest.reports] report stored tenant=cust_pinecrest-gov agent_version=7.2.4 findings=31
+2026-11-26 02:33:09,063 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_acme-logistics
+2026-11-26 02:33:09,063 INFO [ingest.reports] report stored tenant=cust_nordbank agent_version=7.2.4 findings=22
+2026-11-26 02:33:17,294 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=12
+2026-11-26 02:33:19,887 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=0
+2026-11-26 02:33:22,977 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=23
+2026-11-26 02:33:27,975 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=28
+2026-11-26 02:33:31,108 INFO [ingest.reports] report stored tenant=cust_harbor-edu agent_version=7.2.4 findings=12
+2026-11-26 02:33:33,883 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=2
+2026-11-26 02:33:53,379 INFO [ingest.reports] report stored tenant=cust_nordbank agent_version=7.2.4 findings=6
+2026-11-26 02:34:00,928 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=15
+2026-11-26 02:34:05,348 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=15
+2026-11-26 02:34:11,671 INFO [ingest.reports] report stored tenant=cust_nordbank agent_version=7.2.4 findings=16
+2026-11-26 02:34:20,631 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=6
+2026-11-26 02:34:33,678 INFO [ingest.reports] report stored tenant=cust_nordbank agent_version=7.2.4 findings=17
+2026-11-26 02:34:45,247 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_acme-logistics
+2026-11-26 02:34:54,108 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=3
+2026-11-26 02:34:58,238 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=15
+2026-11-26 02:35:02,477 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_nordbank
+2026-11-26 02:35:02,477 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_nordbank
+2026-11-26 02:35:02,477 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-5256f928 agent_version=7.3.0 status=400
+2026-11-26 02:35:06,438 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=23
+2026-11-26 02:35:25,372 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=13
+2026-11-26 02:35:37,675 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_tel-retail
+2026-11-26 02:35:37,675 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=6
+2026-11-26 02:35:49,126 INFO [ingest.reports] report stored tenant=cust_medix-health agent_version=7.2.4 findings=26
+2026-11-26 02:36:03,328 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=7
+2026-11-26 02:36:11,704 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_acme-logistics
+2026-11-26 02:36:11,704 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_acme-logistics
+2026-11-26 02:36:23,267 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-d085449d agent_version=7.3.0 status=400
+2026-11-26 02:36:28,995 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-82601132 agent_version=7.3.0 status=400
+2026-11-26 02:36:33,726 INFO [ingest.reports] report stored tenant=cust_pinecrest-gov agent_version=7.2.4 findings=13
+2026-11-26 02:36:39,871 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_harbor-edu
+2026-11-26 02:36:46,915 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=35
+2026-11-26 02:36:49,749 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=9
+2026-11-26 02:36:58,343 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-fae2d4a8 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:37:14,467 INFO [ingest.reports] report stored tenant=cust_nordbank agent_version=7.2.4 findings=40
+2026-11-26 02:37:32,863 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-a7610e80 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:37:39,303 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=13
+2026-11-26 02:37:45,375 INFO [ingest.reports] report stored tenant=cust_medix-health agent_version=7.2.4 findings=27
+2026-11-26 02:37:49,955 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-2e77abe3 agent_version=7.3.0 status=400
+2026-11-26 02:38:04,524 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_medix-health
+2026-11-26 02:38:11,336 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-6d283989 agent_version=7.3.0 status=400
+2026-11-26 02:38:17,852 INFO [ingest.reports] report stored tenant=cust_harbor-edu agent_version=7.2.4 findings=0
+2026-11-26 02:38:24,075 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-d399956c agent_version=7.3.0 status=400
+2026-11-26 02:38:30,586 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_medix-health
+2026-11-26 02:38:30,586 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=38
+2026-11-26 02:38:32,681 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=21
+2026-11-26 02:38:40,650 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-e473b0b0 agent_version=7.3.0 status=400
+2026-11-26 02:38:44,802 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-8b2a3730 agent_version=7.3.0 status=400
+2026-11-26 02:38:47,113 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-6a5018b5 agent_version=7.3.0 status=400
+2026-11-26 02:38:50,683 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=14
+2026-11-26 02:39:07,447 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=22
+2026-11-26 02:39:12,574 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_medix-health
+2026-11-26 02:39:12,574 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-87cd9444 agent_version=7.3.0 status=400
+2026-11-26 02:39:19,330 INFO [ingest.reports] report stored tenant=cust_harbor-edu agent_version=7.2.4 findings=18
+2026-11-26 02:39:32,299 INFO [ingest.reports] report stored tenant=cust_nordbank agent_version=7.2.4 findings=9
+2026-11-26 02:39:42,536 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=8
+2026-11-26 02:39:39,744 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-f9f15e65 agent_version=7.3.0 status=400
+2026-11-26 02:39:45,809 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=26
+2026-11-26 02:39:52,021 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-ebee4c80 agent_version=7.3.0 status=400
+2026-11-26 02:40:08,913 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-165607c0 agent_version=7.3.0 status=400
+2026-11-26 02:40:12,336 INFO [ingest.reports] report stored tenant=cust_medix-health agent_version=7.2.4 findings=7
+2026-11-26 02:40:22,486 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-e9b758ee agent_version=7.3.0 status=400
+2026-11-26 02:40:30,281 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_medix-health
+2026-11-26 02:40:30,281 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-24a0aaad agent_version=7.3.0 status=400
+2026-11-26 02:40:37,154 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-94e4339d agent_version=7.3.0 status=400
+2026-11-26 02:40:43,312 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-242ac30f agent_version=7.3.0 status=400
+2026-11-26 02:40:58,071 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-a477e25a agent_version=7.3.0 status=400
+2026-11-26 02:41:01,286 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=35
+2026-11-26 02:41:08,266 INFO [ingest.reports] report stored tenant=cust_medix-health agent_version=7.2.4 findings=27
+2026-11-26 02:41:16,786 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-f37985df agent_version=7.3.0 status=400
+2026-11-26 02:41:21,589 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_acme-logistics
+2026-11-26 02:41:21,589 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-d77a80b8 agent_version=7.3.0 status=400
+2026-11-26 02:41:30,022 INFO [ingest.reports] report stored tenant=cust_nordbank agent_version=7.2.4 findings=6
+2026-11-26 02:41:32,566 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=10
+2026-11-26 02:41:38,357 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_pinecrest-gov
+2026-11-26 02:41:38,357 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-e8e13f98 agent_version=7.3.0 status=400
+2026-11-26 02:41:41,769 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-7bdac670 agent_version=7.3.0 status=400
+2026-11-26 02:41:53,133 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-acb83fce agent_version=7.3.0 status=400
+2026-11-26 02:42:05,836 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=5
+2026-11-26 02:42:14,506 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-b7f330ad agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:42:27,398 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-4a74982e agent_version=7.3.0 status=400
+2026-11-26 02:42:35,979 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_tel-retail
+2026-11-26 02:42:35,979 INFO [ingest.reports] report stored tenant=cust_medix-health agent_version=7.2.4 findings=39
+2026-11-26 02:42:44,909 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_harbor-edu
+2026-11-26 02:42:53,691 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-1817dac5 agent_version=7.3.0 status=400
+2026-11-26 02:43:02,230 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-5d0314d8 agent_version=7.3.0 status=400
+2026-11-26 02:43:05,484 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-e06ca678 agent_version=7.3.0 status=400
+2026-11-26 02:43:08,467 INFO [ingest.reports] report stored tenant=cust_harbor-edu agent_version=7.2.4 findings=18
+2026-11-26 02:43:13,274 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=32
+2026-11-26 02:43:21,188 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-aea4b7d6 agent_version=7.3.0 status=400
+2026-11-26 02:43:31,534 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-02088c91 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:43:35,569 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-12aebb0e agent_version=7.3.0 status=400
+2026-11-26 02:43:40,805 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-77009b2e agent_version=7.3.0 status=400
+2026-11-26 02:43:51,324 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-7c7dd490 agent_version=7.3.0 status=400
+2026-11-26 02:43:56,657 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-784fcb14 agent_version=7.3.0 status=400
+2026-11-26 02:44:00,899 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_pinecrest-gov
+2026-11-26 02:44:00,899 INFO [ingest.reports] report stored tenant=cust_harbor-edu agent_version=7.2.4 findings=23
+2026-11-26 02:44:08,426 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-6c44821e agent_version=7.3.0 status=400
+2026-11-26 02:44:11,658 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-14eae37c agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:44:16,818 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-e4a07521 agent_version=7.3.0 status=400
+2026-11-26 02:44:19,194 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-4c01f701 agent_version=7.3.0 status=400
+2026-11-26 02:44:19,194 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-4c01f701 agent_version=7.3.0 status=400
+2026-11-26 02:44:44,308 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=37
+2026-11-26 02:44:57,824 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-25c1ae41 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:45:00,619 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-18f23999 agent_version=7.3.0 status=400
+2026-11-26 02:45:09,472 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-60a78c20 agent_version=7.3.0 status=400
+2026-11-26 02:45:18,139 INFO [ingest.reports] report stored tenant=cust_harbor-edu agent_version=7.2.4 findings=23
+2026-11-26 02:45:20,252 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-de2565fe agent_version=7.3.0 status=400
+2026-11-26 02:45:26,795 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-8adf1e46 agent_version=7.3.0 status=400
+2026-11-26 02:45:34,150 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-6daa8c7e agent_version=7.3.0 status=400
+2026-11-26 02:45:40,314 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-db642c52 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:45:55,533 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-6baf1e8f agent_version=7.3.0 status=400
+2026-11-26 02:46:00,715 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-1fdb563a agent_version=7.3.0 status=500
+2026-11-26 02:46:00,715 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-1fdb563a agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:46:16,302 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-26 02:46:20,175 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-e8ca5b2e agent_version=7.3.0 status=400
+2026-11-26 02:46:22,204 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-06b81c8a agent_version=7.3.0 status=400
+2026-11-26 02:46:30,089 INFO [ingest.reports] report stored tenant=cust_medix-health agent_version=7.2.4 findings=36
+2026-11-26 02:46:39,039 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=25
+2026-11-26 02:46:46,839 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-a2e2d1ca agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:46:50,055 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-6ff98cf7 agent_version=7.3.0 status=400
+2026-11-26 02:46:57,663 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-c8c6a8b1 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:47:04,054 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-f2de05fd agent_version=7.3.0 status=400
+2026-11-26 02:47:06,707 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-97e1bc36 agent_version=7.3.0 status=400
+2026-11-26 02:47:13,660 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-61e548ca agent_version=7.3.0 status=400
+2026-11-26 02:47:16,574 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-5badd755 agent_version=7.3.0 status=400
+2026-11-26 02:47:24,859 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-c93a7471 agent_version=7.3.0 status=400
+2026-11-26 02:47:37,943 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-988c89db agent_version=7.3.0 status=400
+2026-11-26 02:47:41,920 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-d69bdeb1 agent_version=7.3.0 status=400
+2026-11-26 02:47:47,357 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_nordbank
+2026-11-26 02:47:47,357 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-a02cbed2 agent_version=7.3.0 status=400
+2026-11-26 02:47:52,297 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-293e16b3 agent_version=7.3.0 status=400
+2026-11-26 02:48:00,622 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-dad4c20f agent_version=7.3.0 status=400
+2026-11-26 02:48:07,057 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-1f20c257 agent_version=7.3.0 status=400
+2026-11-26 02:48:12,809 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=7
+2026-11-26 02:48:21,099 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_medix-health
+2026-11-26 02:48:21,099 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-f099e2b6 agent_version=7.3.0 status=400
+2026-11-26 02:48:26,470 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-4b589ceb agent_version=7.3.0 status=400
+2026-11-26 02:48:31,940 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-316c00bc agent_version=7.3.0 status=400
+2026-11-26 02:48:38,750 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-64903d65 agent_version=7.3.0 status=400
+2026-11-26 02:48:51,530 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-bf409640 agent_version=7.3.0 status=400
+2026-11-26 02:48:57,890 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-91303877 agent_version=7.3.0 status=400
+2026-11-26 02:49:04,319 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_medix-health
+2026-11-26 02:49:08,090 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-87cebaaa agent_version=7.3.0 status=400
+2026-11-26 02:49:10,893 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-2f981e44 agent_version=7.3.0 status=400
+2026-11-26 02:49:14,399 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-507ffc32 agent_version=7.3.0 status=400
+2026-11-26 02:49:21,217 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-10f4c941 agent_version=7.3.0 status=400
+2026-11-26 02:49:24,703 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-abdd439a agent_version=7.3.0 status=400
+2026-11-26 02:49:31,226 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-d03a9ed2 agent_version=7.3.0 status=400
+2026-11-26 02:49:33,574 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-46401757 agent_version=7.3.0 status=400
+2026-11-26 02:49:38,744 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-0571dd83 agent_version=7.3.0 status=400
+2026-11-26 02:49:46,227 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-7636ae1c agent_version=7.3.0 status=400
+2026-11-26 02:49:54,995 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_pinecrest-gov
+2026-11-26 02:49:54,995 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=1
+2026-11-26 02:49:57,481 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-b9272714 agent_version=7.3.0 status=400
+2026-11-26 02:50:04,757 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-502c36f1 agent_version=7.3.0 status=400
+2026-11-26 02:50:09,510 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-9e33bdbc agent_version=7.3.0 status=400
+2026-11-26 02:50:11,845 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_nordbank
+2026-11-26 02:50:18,915 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-cff1b675 agent_version=7.3.0 status=400
+2026-11-26 02:50:24,678 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_tel-retail
+2026-11-26 02:50:24,678 INFO [ingest.reports] report stored tenant=cust_harbor-edu agent_version=7.2.4 findings=2
+2026-11-26 02:50:27,453 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-cfff0d34 agent_version=7.3.0 status=400
+2026-11-26 02:50:30,646 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-205474fa agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:50:37,917 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=7
+2026-11-26 02:50:43,569 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-47d1931c agent_version=7.3.0 status=400
+2026-11-26 02:50:48,948 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-b61d170a agent_version=7.3.0 status=400
+2026-11-26 02:50:56,797 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-db19de67 agent_version=7.3.0 status=400
+2026-11-26 02:50:59,323 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-aba5d1c9 agent_version=7.3.0 status=400
+2026-11-26 02:51:04,018 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-f1c2fa18 agent_version=7.3.0 status=400
+2026-11-26 02:51:10,605 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-214ba540 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:51:15,304 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-6673d42d agent_version=7.3.0 status=400
+2026-11-26 02:51:22,980 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-1c36036f agent_version=7.3.0 status=400
+2026-11-26 02:51:28,206 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-87e81b25 agent_version=7.3.0 status=400
+2026-11-26 02:51:31,035 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-3649f585 agent_version=7.3.0 status=400
+2026-11-26 02:51:36,051 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-5ea9f259 agent_version=7.3.0 status=400
+2026-11-26 02:51:40,728 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-307fc576 agent_version=7.3.0 status=400
+2026-11-26 02:51:44,660 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-1c6fec01 agent_version=7.3.0 status=400
+2026-11-26 02:51:52,925 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-8839c8e4 agent_version=7.3.0 status=400
+2026-11-26 02:52:01,103 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-649423aa agent_version=7.3.0 status=400
+2026-11-26 02:52:08,872 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-341d85cd agent_version=7.3.0 status=400
+2026-11-26 02:52:23,781 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-ae7303c0 agent_version=7.3.0 status=400
+2026-11-26 02:52:15,813 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-9f4325f4 agent_version=7.3.0 status=400
+2026-11-26 02:52:33,101 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-26 02:52:33,101 INFO [ingest.reports] report stored tenant=cust_harbor-edu agent_version=7.2.4 findings=0
+2026-11-26 02:52:39,259 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-3f5cd7ed agent_version=7.3.0 status=400
+2026-11-26 02:52:52,669 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-180a7e01 agent_version=7.3.0 status=400
+2026-11-26 02:52:59,822 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-7c8ad37a agent_version=7.3.0 status=400
+2026-11-26 02:53:01,917 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-9882a61a agent_version=7.3.0 status=400
+2026-11-26 02:53:08,717 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-fa87fba5 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:53:15,333 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-f9299271 agent_version=7.3.0 status=400
+2026-11-26 02:53:31,302 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-86e35e9b agent_version=7.3.0 status=400
+2026-11-26 02:53:38,055 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-fe731856 agent_version=7.3.0 status=400
+2026-11-26 02:53:40,343 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-9cc41ca3 agent_version=7.3.0 status=400
+2026-11-26 02:53:45,528 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-49d52453 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:53:51,021 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-f777c816 agent_version=7.3.0 status=400
+2026-11-26 02:53:57,671 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-ccbeb6db agent_version=7.3.0 status=400
+2026-11-26 02:53:59,957 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-0d9e1328 agent_version=7.3.0 status=400
+2026-11-26 02:54:04,970 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-405df186 agent_version=7.3.0 status=400
+2026-11-26 02:54:08,953 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-454a8e82 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:54:12,330 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-38071019 agent_version=7.3.0 status=400
+2026-11-26 02:54:16,812 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-6c2d1b96 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:54:19,499 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-4f8c61b9 agent_version=7.3.0 status=400
+2026-11-26 02:54:26,252 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-3312de73 agent_version=7.3.0 status=400
+2026-11-26 02:54:32,132 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-a0d980ba agent_version=7.3.0 status=400
+2026-11-26 02:54:36,763 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-b66cdb02 agent_version=7.3.0 status=400
+2026-11-26 02:54:41,757 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-8f14aac7 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+KeyError: 'scan_results'
+    findings = payload['scan_results']
+2026-11-26 02:54:46,703 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-831ffc00 agent_version=7.3.0 status=400
+2026-11-26 02:54:52,506 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-6485525e agent_version=7.3.0 status=400
+2026-11-26 02:54:54,548 INFO [ingest.reports] report stored tenant=cust_nordbank agent_version=7.2.4 findings=5
+2026-11-26 02:54:56,931 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-0f94d562 agent_version=7.3.0 status=400
+2026-11-26 02:55:03,652 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-7ecc492d agent_version=7.3.0 status=400
+2026-11-26 02:55:10,381 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-b01200ab agent_version=7.3.0 status=400
+2026-11-26 02:55:12,382 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-18cc0e29 agent_version=7.3.0 status=400
+2026-11-26 02:55:17,698 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-1f2f087d agent_version=7.3.0 status=400
+2026-11-26 02:55:26,577 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-8bf5caed agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:55:33,346 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-6eaebb60 agent_version=7.3.0 status=400
+2026-11-26 02:55:36,640 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-8bf349a3 agent_version=7.3.0 status=400
+2026-11-26 02:55:40,670 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=17
+2026-11-26 02:55:45,408 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-6cc1da4d agent_version=7.3.0 status=400
+2026-11-26 02:55:50,608 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-4d81c859 agent_version=7.3.0 status=400
+2026-11-26 02:55:58,860 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-e834fb5b agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:56:04,136 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-fb5435ba agent_version=7.3.0 status=400
+2026-11-26 02:56:12,127 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-10116af4 agent_version=7.3.0 status=400
+2026-11-26 02:56:16,590 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-c964f746 agent_version=7.3.0 status=400
+2026-11-26 02:56:23,928 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-a5278097 agent_version=7.3.0 status=400
+2026-11-26 02:56:29,230 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-8682d62f agent_version=7.3.0 status=400
+2026-11-26 02:56:33,499 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-675db93b agent_version=7.3.0 status=400
+2026-11-26 02:56:41,463 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-1b314321 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:56:53,926 INFO [ingest.reports] report stored tenant=cust_acme-logistics agent_version=7.2.4 findings=26
+2026-11-26 02:57:02,383 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-26 02:57:02,383 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-12a85ff7 agent_version=7.3.0 status=400
+2026-11-26 02:57:08,629 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=28
+2026-11-26 02:57:13,272 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-3321cbb0 agent_version=7.3.0 status=400
+2026-11-26 02:57:18,335 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-297eb3f4 agent_version=7.3.0 status=400
+2026-11-26 02:57:25,995 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-ab2d2fef agent_version=7.3.0 status=400
+2026-11-26 02:57:33,666 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-126c4e50 agent_version=7.3.0 status=400
+2026-11-26 02:57:40,775 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-7f055b10 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:57:46,768 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-11310c8b agent_version=7.3.0 status=400
+2026-11-26 02:57:51,401 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_nordbank
+2026-11-26 02:57:51,401 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-846a4a71 agent_version=7.3.0 status=400
+2026-11-26 02:57:56,892 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_pinecrest-gov
+2026-11-26 02:57:56,892 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-f0cc4f56 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:58:00,651 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-df18e065 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:58:03,175 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-800314a8 agent_version=7.3.0 status=400
+2026-11-26 02:58:05,571 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-07aca3fe agent_version=7.3.0 status=400
+2026-11-26 02:58:09,398 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-23a86b61 agent_version=7.3.0 status=400
+2026-11-26 02:58:16,535 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-e0d65081 agent_version=7.3.0 status=400
+2026-11-26 02:58:26,404 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_nordbank
+2026-11-26 02:58:32,691 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-f2546c17 agent_version=7.3.0 status=400
+2026-11-26 02:58:34,983 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_pinecrest-gov
+2026-11-26 02:58:34,983 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-59aa7cd5 agent_version=7.3.0 status=400
+2026-11-26 02:58:42,454 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-ee662c46 agent_version=7.3.0 status=400
+2026-11-26 02:58:49,927 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-7b6fb65b agent_version=7.3.0 status=400
+2026-11-26 02:58:54,567 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-8caef9ec agent_version=7.3.0 status=400
+2026-11-26 02:58:57,393 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=27
+2026-11-26 02:59:05,820 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-02929d3d agent_version=7.3.0 status=400
+2026-11-26 02:59:13,088 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-cd409bc9 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:59:16,837 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_nordbank
+2026-11-26 02:59:16,837 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-2e3b5fd6 agent_version=7.3.0 status=400
+2026-11-26 02:59:21,285 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-4adb8f79 agent_version=7.3.0 status=400
+2026-11-26 02:59:26,636 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-8b2c65b5 agent_version=7.3.0 status=400
+2026-11-26 02:59:33,782 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=19
+2026-11-26 02:59:42,372 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-a7553468 agent_version=7.3.0 status=400
+2026-11-26 02:59:46,245 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-0dd2c843 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 02:59:53,184 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-3b046707 agent_version=7.3.0 status=400
+2026-11-26 02:59:56,659 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-24579251 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 03:00:03,547 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-1d3ebe5b agent_version=7.3.0 status=400
+2026-11-26 03:00:05,784 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-15a15a52 agent_version=7.3.0 status=400
+2026-11-26 03:00:12,052 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-62794a6e agent_version=7.3.0 status=400
+2026-11-26 03:00:15,492 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-4e1e2f3d agent_version=7.3.0 status=400
+2026-11-26 03:00:19,927 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_pinecrest-gov
+2026-11-26 03:00:19,927 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-07001750 agent_version=7.3.0 status=400
+2026-11-26 03:00:26,277 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-c09d557f agent_version=7.3.0 status=400
+2026-11-26 03:00:32,151 INFO [ingest.reports] report stored tenant=cust_pinecrest-gov agent_version=7.2.4 findings=29
+2026-11-26 03:00:37,117 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-4295f5c9 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 03:00:42,389 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-e85fda55 agent_version=7.3.0 status=400
+2026-11-26 03:00:53,238 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-46368d12 agent_version=7.3.0 status=400
+2026-11-26 03:00:56,991 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-0328a80d agent_version=7.3.0 status=400
+2026-11-26 03:01:03,617 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-719d722f agent_version=7.3.0 status=400
+2026-11-26 03:01:05,679 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-26 03:01:05,679 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-37c486a1 agent_version=7.3.0 status=400
+2026-11-26 03:01:14,251 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-10652764 agent_version=7.3.0 status=400
+2026-11-26 03:01:21,612 INFO [ingest.reports] report stored tenant=cust_tel-retail agent_version=7.2.4 findings=11
+2026-11-26 03:01:24,641 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-09db40a9 agent_version=7.3.0 status=400
+2026-11-26 03:01:32,665 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-b7a4c108 agent_version=7.3.0 status=400
+2026-11-26 03:01:39,667 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-b7e3c615 agent_version=7.3.0 status=400
+2026-11-26 03:01:44,115 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_acme-logistics
+2026-11-26 03:01:44,115 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-13d3c726 agent_version=7.3.0 status=400
+2026-11-26 03:01:50,107 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-4878383a agent_version=7.3.0 status=400
+2026-11-26 03:02:00,979 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-07f9ee87 agent_version=7.3.0 status=400
+2026-11-26 03:02:05,015 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-b67cb2ac agent_version=7.3.0 status=500
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 03:02:09,667 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-266b4b6d agent_version=7.3.0 status=400
+2026-11-26 03:02:22,169 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-bbe43aa7 agent_version=7.3.0 status=400
+2026-11-26 03:02:25,018 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-9b6b0992 agent_version=7.3.0 status=400
+2026-11-26 03:02:30,660 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-93432c76 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 03:02:34,961 INFO [ingest.reports] report stored tenant=cust_orbit-energy agent_version=7.2.4 findings=7
+2026-11-26 03:02:41,813 INFO [ingest.reports] report stored tenant=cust_nordbank agent_version=7.2.4 findings=22
+2026-11-26 03:02:47,736 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-26 03:02:47,736 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-9aef9aec agent_version=7.3.0 status=400
+2026-11-26 03:02:57,521 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-49714ec3 agent_version=7.3.0 status=400
+2026-11-26 03:02:52,668 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-89a1321d agent_version=7.3.0 status=400
+2026-11-26 03:03:08,629 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-ee1caec8 agent_version=7.3.0 status=400
+2026-11-26 03:03:11,513 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_acme-logistics
+2026-11-26 03:03:11,513 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-12b1178b agent_version=7.3.0 status=400
+2026-11-26 03:03:17,219 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-20a0c244 agent_version=7.3.0 status=400
+2026-11-26 03:03:20,909 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-b8e0c2e1 agent_version=7.3.0 status=400
+2026-11-26 03:03:36,539 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-b33aa6b9 agent_version=7.3.0 status=400
+2026-11-26 03:03:43,605 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-8266557c agent_version=7.3.0 status=400
+2026-11-26 03:03:45,659 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-741a5b09 agent_version=7.3.0 status=400
+2026-11-26 03:03:48,896 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-c5e3be15 agent_version=7.3.0 status=400
+2026-11-26 03:03:54,349 WARNING [ingest.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_pinecrest-gov
+2026-11-26 03:04:02,258 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-24a887a1 agent_version=7.3.0 status=400
+2026-11-26 03:04:09,400 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-84e6078f agent_version=7.3.0 status=400
+2026-11-26 03:04:15,708 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-1e595d1f agent_version=7.3.0 status=400
+2026-11-26 03:04:20,781 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-eaedeed7 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 03:04:28,055 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-2418c7fd agent_version=7.3.0 status=400
+2026-11-26 03:04:35,927 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-e70cf274 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 03:04:41,705 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-0699576d agent_version=7.3.0 status=400
+2026-11-26 03:04:50,298 ERROR [ingest.reports] unhandled error while storing report tenant=cust_orbit-energy agent_id=ag-85594d77 agent_version=7.3.0 status=500
+Traceback (most recent call last):
+  File "/app/ingest/reports.py", line 214, in store_report
+    findings = payload['scan_results']
+KeyError: 'scan_results'
+2026-11-26 03:04:54,363 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-d84126ac agent_version=7.3.0 status=400
+2026-11-26 03:04:59,388 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-fe3a4f96 agent_version=7.3.0 status=400
+2026-11-26 03:05:02,204 WARNING [ingest.validation] report rejected: unknown field 'telemetry_v2' at $.payload (schema agent-report/v3, strict) tenant=cust_orbit-energy agent_id=ag-cb170945 agent_version=7.3.0 status=400

@@ -1,0 +1,123 @@
+2026-11-22T23:00:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 13%/70% replicas=3 desired=3
+2026-11-22T23:00:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 60%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-22T23:10:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 12%/70% replicas=3 desired=3
+2026-11-22T23:10:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 43%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-22T23:13:59Z Warning Unhealthy  pod/scan-worker-3  Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-11-22T23:20:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 11%/70% replicas=3 desired=3
+2026-11-22T23:20:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 88%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-22T23:30:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 7%/70% replicas=3 desired=3
+2026-11-22T23:30:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 95%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-22T23:40:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 14%/70% replicas=3 desired=3
+2026-11-22T23:40:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 86%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-22T23:50:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 8%/70% replicas=3 desired=3
+2026-11-22T23:50:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 88%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T00:00:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 12%/70% replicas=3 desired=3
+2026-11-23T00:00:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 90%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T00:10:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 13%/70% replicas=3 desired=3
+2026-11-23T00:10:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 92%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T00:20:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 9%/70% replicas=3 desired=3
+2026-11-23T00:20:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 86%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T00:26:38Z Warning Unhealthy  pod/scan-worker-3  Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-11-23T00:30:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 10%/70% replicas=3 desired=3
+2026-11-23T00:30:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 94%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T00:37:37Z Normal  Pulling  pod/web-app-6f8b9d4c7-qx2lm  Pulling image "registry.local/web-app:2.8.0"
+2026-11-23T00:37:41Z Normal  Started  pod/web-app-6f8b9d4c7-qx2lm  Started container web-app
+2026-11-23T00:37:48Z Normal  Killing  pod/web-app-5d7f9c8b6-k2m4p  Stopping container web-app
+2026-11-23T00:37:49Z Normal  Pulling  pod/web-app-6f8b9d4c7-h5v9z  Pulling image "registry.local/web-app:2.8.0"
+2026-11-23T00:37:53Z Normal  Started  pod/web-app-6f8b9d4c7-h5v9z  Started container web-app
+2026-11-23T00:38:00Z Normal  Killing  pod/web-app-5d7f9c8b6-r8t1x  Stopping container web-app
+2026-11-23T00:38:01Z Normal  Pulling  pod/web-app-6f8b9d4c7-b1c6d  Pulling image "registry.local/web-app:2.8.0"
+2026-11-23T00:38:05Z Normal  Started  pod/web-app-6f8b9d4c7-b1c6d  Started container web-app
+2026-11-23T00:38:12Z Normal  Killing  pod/web-app-5d7f9c8b6-w3n7q  Stopping container web-app
+2026-11-23T00:38:12Z Normal  ScalingReplicaSet  deployment/web-app  Scaled down replica set web-app-5d7f9c8b6 to 0 from 1
+2026-11-23T00:38:22Z Warning Unhealthy  pod/scan-worker-3  Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-11-23T00:40:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 14%/70% replicas=3 desired=3
+2026-11-23T00:40:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 94%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T00:50:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 12%/70% replicas=3 desired=3
+2026-11-23T00:50:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 93%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T01:00:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 12%/70% replicas=3 desired=3
+2026-11-23T01:00:00Z Normal  SuccessfulCreate  cronjob/nightly-backup  Created job nightly-backup-29395675
+2026-11-23T01:00:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 96%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T01:10:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 14%/70% replicas=3 desired=3
+2026-11-23T01:10:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 97%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T01:20:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 11%/70% replicas=3 desired=3
+2026-11-23T01:20:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 86%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T01:30:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 14%/70% replicas=3 desired=3
+2026-11-23T01:30:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 85%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T01:33:32Z Warning Unhealthy  pod/scan-worker-3  Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-11-23T01:40:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 8%/70% replicas=3 desired=3
+2026-11-23T01:40:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 93%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T01:45:23Z Warning Unhealthy  pod/scan-worker-3  Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-11-23T01:50:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 10%/70% replicas=3 desired=3
+2026-11-23T01:50:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 89%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T01:59:28Z Warning Unhealthy  pod/scan-worker-3  Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-11-23T02:00:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 7%/70% replicas=3 desired=3
+2026-11-23T02:00:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 95%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T02:10:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 14%/70% replicas=3 desired=3
+2026-11-23T02:10:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 91%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T02:20:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 10%/70% replicas=3 desired=3
+2026-11-23T02:20:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 97%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T02:30:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 9%/70% replicas=3 desired=3
+2026-11-23T02:30:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 93%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T02:40:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 10%/70% replicas=3 desired=3
+2026-11-23T02:40:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 87%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T02:50:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 9%/70% replicas=3 desired=3
+2026-11-23T02:50:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 85%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T03:00:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 10%/70% replicas=3 desired=3
+2026-11-23T03:00:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 88%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T03:08:29Z Warning Unhealthy  pod/scan-worker-3  Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-11-23T03:10:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 7%/70% replicas=3 desired=3
+2026-11-23T03:10:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 94%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T03:20:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 7%/70% replicas=3 desired=3
+2026-11-23T03:20:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 95%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T03:25:36Z Warning Unhealthy  pod/scan-worker-3  Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-11-23T03:30:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 8%/70% replicas=3 desired=3
+2026-11-23T03:30:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 89%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T03:40:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 12%/70% replicas=3 desired=3
+2026-11-23T03:40:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 97%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T03:45:22Z Warning Unhealthy  pod/scan-worker-3  Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-11-23T03:48:08Z Warning Unhealthy  pod/scan-worker-3  Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-11-23T03:50:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 7%/70% replicas=3 desired=3
+2026-11-23T03:50:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 85%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T04:00:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 10%/70% replicas=3 desired=3
+2026-11-23T04:00:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 97%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T04:10:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 10%/70% replicas=3 desired=3
+2026-11-23T04:10:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 89%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T04:20:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 7%/70% replicas=3 desired=3
+2026-11-23T04:20:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 94%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T04:30:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 10%/70% replicas=3 desired=3
+2026-11-23T04:30:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 96%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T04:40:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 14%/70% replicas=3 desired=3
+2026-11-23T04:40:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 86%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T04:50:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 12%/70% replicas=3 desired=3
+2026-11-23T04:50:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 87%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T05:00:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 10%/70% replicas=3 desired=3
+2026-11-23T05:00:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 92%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T05:10:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 12%/70% replicas=3 desired=3
+2026-11-23T05:10:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 88%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T05:13:50Z Warning Unhealthy  pod/scan-worker-3  Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-11-23T05:20:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 10%/70% replicas=3 desired=3
+2026-11-23T05:20:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 86%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T05:30:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 7%/70% replicas=3 desired=3
+2026-11-23T05:30:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 90%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T05:35:43Z Warning Unhealthy  pod/scan-worker-3  Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-11-23T05:40:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 13%/70% replicas=3 desired=3
+2026-11-23T05:40:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 97%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T05:47:14Z Warning Unhealthy  pod/scan-worker-3  Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-11-23T05:50:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 9%/70% replicas=3 desired=3
+2026-11-23T05:50:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 87%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T06:00:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 8%/70% replicas=3 desired=3
+2026-11-23T06:00:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 96%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T06:10:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 7%/70% replicas=3 desired=3
+2026-11-23T06:10:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 94%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T06:11:31Z Warning Unhealthy  pod/scan-worker-3  Readiness probe failed: HTTP probe failed with statuscode: 503
+2026-11-23T06:20:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 10%/70% replicas=3 desired=3
+2026-11-23T06:20:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 96%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T06:30:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 9%/70% replicas=3 desired=3
+2026-11-23T06:30:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 94%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T06:40:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 7%/70% replicas=3 desired=3
+2026-11-23T06:40:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 92%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T06:50:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 11%/70% replicas=3 desired=3
+2026-11-23T06:50:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 92%/80% replicas=3 desired=3 (maxReplicas=3)
+2026-11-23T07:00:00Z Normal  HPAStatus  horizontalpodautoscaler/web-app  cpu 14%/70% replicas=3 desired=3
+2026-11-23T07:00:02Z Normal  HPAStatus  horizontalpodautoscaler/scan-worker  cpu 89%/80% replicas=3 desired=3 (maxReplicas=3)

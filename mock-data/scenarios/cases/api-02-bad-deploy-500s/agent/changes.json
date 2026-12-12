@@ -1,0 +1,16 @@
+[
+ {
+  "type": "DEPLOY",
+  "at": "2026-11-24T02:05:00Z",
+  "service": "assets-api",
+  "from_version": "4.7.3",
+  "to_version": "4.8.0",
+  "by": "ci-pipeline (auto-deploy on merge to main)",
+  "strategy": "rolling, maxUnavailable=0, maxSurge=1",
+  "changelog": [
+   "feat: expose risk_score_v2 in asset responses (behind flag assets_risk_score_v2, default ON)",
+   "migration 0142: add nullable column risk_score_v2",
+   "chore: bump jackson-databind 2.17.1 -> 2.17.2"
+  ]
+ }
+]

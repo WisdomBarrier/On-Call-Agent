@@ -1,0 +1,30 @@
+[
+ {
+  "id": "chg_7601",
+  "at": "2026-11-26T22:14:00Z",
+  "type": "CONFIG",
+  "service": "reports-service",
+  "key": "export_concurrency",
+  "from": "4",
+  "to": "6",
+  "by": "or.levi",
+  "ticket": "OPS-2342"
+ },
+ {
+  "id": "chg_7602",
+  "at": "2026-11-27T01:38:20Z",
+  "type": "DEPLOY",
+  "service": "assets-api",
+  "from_version": "4.12.1",
+  "to_version": "4.13.0",
+  "by": "ci-bot",
+  "pipeline": 8861,
+  "commits": [
+   "feat(assets): owner foreign key",
+   "chore: alembic 1.13.2 -> 1.13.3"
+  ],
+  "hooks": [
+   "pre-upgrade job/assets-migrate (alembic upgrade head)"
+  ]
+ }
+]

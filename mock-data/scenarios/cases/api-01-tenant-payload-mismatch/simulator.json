@@ -1,0 +1,498 @@
+{
+ "case_id": "api-01-tenant-payload-mismatch",
+ "kind": "scripted",
+ "action_time": "2026-11-21T03:43:00Z",
+ "incident_alert_ids": [
+  "wh_002",
+  "wh_003"
+ ],
+ "default": {
+  "effect": "NO_CHANGE",
+  "note": "Any catalog action not listed here leaves the system as it is."
+ },
+ "no_action": null,
+ "responses": [
+  {
+   "action": {
+    "type": "SET_FEATURE_FLAG",
+    "params": {
+     "flag": "api_payload_backward_compat",
+     "value": "true",
+     "customer": "tenant-x"
+    }
+   },
+   "action_text": "SET_FEATURE_FLAG api_payload_backward_compat=true customer=tenant-x",
+   "effect": "RECOVERY",
+   "note": "ה-API מקבל את הפורמט החדש; השגיאות יורדות תוך 3-5 דקות (ה-Agents שולחים שוב דיווחים שנכשלו)",
+   "series": [
+    {
+     "name": "http_4xx_rate_percent{tenant=tenant-x}",
+     "labels": {},
+     "selector": "http_4xx_rate_percent{tenant=tenant-x}",
+     "baseline": null,
+     "points": [
+      [
+       0,
+       38.5
+      ],
+      [
+       60,
+       16.73
+      ],
+      [
+       120,
+       7.27
+      ],
+      [
+       180,
+       3.16
+      ],
+      [
+       240,
+       1.37
+      ],
+      [
+       300,
+       0.6
+      ],
+      [
+       360,
+       0.6
+      ],
+      [
+       420,
+       0.6
+      ],
+      [
+       480,
+       0.6
+      ],
+      [
+       540,
+       0.6
+      ],
+      [
+       600,
+       0.6
+      ]
+     ]
+    },
+    {
+     "name": "http_5xx_rate_percent{tenant=tenant-x}",
+     "labels": {},
+     "selector": "http_5xx_rate_percent{tenant=tenant-x}",
+     "baseline": null,
+     "points": [
+      [
+       0,
+       4.2
+      ],
+      [
+       60,
+       1.83
+      ],
+      [
+       120,
+       0.79
+      ],
+      [
+       180,
+       0.34
+      ],
+      [
+       240,
+       0.15
+      ],
+      [
+       300,
+       0.07
+      ],
+      [
+       360,
+       0.05
+      ],
+      [
+       420,
+       0.05
+      ],
+      [
+       480,
+       0.05
+      ],
+      [
+       540,
+       0.05
+      ],
+      [
+       600,
+       0.05
+      ]
+     ]
+    }
+   ],
+   "alert_events": [
+    {
+     "offset_s": 600,
+     "kind": "INCIDENT_ALERTS_RESOLVED"
+    }
+   ]
+  },
+  {
+   "action": {
+    "type": "SET_CONFIG_VALUE",
+    "params": {
+     "key": "rate_limit_per_minute",
+     "value": 6000,
+     "customer": "tenant-x"
+    }
+   },
+   "action_text": "SET_CONFIG_VALUE rate_limit_per_minute=6000 customer=tenant-x",
+   "effect": "NO_CHANGE",
+   "note": "אין 429 בכלל, ולכן העלאת ה-Rate Limit לא משפיעה. הפריסה ממשיכה והשגיאות ממשיכות לעלות",
+   "series": [
+    {
+     "name": "http_4xx_rate_percent{tenant=tenant-x}",
+     "labels": {},
+     "selector": "http_4xx_rate_percent{tenant=tenant-x}",
+     "baseline": null,
+     "points": [
+      [
+       0,
+       38.5
+      ],
+      [
+       60,
+       39.2
+      ],
+      [
+       120,
+       39.9
+      ],
+      [
+       180,
+       40.6
+      ],
+      [
+       240,
+       41.3
+      ],
+      [
+       300,
+       42.0
+      ],
+      [
+       360,
+       42.7
+      ],
+      [
+       420,
+       43.4
+      ],
+      [
+       480,
+       44.1
+      ],
+      [
+       540,
+       44.8
+      ],
+      [
+       600,
+       45.0
+      ]
+     ]
+    },
+    {
+     "name": "http_5xx_rate_percent{tenant=tenant-x}",
+     "labels": {},
+     "selector": "http_5xx_rate_percent{tenant=tenant-x}",
+     "baseline": null,
+     "points": [
+      [
+       0,
+       4.2
+      ],
+      [
+       60,
+       4.28
+      ],
+      [
+       120,
+       4.36
+      ],
+      [
+       180,
+       4.44
+      ],
+      [
+       240,
+       4.52
+      ],
+      [
+       300,
+       4.6
+      ],
+      [
+       360,
+       4.68
+      ],
+      [
+       420,
+       4.76
+      ],
+      [
+       480,
+       4.84
+      ],
+      [
+       540,
+       4.92
+      ],
+      [
+       600,
+       5.0
+      ]
+     ]
+    }
+   ],
+   "alert_events": []
+  },
+  {
+   "action": {
+    "type": "RESTART_SERVICE",
+    "params": {
+     "service": "ingest-api"
+    }
+   },
+   "action_text": "RESTART_SERVICE ingest-api",
+   "effect": "NO_CHANGE",
+   "note": "ההפעלה מחדש לא משנה את הסכמה; קפיצה רגעית ב-5xx בזמן ההפעלה מחדש",
+   "series": [
+    {
+     "name": "http_4xx_rate_percent{tenant=tenant-x}",
+     "labels": {},
+     "selector": "http_4xx_rate_percent{tenant=tenant-x}",
+     "baseline": null,
+     "points": [
+      [
+       0,
+       38.5
+      ],
+      [
+       60,
+       39.2
+      ],
+      [
+       120,
+       39.9
+      ],
+      [
+       180,
+       40.6
+      ],
+      [
+       240,
+       41.3
+      ],
+      [
+       300,
+       42.0
+      ],
+      [
+       360,
+       42.7
+      ],
+      [
+       420,
+       43.4
+      ],
+      [
+       480,
+       44.1
+      ],
+      [
+       540,
+       44.8
+      ],
+      [
+       600,
+       45.0
+      ]
+     ]
+    },
+    {
+     "name": "http_5xx_rate_percent{tenant=tenant-x}",
+     "labels": {},
+     "selector": "http_5xx_rate_percent{tenant=tenant-x}",
+     "baseline": null,
+     "points": [
+      [
+       0,
+       4.2
+      ],
+      [
+       60,
+       9.0
+      ],
+      [
+       120,
+       4.36
+      ],
+      [
+       180,
+       4.44
+      ],
+      [
+       240,
+       4.52
+      ],
+      [
+       300,
+       4.6
+      ],
+      [
+       360,
+       4.68
+      ],
+      [
+       420,
+       4.76
+      ],
+      [
+       480,
+       4.84
+      ],
+      [
+       540,
+       4.92
+      ],
+      [
+       600,
+       5.0
+      ]
+     ]
+    }
+   ],
+   "alert_events": []
+  },
+  {
+   "action": {
+    "type": "PAUSE_ROLLOUT",
+    "params": {
+     "version": "7.3.0",
+     "customer": "tenant-x"
+    }
+   },
+   "action_text": "PAUSE_ROLLOUT version=7.3.0 customer=tenant-x",
+   "effect": "PARTIAL",
+   "note": "(פעולה שמסומנת 'בהמשך' בקטלוג) הפריסה נעצרת, אבל המכונות שכבר שודרגו ממשיכות להיכשל",
+   "series": [
+    {
+     "name": "http_4xx_rate_percent{tenant=tenant-x}",
+     "labels": {},
+     "selector": "http_4xx_rate_percent{tenant=tenant-x}",
+     "baseline": null,
+     "points": [
+      [
+       0,
+       38.5
+      ],
+      [
+       60,
+       38.5
+      ],
+      [
+       120,
+       38.5
+      ],
+      [
+       180,
+       38.5
+      ],
+      [
+       240,
+       38.5
+      ],
+      [
+       300,
+       38.5
+      ],
+      [
+       360,
+       38.5
+      ],
+      [
+       420,
+       38.5
+      ],
+      [
+       480,
+       38.5
+      ],
+      [
+       540,
+       38.5
+      ],
+      [
+       600,
+       38.5
+      ]
+     ]
+    },
+    {
+     "name": "http_5xx_rate_percent{tenant=tenant-x}",
+     "labels": {},
+     "selector": "http_5xx_rate_percent{tenant=tenant-x}",
+     "baseline": null,
+     "points": [
+      [
+       0,
+       4.2
+      ],
+      [
+       60,
+       4.2
+      ],
+      [
+       120,
+       4.2
+      ],
+      [
+       180,
+       4.2
+      ],
+      [
+       240,
+       4.2
+      ],
+      [
+       300,
+       4.2
+      ],
+      [
+       360,
+       4.2
+      ],
+      [
+       420,
+       4.2
+      ],
+      [
+       480,
+       4.2
+      ],
+      [
+       540,
+       4.2
+      ],
+      [
+       600,
+       4.2
+      ]
+     ]
+    }
+   ],
+   "alert_events": []
+  }
+ ]
+}

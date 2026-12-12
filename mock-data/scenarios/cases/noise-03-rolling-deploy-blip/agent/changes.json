@@ -1,0 +1,14 @@
+[
+ {
+  "type": "DEPLOY",
+  "at": "2026-11-25T22:00:30Z",
+  "service": "ingest-api",
+  "from_version": "2.14.1",
+  "to_version": "2.15.0",
+  "by": "release-train (scheduled)",
+  "strategy": "rolling, maxUnavailable=2, maxSurge=0",
+  "changelog": [
+   "perf: faster report deduplication"
+  ]
+ }
+]

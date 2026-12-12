@@ -1,0 +1,442 @@
+{
+ "generated_by": "mock-data/scenarios/build.py",
+ "cases": [
+  {
+   "id": "otel-baseline-quiet",
+   "title": "רבע שעה של מערכת תקינה",
+   "world": "otel-demo",
+   "source": "recorded",
+   "role": "test",
+   "plan_scenario": null,
+   "origin": "mock-data/sources/otel/cases/baseline-quiet",
+   "status": "converted",
+   "incidents": []
+  },
+  {
+   "id": "otel-downstream-unreachable",
+   "title": "שירות התזמור לא מגיע לשירות היעד אחרי שינוי קונפיגורציה",
+   "world": "otel-demo",
+   "source": "recorded",
+   "role": "test",
+   "plan_scenario": "תרחיש 1 בתוכנית (תקלת API בליבת המוצר)",
+   "origin": "mock-data/sources/otel/cases/downstream-unreachable",
+   "status": "converted",
+   "incidents": [
+    {
+     "verdict": "REAL",
+     "severity": "P1",
+     "routing": "PAGE"
+    },
+    {
+     "verdict": "REAL",
+     "severity": "P4",
+     "routing": "DASHBOARD"
+    }
+   ]
+  },
+  {
+   "id": "otel-ingest-consumer-dead",
+   "title": "צרכן Kafka עוזב את הקבוצה, וצנרת הקליטה נעצרת בשקט",
+   "world": "otel-demo",
+   "source": "recorded",
+   "role": "test",
+   "plan_scenario": "תרחיש 1 בתוכנית (צנרת הקליטה של דיווחי ה-Agents)",
+   "origin": "mock-data/sources/otel/cases/ingest-consumer-dead",
+   "status": "converted",
+   "incidents": [
+    {
+     "verdict": "REAL",
+     "severity": "P1",
+     "routing": "PAGE"
+    },
+    {
+     "verdict": "FALSE_POSITIVE",
+     "severity": "P4",
+     "routing": "AUTO_CLOSE"
+    },
+    {
+     "verdict": "FALSE_POSITIVE",
+     "severity": "P4",
+     "routing": "AUTO_CLOSE"
+    }
+   ]
+  },
+  {
+   "id": "otel-noise-low-impact-errors",
+   "title": "שגיאות ברכיב משני (פרסומות) בלי השפעה על הליבה",
+   "world": "otel-demo",
+   "source": "recorded",
+   "role": "test",
+   "plan_scenario": null,
+   "origin": "mock-data/sources/otel/cases/noise-low-impact-errors",
+   "status": "converted",
+   "incidents": [
+    {
+     "verdict": "REAL",
+     "severity": "P4",
+     "routing": "DASHBOARD"
+    }
+   ]
+  },
+  {
+   "id": "otel-scoring-cache-leak",
+   "title": "דליפת זיכרון במנוע הדירוג: קריסה על OOM כל כ-2.5 דקות",
+   "world": "otel-demo",
+   "source": "recorded",
+   "role": "test",
+   "plan_scenario": "תרחיש דליפת זיכרון (Hotfix מול Remediation)",
+   "origin": "mock-data/sources/otel/cases/scoring-cache-leak",
+   "status": "converted",
+   "incidents": [
+    {
+     "verdict": "REAL",
+     "severity": "P2",
+     "routing": "PAGE"
+    },
+    {
+     "verdict": "REAL",
+     "severity": "P4",
+     "routing": "DASHBOARD"
+    }
+   ]
+  },
+  {
+   "id": "otel-single-entity-errors",
+   "title": "שגיאות שמרוכזות בישות אחת, עם הודעת שגיאה שנראית כמו תקלת DB",
+   "world": "otel-demo",
+   "source": "recorded",
+   "role": "test",
+   "plan_scenario": "תרחיש 2 בתוכנית (המקביל הקרוב: ישות אחת במקום לקוח אחד)",
+   "origin": "mock-data/sources/otel/cases/single-entity-errors",
+   "status": "converted",
+   "incidents": [
+    {
+     "verdict": "REAL",
+     "severity": "P2",
+     "routing": "PAGE"
+    }
+   ]
+  },
+  {
+   "id": "otel-traffic-flood",
+   "title": "קפיצה בתנועה פי 2 עד 3, שהמערכת בולעת בלי פגיעה",
+   "world": "otel-demo",
+   "source": "recorded",
+   "role": "test",
+   "plan_scenario": null,
+   "origin": "mock-data/sources/otel/cases/traffic-flood",
+   "status": "converted",
+   "incidents": [
+    {
+     "verdict": "REAL",
+     "severity": "P4",
+     "routing": "DASHBOARD"
+    }
+   ]
+  },
+  {
+   "id": "db-1a-reindex-noise",
+   "title": "קפיצת IOPS ב-DB בזמן Reindex מתוזמן (רעש)",
+   "world": "secops-demo",
+   "source": "generated",
+   "role": "dev",
+   "plan_scenario": null,
+   "origin": "mock-data/sources/db/1a-reindex-noise",
+   "status": "converted",
+   "incidents": [
+    {
+     "verdict": "FALSE_POSITIVE",
+     "severity": "P4",
+     "routing": "AUTO_CLOSE"
+    }
+   ]
+  },
+  {
+   "id": "db-1b-table-lock",
+   "title": "מיגרציה נועלת את טבלת assets וחונקת את ה-DB",
+   "world": "secops-demo",
+   "source": "generated",
+   "role": "demo",
+   "plan_scenario": "תרחיש 1 בתוכנית",
+   "origin": "mock-data/sources/db/1b-table-lock",
+   "status": "converted",
+   "incidents": [
+    {
+     "verdict": "REAL",
+     "severity": "P1",
+     "routing": "PAGE"
+    }
+   ]
+  },
+  {
+   "id": "latency-3a-backup-noise",
+   "title": "קפיצת p95 בזמן הגיבוי הלילי (רעש)",
+   "world": "secops-demo",
+   "source": "generated",
+   "role": "demo",
+   "plan_scenario": "תרחיש 3א בתוכנית",
+   "origin": "mock-data/sources/latency/3a-backup-noise",
+   "status": "converted",
+   "incidents": [
+    {
+     "verdict": "FALSE_POSITIVE",
+     "severity": "P4",
+     "routing": "AUTO_CLOSE"
+    }
+   ]
+  },
+  {
+   "id": "latency-3b-bundle",
+   "title": "הדשבורד איטי אחרי Deploy שהכפיל את ה-Bundle",
+   "world": "secops-demo",
+   "source": "generated",
+   "role": "demo",
+   "plan_scenario": "תרחיש 3ב בתוכנית",
+   "origin": "mock-data/sources/latency/3b-bundle",
+   "status": "converted",
+   "incidents": [
+    {
+     "verdict": "REAL",
+     "severity": "P3",
+     "routing": "DASHBOARD"
+    }
+   ]
+  },
+  {
+   "id": "secops-2-agent-payload",
+   "title": "גרסת Agent חדשה נדחית ב-API אצל לקוח אחד",
+   "world": "secops-demo",
+   "source": "generated",
+   "role": "demo",
+   "plan_scenario": "תרחיש 2 בתוכנית",
+   "origin": "mock-data/sources/secops-extra/2-agent-payload-mismatch",
+   "status": "draft",
+   "incidents": [
+    {
+     "verdict": "REAL",
+     "severity": "P2",
+     "routing": "PAGE"
+    }
+   ]
+  },
+  {
+   "id": "db-1c-lock-relapse",
+   "title": "נעילת מיגרציה שחוזרת אחרי ביטול הסשן",
+   "world": "secops-demo",
+   "source": "generated",
+   "role": "test",
+   "plan_scenario": "כישלון Hotfix כפול (תוכנית: מסלול כישלון)",
+   "origin": "mock-data/sources/secops-extra/1c-migration-lock-relapse",
+   "status": "draft",
+   "incidents": [
+    {
+     "verdict": "REAL",
+     "severity": "P1",
+     "routing": "PAGE"
+    }
+   ]
+  },
+  {
+   "id": "deploy-429-rollout",
+   "title": "גרסת Gateway עם Rate limit חדש עברה את ה-Rollout כי 429 לא נספר",
+   "world": "secops-demo",
+   "source": "generated",
+   "role": "dev",
+   "plan_scenario": null,
+   "origin": "mock-data/sources/secops-extra/deploy-429-rollout",
+   "status": "draft",
+   "incidents": [
+    {
+     "verdict": "REAL",
+     "severity": "P2",
+     "routing": "PAGE"
+    }
+   ]
+  },
+  {
+   "id": "api-01-tenant-payload-mismatch",
+   "title": "שגיאות API מרוכזות אצל לקוח אחד אחרי שדרוג Agent",
+   "world": "api-mock",
+   "source": "generated",
+   "role": "dev",
+   "plan_scenario": "תרחיש 2 בתוכנית (גרסת api-mock; בדמו: secops-2-agent-payload)",
+   "origin": "mock-data/sources/api/cases/api-01-tenant-payload-mismatch",
+   "status": "converted",
+   "incidents": [
+    {
+     "verdict": "REAL",
+     "severity": "P2",
+     "routing": "PAGE"
+    },
+    {
+     "verdict": "FALSE_POSITIVE",
+     "severity": "P4",
+     "routing": "AUTO_CLOSE"
+    }
+   ]
+  },
+  {
+   "id": "api-02-bad-deploy-500s",
+   "title": "Deploy שבור: 500 לכל הלקוחות ב-assets-api",
+   "world": "api-mock",
+   "source": "generated",
+   "role": "dev",
+   "plan_scenario": null,
+   "origin": "mock-data/sources/api/cases/api-02-bad-deploy-500s",
+   "status": "converted",
+   "incidents": [
+    {
+     "verdict": "REAL",
+     "severity": "P1",
+     "routing": "PAGE"
+    }
+   ]
+  },
+  {
+   "id": "api-03-heap-exhaustion-504",
+   "title": "דליפת זיכרון ב-dashboard-api: GC ארוך, 504 ו-503",
+   "world": "api-mock",
+   "source": "generated",
+   "role": "dev",
+   "plan_scenario": null,
+   "origin": "mock-data/sources/api/cases/api-03-heap-exhaustion-504",
+   "status": "converted",
+   "incidents": [
+    {
+     "verdict": "REAL",
+     "severity": "P1",
+     "routing": "PAGE"
+    }
+   ]
+  },
+  {
+   "id": "api-04-rate-limit-misconfig-429",
+   "title": "Rate Limit שגוי: 429 לרוב הלקוחות וסערת Retries",
+   "world": "api-mock",
+   "source": "generated",
+   "role": "dev",
+   "plan_scenario": null,
+   "origin": "mock-data/sources/api/cases/api-04-rate-limit-misconfig-429",
+   "status": "converted",
+   "incidents": [
+    {
+     "verdict": "REAL",
+     "severity": "P1",
+     "routing": "PAGE"
+    }
+   ]
+  },
+  {
+   "id": "api-05-expired-tls-cert",
+   "title": "תעודת TLS פגה ב-API הציבורי",
+   "world": "api-mock",
+   "source": "generated",
+   "role": "dev",
+   "plan_scenario": null,
+   "origin": "mock-data/sources/api/cases/api-05-expired-tls-cert",
+   "status": "converted",
+   "incidents": [
+    {
+     "verdict": "REAL",
+     "severity": "P1",
+     "routing": "PAGE"
+    }
+   ]
+  },
+  {
+   "id": "noise-01-low-volume-error-rate",
+   "title": "קפיצה באחוז השגיאות בתנועה נמוכה",
+   "world": "api-mock",
+   "source": "generated",
+   "role": "dev",
+   "plan_scenario": null,
+   "origin": "mock-data/sources/api/cases/noise-01-low-volume-error-rate",
+   "status": "converted",
+   "incidents": [
+    {
+     "verdict": "FALSE_POSITIVE",
+     "severity": "P4",
+     "routing": "AUTO_CLOSE"
+    }
+   ]
+  },
+  {
+   "id": "noise-02-scanner-404-burst",
+   "title": "פרץ 404 מסורק נתיבים",
+   "world": "api-mock",
+   "source": "generated",
+   "role": "dev",
+   "plan_scenario": null,
+   "origin": "mock-data/sources/api/cases/noise-02-scanner-404-burst",
+   "status": "converted",
+   "incidents": [
+    {
+     "verdict": "FALSE_POSITIVE",
+     "severity": "P4",
+     "routing": "AUTO_CLOSE"
+    }
+   ]
+  },
+  {
+   "id": "noise-03-rolling-deploy-blip",
+   "title": "קפיצת 503 קצרה בזמן Deploy מתוזמן",
+   "world": "api-mock",
+   "source": "generated",
+   "role": "dev",
+   "plan_scenario": null,
+   "origin": "mock-data/sources/api/cases/noise-03-rolling-deploy-blip",
+   "status": "converted",
+   "incidents": [
+    {
+     "verdict": "FALSE_POSITIVE",
+     "severity": "P4",
+     "routing": "AUTO_CLOSE"
+    }
+   ]
+  },
+  {
+   "id": "noise-04-staging-load-test",
+   "title": "בדיקת עומס ב-staging מפעילה מוניטור של prod",
+   "world": "api-mock",
+   "source": "generated",
+   "role": "dev",
+   "plan_scenario": null,
+   "origin": "mock-data/sources/api/cases/noise-04-staging-load-test",
+   "status": "converted",
+   "incidents": [
+    {
+     "verdict": "FALSE_POSITIVE",
+     "severity": "P4",
+     "routing": "AUTO_CLOSE"
+    }
+   ]
+  },
+  {
+   "id": "noise-05-synthetic-single-location",
+   "title": "בדיקת Synthetic נכשלת ממיקום אחד בלבד",
+   "world": "api-mock",
+   "source": "generated",
+   "role": "dev",
+   "plan_scenario": null,
+   "origin": "mock-data/sources/api/cases/noise-05-synthetic-single-location",
+   "status": "converted",
+   "incidents": [
+    {
+     "verdict": "FALSE_POSITIVE",
+     "severity": "P1",
+     "routing": "PAGE"
+    }
+   ]
+  }
+ ],
+ "pending": [
+  {
+   "id": "deployment-other-runs",
+   "world": "secops-demo",
+   "origin": "mock-data/sources/deployment/Deployment.ipynb",
+   "status": "pending",
+   "what_exists": "rolling_429_ignored is now the draft case deploy-429-rollout (built by mock-data/sources/secops-extra/generate.py, which runs the notebook code with a fixed seed and clock). Four runs are not used yet: canary_502_3s, jwt_401_spike, skewed_regions_eu_west, healthy_full_rollout.",
+   "suggested_use": "canary_502_3s as a case where the canary gate worked (FALSE_POSITIVE / already rolled back); healthy_full_rollout as a harmless deploy record (red herring) in changes.json of other cases."
+  }
+ ]
+}

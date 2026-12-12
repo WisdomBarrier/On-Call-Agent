@@ -1,0 +1,14 @@
+{
+ "id": "otel-traffic-flood",
+ "title": "קפיצה בתנועה פי 2 עד 3, שהמערכת בולעת בלי פגיעה",
+ "world": "otel-demo",
+ "source": "recorded",
+ "role": "test",
+ "plan_scenario": null,
+ "origin": "mock-data/sources/otel/cases/traffic-flood",
+ "window": {
+  "from": "2026-12-06T23:30:48.666Z",
+  "to": "2026-12-06T23:42:48.671Z"
+ },
+ "agent_view_cutoff": "2026-12-06T23:42:48.671Z"
+}

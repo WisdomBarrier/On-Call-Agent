@@ -1,0 +1,14 @@
+{
+ "id": "noise-03-rolling-deploy-blip",
+ "title": "קפיצת 503 קצרה בזמן Deploy מתוזמן",
+ "world": "api-mock",
+ "source": "generated",
+ "role": "dev",
+ "plan_scenario": null,
+ "origin": "mock-data/sources/api/cases/noise-03-rolling-deploy-blip",
+ "window": {
+  "from": "2026-11-25T21:58:00Z",
+  "to": "2026-11-25T22:08:00Z"
+ },
+ "agent_view_cutoff": "2026-11-25T22:08:00Z"
+}

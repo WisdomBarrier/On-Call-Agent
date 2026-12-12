@@ -1,0 +1,152 @@
+{
+ "case_id": "api-05-expired-tls-cert",
+ "kind": "scripted",
+ "action_time": "2026-12-01T00:10:00Z",
+ "incident_alert_ids": [
+  "wh_001",
+  "wh_002",
+  "wh_003"
+ ],
+ "default": {
+  "effect": "NO_CHANGE",
+  "note": "Any catalog action not listed here leaves the system as it is."
+ },
+ "no_action": null,
+ "responses": [
+  {
+   "action": {
+    "type": "RESTART_SERVICE",
+    "params": {
+     "service": "api-gateway"
+    }
+   },
+   "action_text": "RESTART_SERVICE api-gateway",
+   "effect": "NO_CHANGE",
+   "note": "התעודה נשארת אותה תעודה",
+   "series": [
+    {
+     "name": "http_requests_per_min{listener=public}",
+     "labels": {},
+     "selector": "http_requests_per_min{listener=public}",
+     "baseline": null,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       0
+      ],
+      [
+       120,
+       0
+      ],
+      [
+       180,
+       0
+      ],
+      [
+       240,
+       0
+      ],
+      [
+       300,
+       0
+      ],
+      [
+       360,
+       0
+      ],
+      [
+       420,
+       0
+      ],
+      [
+       480,
+       0
+      ],
+      [
+       540,
+       0
+      ],
+      [
+       600,
+       0
+      ]
+     ]
+    }
+   ],
+   "alert_events": []
+  },
+  {
+   "action": {
+    "type": "MANUAL",
+    "params": {}
+   },
+   "action_text": "MANUAL renew certificate",
+   "effect": "RECOVERY",
+   "note": "טיפול ידני של התורן: חידוש התעודה וטעינה ב-Gateway. ה-Agents חוזרים ושולחים את מה שנצבר",
+   "series": [
+    {
+     "name": "http_requests_per_min{listener=public}",
+     "labels": {},
+     "selector": "http_requests_per_min{listener=public}",
+     "baseline": null,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       60,
+       2100
+      ],
+      [
+       120,
+       9800
+      ],
+      [
+       180,
+       11200
+      ],
+      [
+       240,
+       8400
+      ],
+      [
+       300,
+       6900
+      ],
+      [
+       360,
+       6300
+      ],
+      [
+       420,
+       6300
+      ],
+      [
+       480,
+       6300
+      ],
+      [
+       540,
+       6300
+      ],
+      [
+       600,
+       6300
+      ]
+     ]
+    }
+   ],
+   "alert_events": [
+    {
+     "offset_s": 600,
+     "kind": "INCIDENT_ALERTS_RESOLVED"
+    }
+   ]
+  }
+ ]
+}

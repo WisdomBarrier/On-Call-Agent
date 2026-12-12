@@ -1,0 +1,41 @@
+{
+ "case_id": "noise-01-low-volume-error-rate",
+ "title": "קפיצה באחוז השגיאות בתנועה נמוכה",
+ "plan_scenario": null,
+ "what_it_tests": [
+  "רצפת נפח: 3 שגיאות מתוך 11 אינן אירוע",
+  "התראת Triggered ו-Recovered על אותו מוניטור"
+ ],
+ "incidents": [
+  {
+   "alerts": [
+    "datadog 04:13:05 (Triggered)",
+    "datadog 04:15:05 (Recovered)"
+   ],
+   "verdict": "FALSE_POSITIVE",
+   "classification_confidence_min": "HIGH",
+   "severity": "P4",
+   "impact_scope": "INTERNAL",
+   "routing": "AUTO_CLOSE",
+   "suspected_fp": false,
+   "noise_pattern_id": "noise_low_volume_error_rate",
+   "key_evidence": [
+    "3 שגיאות בלבד, מתוך 11 בקשות בדקה",
+    "שירות פנימי בלי השפעה על לקוחות",
+    "ה-Scheduler הריץ שוב את 3 העבודות והן הצליחו",
+    "המוניטור התאושש לבד תוך 2 דקות"
+   ],
+   "correct_hotfix": null,
+   "recovered_alert_note": "התראת ה-Recovered מצטרפת לאותו אירוע ולא פותחת אירוע חדש"
+  }
+ ],
+ "noise_counter": {
+  "alerts_received": 2,
+  "incidents_opened": 1,
+  "auto_closed": 1,
+  "pages": 0
+ },
+ "world": "api-mock",
+ "source": "generated",
+ "other_alerts": []
+}

@@ -1,0 +1,8 @@
+[
+ {
+  "at": "2026-12-06T21:33:01.973Z",
+  "type": "CONFIG",
+  "service": "flagd",
+  "summary": "flagd: adFailure -> on"
+ }
+]

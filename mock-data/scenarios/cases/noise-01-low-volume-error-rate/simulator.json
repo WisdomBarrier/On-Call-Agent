@@ -1,0 +1,15 @@
+{
+ "case_id": "noise-01-low-volume-error-rate",
+ "kind": "scripted",
+ "action_time": "2026-11-22T04:18:00Z",
+ "incident_alert_ids": [
+  "wh_001",
+  "wh_002"
+ ],
+ "default": {
+  "effect": "NO_CHANGE",
+  "note": "Any catalog action not listed here leaves the system as it is."
+ },
+ "no_action": null,
+ "responses": []
+}

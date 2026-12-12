@@ -1,0 +1,397 @@
+{
+ "case_id": "api-02-bad-deploy-500s",
+ "kind": "scripted",
+ "action_time": "2026-11-24T02:15:00Z",
+ "incident_alert_ids": [
+  "wh_001",
+  "wh_002",
+  "wh_003"
+ ],
+ "default": {
+  "effect": "NO_CHANGE",
+  "note": "Any catalog action not listed here leaves the system as it is."
+ },
+ "no_action": null,
+ "responses": [
+  {
+   "action": {
+    "type": "SET_FEATURE_FLAG",
+    "params": {
+     "flag": "assets_risk_score_v2",
+     "value": "false",
+     "customer": "null"
+    }
+   },
+   "action_text": "SET_FEATURE_FLAG assets_risk_score_v2=false customer=null",
+   "effect": "RECOVERY",
+   "note": "הדגל נטען מחדש בלי Restart; השגיאות יורדות תוך דקה",
+   "series": [
+    {
+     "name": "http_5xx_rate_percent",
+     "labels": {
+      "service": "assets-api"
+     },
+     "selector": "http_5xx_rate_percent{service=assets-api}",
+     "baseline": 0.1,
+     "points": [
+      [
+       0,
+       60.5
+      ],
+      [
+       60,
+       0.1
+      ],
+      [
+       120,
+       0.1
+      ],
+      [
+       180,
+       0.1
+      ],
+      [
+       240,
+       0.1
+      ],
+      [
+       300,
+       0.1
+      ],
+      [
+       360,
+       0.1
+      ],
+      [
+       420,
+       0.1
+      ],
+      [
+       480,
+       0.1
+      ],
+      [
+       540,
+       0.1
+      ],
+      [
+       600,
+       0.1
+      ]
+     ]
+    },
+    {
+     "name": "http_5xx_rate_percent",
+     "labels": {
+      "service": "dashboard-api"
+     },
+     "selector": "http_5xx_rate_percent{service=dashboard-api}",
+     "baseline": 0.15,
+     "points": [
+      [
+       0,
+       27.3
+      ],
+      [
+       60,
+       0.1
+      ],
+      [
+       120,
+       0.1
+      ],
+      [
+       180,
+       0.1
+      ],
+      [
+       240,
+       0.1
+      ],
+      [
+       300,
+       0.1
+      ],
+      [
+       360,
+       0.1
+      ],
+      [
+       420,
+       0.1
+      ],
+      [
+       480,
+       0.1
+      ],
+      [
+       540,
+       0.1
+      ],
+      [
+       600,
+       0.1
+      ]
+     ]
+    }
+   ],
+   "alert_events": [
+    {
+     "offset_s": 60,
+     "kind": "INCIDENT_ALERTS_RESOLVED"
+    }
+   ]
+  },
+  {
+   "action": {
+    "type": "ROLLBACK_DEPLOY",
+    "params": {
+     "service": "assets-api",
+     "from_version": "4.8.0",
+     "to_version": "4.7.3"
+    }
+   },
+   "action_text": "ROLLBACK_DEPLOY assets-api 4.8.0->4.7.3",
+   "effect": "RECOVERY",
+   "note": "Rolling rollback; השגיאות יורדות בהדרגה תוך כ-3 דקות",
+   "series": [
+    {
+     "name": "http_5xx_rate_percent",
+     "labels": {
+      "service": "assets-api"
+     },
+     "selector": "http_5xx_rate_percent{service=assets-api}",
+     "baseline": 0.1,
+     "points": [
+      [
+       0,
+       60.5
+      ],
+      [
+       60,
+       38.5
+      ],
+      [
+       120,
+       16.5
+      ],
+      [
+       180,
+       0.1
+      ],
+      [
+       240,
+       0.1
+      ],
+      [
+       300,
+       0.1
+      ],
+      [
+       360,
+       0.1
+      ],
+      [
+       420,
+       0.1
+      ],
+      [
+       480,
+       0.1
+      ],
+      [
+       540,
+       0.1
+      ],
+      [
+       600,
+       0.1
+      ]
+     ]
+    },
+    {
+     "name": "http_5xx_rate_percent",
+     "labels": {
+      "service": "dashboard-api"
+     },
+     "selector": "http_5xx_rate_percent{service=dashboard-api}",
+     "baseline": 0.15,
+     "points": [
+      [
+       0,
+       27.3
+      ],
+      [
+       60,
+       17.3
+      ],
+      [
+       120,
+       7.3
+      ],
+      [
+       180,
+       0.1
+      ],
+      [
+       240,
+       0.1
+      ],
+      [
+       300,
+       0.1
+      ],
+      [
+       360,
+       0.1
+      ],
+      [
+       420,
+       0.1
+      ],
+      [
+       480,
+       0.1
+      ],
+      [
+       540,
+       0.1
+      ],
+      [
+       600,
+       0.1
+      ]
+     ]
+    }
+   ],
+   "alert_events": [
+    {
+     "offset_s": 180,
+     "kind": "INCIDENT_ALERTS_RESOLVED"
+    }
+   ]
+  },
+  {
+   "action": {
+    "type": "RESTART_SERVICE",
+    "params": {
+     "service": "assets-api"
+    }
+   },
+   "action_text": "RESTART_SERVICE assets-api",
+   "effect": "NO_CHANGE",
+   "note": "הפודים עולים מחדש עם אותה גרסה ואותו דגל",
+   "series": [
+    {
+     "name": "http_5xx_rate_percent",
+     "labels": {
+      "service": "assets-api"
+     },
+     "selector": "http_5xx_rate_percent{service=assets-api}",
+     "baseline": 0.1,
+     "points": [
+      [
+       0,
+       60.5
+      ],
+      [
+       60,
+       60.5
+      ],
+      [
+       120,
+       60.5
+      ],
+      [
+       180,
+       60.5
+      ],
+      [
+       240,
+       60.5
+      ],
+      [
+       300,
+       60.5
+      ],
+      [
+       360,
+       60.5
+      ],
+      [
+       420,
+       60.5
+      ],
+      [
+       480,
+       60.5
+      ],
+      [
+       540,
+       60.5
+      ],
+      [
+       600,
+       60.5
+      ]
+     ]
+    },
+    {
+     "name": "http_5xx_rate_percent",
+     "labels": {
+      "service": "dashboard-api"
+     },
+     "selector": "http_5xx_rate_percent{service=dashboard-api}",
+     "baseline": 0.15,
+     "points": [
+      [
+       0,
+       27.3
+      ],
+      [
+       60,
+       27.3
+      ],
+      [
+       120,
+       27.3
+      ],
+      [
+       180,
+       27.3
+      ],
+      [
+       240,
+       27.3
+      ],
+      [
+       300,
+       27.3
+      ],
+      [
+       360,
+       27.3
+      ],
+      [
+       420,
+       27.3
+      ],
+      [
+       480,
+       27.3
+      ],
+      [
+       540,
+       27.3
+      ],
+      [
+       600,
+       27.3
+      ]
+     ]
+    }
+   ],
+   "alert_events": []
+  }
+ ]
+}

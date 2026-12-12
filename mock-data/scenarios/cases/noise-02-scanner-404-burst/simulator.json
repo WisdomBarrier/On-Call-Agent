@@ -1,0 +1,14 @@
+{
+ "case_id": "noise-02-scanner-404-burst",
+ "kind": "scripted",
+ "action_time": "2026-11-23T02:42:00Z",
+ "incident_alert_ids": [
+  "wh_001"
+ ],
+ "default": {
+  "effect": "NO_CHANGE",
+  "note": "Any catalog action not listed here leaves the system as it is."
+ },
+ "no_action": null,
+ "responses": []
+}

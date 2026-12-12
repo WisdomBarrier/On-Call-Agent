@@ -1,0 +1,14 @@
+{
+ "id": "otel-single-entity-errors",
+ "title": "שגיאות שמרוכזות בישות אחת, עם הודעת שגיאה שנראית כמו תקלת DB",
+ "world": "otel-demo",
+ "source": "recorded",
+ "role": "test",
+ "plan_scenario": "תרחיש 2 בתוכנית (המקביל הקרוב: ישות אחת במקום לקוח אחד)",
+ "origin": "mock-data/sources/otel/cases/single-entity-errors",
+ "window": {
+  "from": "2026-12-06T22:07:19.819Z",
+  "to": "2026-12-06T22:18:22.661Z"
+ },
+ "agent_view_cutoff": "2026-12-06T22:18:22.661Z"
+}

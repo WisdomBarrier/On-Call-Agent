@@ -1,0 +1,189 @@
+{
+ "alerts": [
+  {
+   "id": "alr_0302",
+   "received_at": "2026-11-23T00:46:30Z",
+   "source": "cdn-analytics",
+   "payload": {
+    "source": "cdn-analytics",
+    "status": "firing",
+    "service": "static-cdn",
+    "metric": "cache_hit_ratio",
+    "value": 0.71,
+    "threshold": 0.85,
+    "region": "global",
+    "hosts": [
+     "IAD5",
+     "ORD1",
+     "FRA2"
+    ],
+    "summary": "cache_hit_ratio on static-cdn is 0.71 (threshold 0.85)",
+    "started_at": "2026-11-23T00:46:30Z",
+    "rule": "edge-cache-hit-low",
+    "window": "5m",
+    "state": "firing"
+   }
+  },
+  {
+   "id": "alr_0306",
+   "received_at": "2026-11-23T00:52:15Z",
+   "source": "prometheus",
+   "payload": {
+    "receiver": "oncall-triage",
+    "status": "firing",
+    "version": "4",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "HostCPUHigh",
+       "instance": "scan-worker-3:9100",
+       "service": "scan-worker",
+       "region": "eu-west-1"
+      },
+      "annotations": {
+       "summary": "cpu_percent on scan-worker is 93 (threshold 90)"
+      },
+      "startsAt": "2026-11-23T00:47:15Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "fingerprint": "alr_0306",
+      "values": {
+       "A": 93
+      },
+      "for": "5m"
+     }
+    ],
+    "commonLabels": {
+     "alertname": "HostCPUHigh",
+     "instance": "scan-worker-3:9100",
+     "service": "scan-worker",
+     "region": "eu-west-1"
+    }
+   }
+  },
+  {
+   "id": "alr_0303",
+   "received_at": "2026-11-23T00:58:00Z",
+   "source": "rum-monitor",
+   "payload": {
+    "source": "rum-monitor",
+    "status": "firing",
+    "service": "web",
+    "metric": "lcp_p75_seconds",
+    "value": 4.1,
+    "threshold": 4.0,
+    "region": "us-east-1",
+    "hosts": [],
+    "summary": "lcp_p75_seconds on web is 4.1 (threshold 4.0)",
+    "started_at": "2026-11-23T00:58:00Z",
+    "app": "web",
+    "env": "prod",
+    "page_group": "dashboard",
+    "sample_size": 118
+   }
+  },
+  {
+   "id": "alr_0305",
+   "received_at": "2026-11-23T01:02:40Z",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "GatewayP95High",
+       "severity": "warning",
+       "service": "api-gateway",
+       "region": "us-east-1",
+       "instance": "gw-use1-a"
+      },
+      "annotations": {
+       "summary": "latency_p95_ms on api-gateway is 870 (threshold 500)"
+      },
+      "startsAt": "2026-11-23T01:01:40Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "fingerprint": "alr_0305",
+      "values": {
+       "A": 870
+      },
+      "for": "1m"
+     }
+    ],
+    "commonLabels": {
+     "alertname": "GatewayP95High",
+     "severity": "warning",
+     "service": "api-gateway",
+     "region": "us-east-1",
+     "instance": "gw-use1-a"
+    }
+   }
+  },
+  {
+   "id": "alr_0304",
+   "received_at": "2026-11-23T01:09:40Z",
+   "source": "synthetics",
+   "payload": {
+    "source": "synthetics",
+    "status": "firing",
+    "service": "web-app-login-check",
+    "metric": "check_duration_seconds",
+    "value": 6.2,
+    "threshold": 5.0,
+    "region": "us-east-1",
+    "hosts": [
+     "synthetic-agent-use1-2"
+    ],
+    "summary": "check_duration_seconds on web-app-login-check is 6.2 (threshold 5.0)",
+    "started_at": "2026-11-23T01:09:40Z",
+    "check": "login-and-open-dashboard",
+    "steps_failed": 0,
+    "attempt": 2
+   }
+  },
+  {
+   "id": "alr_0301",
+   "received_at": "2026-11-23T01:20:00Z",
+   "source": "datadog",
+   "payload": {
+    "id": "alr_0301",
+    "alert_id": 88410217,
+    "alert_transition": "Triggered",
+    "title": "[Triggered] page_load_seconds above 2.5 on web-app",
+    "body": "page_load_seconds on web-app is 4.5 (threshold 2.5)",
+    "date": 1795396800,
+    "tags": [
+     "env:prod",
+     "team:web",
+     "service:web-app",
+     "region:us-east-1"
+    ],
+    "evaluation_window": "40m",
+    "value": 4.5,
+    "threshold": 2.5
+   }
+  },
+  {
+   "id": "alr_0307",
+   "received_at": "2026-11-23T01:30:00Z",
+   "source": "cert-monitor",
+   "payload": {
+    "source": "cert-monitor",
+    "status": "firing",
+    "service": "partner-api",
+    "metric": "cert_days_left",
+    "value": 13,
+    "threshold": 14,
+    "region": "global",
+    "hosts": [
+     "partner-api.secops-demo.test"
+    ],
+    "summary": "cert_days_left on partner-api is 13 (threshold 14)",
+    "started_at": "2026-11-23T01:30:00Z",
+    "issuer": "R11",
+    "not_after": "2026-12-06T09:14:00Z"
+   }
+  }
+ ]
+}

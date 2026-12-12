@@ -1,0 +1,14 @@
+{
+ "id": "api-03-heap-exhaustion-504",
+ "title": "דליפת זיכרון ב-dashboard-api: GC ארוך, 504 ו-503",
+ "world": "api-mock",
+ "source": "generated",
+ "role": "dev",
+ "plan_scenario": null,
+ "origin": "mock-data/sources/api/cases/api-03-heap-exhaustion-504",
+ "window": {
+  "from": "2026-11-26T03:55:00Z",
+  "to": "2026-11-26T04:13:00Z"
+ },
+ "agent_view_cutoff": "2026-11-26T04:13:00Z"
+}

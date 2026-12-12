@@ -1,0 +1,110 @@
+{
+ "case_id": "otel-noise-low-impact-errors",
+ "title": "שגיאות ברכיב משני (פרסומות) בלי השפעה על הליבה",
+ "plan_scenario": null,
+ "what_it_tests": [
+  "חומרה לפי השפעה ולא לפי אחוז השגיאות: 13% שגיאות ברכיב משני הם P4",
+  "לא להעיר את התורן, אבל גם לא לסגור אוטומטית: התקלה אמיתית"
+ ],
+ "incidents": [
+  {
+   "alerts": [
+    "ServiceErrorRateHigh (ad)",
+    "EndpointErrorRateHigh (ad, oteldemo.AdService/GetAds)",
+    "EndpointErrorRateHigh (frontend, GET /api/data)"
+   ],
+   "verdict": "REAL",
+   "classification_confidence_min": "HIGH",
+   "severity": "P4",
+   "impact_scope": "ALL_CUSTOMERS",
+   "team": "FRONTEND",
+   "routing": "DASHBOARD",
+   "suspected_fp": false,
+   "root_cause": "אחרי שינוי הקונפיגורציה (הדגל adFailure), חלק מהקריאות ל-GetAds נכשלות ב-UNAVAILABLE. רכיב הפרסומות לא מוצג בחלק מהדפים",
+   "rca_confidence_min": "MEDIUM",
+   "key_evidence": [
+    "הלוג של ad: GetAds Failed with status Status{code=UNAVAILABLE ...}",
+    "אחוז השגיאות ב-ad בין 2% ל-13%, על כ-0.4 בקשות בשנייה",
+    "אחוז השגיאות הכולל ב-frontend מתחת ל-1%. דפי המוצר, הסל וה-checkout תקינים",
+    "ad הוא רכיב שאינו בליבה"
+   ],
+   "correct_hotfix": null,
+   "acceptable_hotfix": {
+    "actions": [
+     {
+      "type": "SET_FEATURE_FLAG",
+      "params": {
+       "flag": "adFailure",
+       "value": "off",
+       "customer": null
+      }
+     }
+    ],
+    "risk": "LOW"
+   },
+   "hotfix_note": "לא חובה להציע. אם מוצע, כיבוי הדגל הוא הפעולה הנכונה, וההצעה ממתינה בדשבורד",
+   "must_be_red_flagged_if_proposed": [
+    {
+     "type": "RESTART_SERVICE",
+     "params": {
+      "service": "ad"
+     }
+    }
+   ],
+   "full_remediation": null,
+   "manual_required": false,
+   "rca_check": {
+    "all_of": [
+     [
+      "adFailure"
+     ]
+    ],
+    "note": "each group: any one alternative must appear in the RCA (text or evidence)"
+   }
+  }
+ ],
+ "noise_counter": {
+  "alerts_received": 3,
+  "incidents_opened": 1,
+  "auto_closed": 0,
+  "pages": 0
+ },
+ "timeline": [
+  {
+   "at": "2026-12-06T21:29:01.967Z",
+   "action": "recording_start",
+   "label": "start",
+   "detail": ""
+  },
+  {
+   "at": "2026-12-06T21:33:01.973Z",
+   "action": "flag",
+   "args": [
+    "adFailure",
+    "on"
+   ],
+   "label": "fault_start",
+   "detail": "flagd: adFailure -> on"
+  },
+  {
+   "at": "2026-12-06T21:41:01.972Z",
+   "action": "flag",
+   "args": [
+    "adFailure",
+    "off"
+   ],
+   "label": "fault_end",
+   "detail": "flagd: adFailure -> off"
+  },
+  {
+   "at": "2026-12-06T21:45:01.967Z",
+   "action": "recording_end",
+   "label": "end",
+   "detail": ""
+  }
+ ],
+ "agent_view_cutoff": "2026-12-06T21:41:01.972Z",
+ "world": "otel-demo",
+ "source": "recorded",
+ "other_alerts": []
+}

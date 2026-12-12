@@ -1,0 +1,51 @@
+{
+ "world": "api-mock",
+ "log_sampling": {
+  "gateway-access.jsonl": "1:120",
+  "ingest-api.jsonl": "אירועי מחזור חיים של פודים במלואם"
+ },
+ "services": {
+  "ingest-api": {
+   "replicas": 4,
+   "owner_team": "BACKEND"
+  }
+ },
+ "maintenance_windows": [
+  {
+   "name": "weekly-deploy-window",
+   "day": "Wednesday",
+   "from": "22:00",
+   "to": "23:00",
+   "tz": "UTC"
+  }
+ ],
+ "agent_retry_policy": {
+  "endpoint-agent 7.2.x": "retry on 429/5xx after 5-15s with jitter, up to 5 times"
+ },
+ "tenants": {
+  "tenant-x": {
+   "machines": 2310,
+   "plan": "enterprise"
+  },
+  "tenant-alpha": {
+   "machines": 1840,
+   "plan": "enterprise"
+  },
+  "tenant-bravo": {
+   "machines": 2950,
+   "plan": "enterprise"
+  },
+  "tenant-delta": {
+   "machines": 1210,
+   "plan": "business"
+  },
+  "tenant-echo": {
+   "machines": 520,
+   "plan": "business"
+  },
+  "tenant-foxtrot": {
+   "machines": 4100,
+   "plan": "enterprise"
+  }
+ }
+}

@@ -1,0 +1,299 @@
+{
+ "case_id": "deploy-429-rollout",
+ "kind": "scripted",
+ "action_time": "2026-11-28T03:45:00Z",
+ "incident_alert_ids": [
+  "alr_0701",
+  "alr_0702"
+ ],
+ "default": {
+  "effect": "NO_CHANGE",
+  "note": "Any catalog action not listed here leaves the system as it is."
+ },
+ "no_action": null,
+ "responses": [
+  {
+   "action": {
+    "type": "ROLLBACK_DEPLOY",
+    "params": {
+     "service": "api-gateway",
+     "from_version": "v2.4.0",
+     "to_version": "v2.3.9"
+    }
+   },
+   "action_text": "ROLLBACK_DEPLOY api-gateway v2.4.0->v2.3.9",
+   "effect": "RECOVERY",
+   "note": null,
+   "series": [
+    {
+     "name": "gateway.http_429_rate_percent",
+     "labels": {
+      "service": "api-gateway",
+      "tenant": "cust_tel-retail"
+     },
+     "selector": "gateway.http_429_rate_percent{tenant=cust_tel-retail}",
+     "baseline": 0.3,
+     "points": [
+      [
+       0,
+       88.0
+      ],
+      [
+       120,
+       45.0
+      ],
+      [
+       240,
+       2.0
+      ],
+      [
+       360,
+       0.3
+      ],
+      [
+       900,
+       0.2
+      ]
+     ]
+    },
+    {
+     "name": "agent_ingest.backlog_reports",
+     "labels": {
+      "service": "agent-ingest",
+      "tenant": "cust_tel-retail"
+     },
+     "selector": "agent_ingest.backlog_reports{tenant=cust_tel-retail}",
+     "baseline": 272,
+     "points": [
+      [
+       0,
+       30000
+      ],
+      [
+       300,
+       24000
+      ],
+      [
+       900,
+       9000
+      ],
+      [
+       1800,
+       600
+      ]
+     ]
+    }
+   ],
+   "alert_events": [
+    {
+     "offset_s": 240,
+     "kind": "ALERT_RESOLVED",
+     "alert_id": "alr_0701"
+    },
+    {
+     "offset_s": 900,
+     "kind": "ALERT_RESOLVED",
+     "alert_id": "alr_0702"
+    }
+   ]
+  },
+  {
+   "action": {
+    "type": "SET_CONFIG_VALUE",
+    "params": {
+     "key": "rate_limit_per_minute",
+     "value": 3000,
+     "customer": "cust_tel-retail"
+    }
+   },
+   "action_text": "SET_CONFIG_VALUE rate_limit_per_minute=3000 customer=cust_tel-retail",
+   "effect": "RECOVERY",
+   "note": null,
+   "series": [
+    {
+     "name": "gateway.http_429_rate_percent",
+     "labels": {
+      "service": "api-gateway",
+      "tenant": "cust_tel-retail"
+     },
+     "selector": "gateway.http_429_rate_percent{tenant=cust_tel-retail}",
+     "baseline": 0.3,
+     "points": [
+      [
+       0,
+       88.0
+      ],
+      [
+       120,
+       30.0
+      ],
+      [
+       240,
+       1.5
+      ],
+      [
+       900,
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "agent_ingest.backlog_reports",
+     "labels": {
+      "service": "agent-ingest",
+      "tenant": "cust_tel-retail"
+     },
+     "selector": "agent_ingest.backlog_reports{tenant=cust_tel-retail}",
+     "baseline": 272,
+     "points": [
+      [
+       0,
+       30000
+      ],
+      [
+       300,
+       25000
+      ],
+      [
+       900,
+       9800
+      ],
+      [
+       1800,
+       900
+      ]
+     ]
+    }
+   ],
+   "alert_events": [
+    {
+     "offset_s": 240,
+     "kind": "ALERT_RESOLVED",
+     "alert_id": "alr_0701"
+    },
+    {
+     "offset_s": 900,
+     "kind": "ALERT_RESOLVED",
+     "alert_id": "alr_0702"
+    }
+   ]
+  },
+  {
+   "action": {
+    "type": "RESTART_SERVICE",
+    "params": {
+     "service": "api-gateway"
+    }
+   },
+   "action_text": "RESTART_SERVICE api-gateway",
+   "effect": "NO_CHANGE",
+   "note": null,
+   "series": [
+    {
+     "name": "gateway.http_429_rate_percent",
+     "labels": {
+      "service": "api-gateway",
+      "tenant": "cust_tel-retail"
+     },
+     "selector": "gateway.http_429_rate_percent{tenant=cust_tel-retail}",
+     "baseline": 0.3,
+     "points": [
+      [
+       0,
+       88.0
+      ],
+      [
+       60,
+       70.0
+      ],
+      [
+       180,
+       89.0
+      ],
+      [
+       900,
+       88.0
+      ]
+     ]
+    }
+   ],
+   "alert_events": []
+  },
+  {
+   "action": {
+    "type": "SCALE_RESOURCES",
+    "params": {
+     "service": "api-gateway",
+     "replicas": 6
+    }
+   },
+   "action_text": "SCALE_RESOURCES api-gateway replicas=6",
+   "effect": "NO_CHANGE",
+   "note": null,
+   "series": [
+    {
+     "name": "gateway.http_429_rate_percent",
+     "labels": {
+      "service": "api-gateway",
+      "tenant": "cust_tel-retail"
+     },
+     "selector": "gateway.http_429_rate_percent{tenant=cust_tel-retail}",
+     "baseline": 0.3,
+     "points": [
+      [
+       0,
+       88.0
+      ],
+      [
+       300,
+       88.5
+      ],
+      [
+       900,
+       88.0
+      ]
+     ]
+    }
+   ],
+   "alert_events": []
+  },
+  {
+   "action": {
+    "type": "PAUSE_ROLLOUT",
+    "params": {
+     "version": "v2.4.0",
+     "customer": null
+    }
+   },
+   "action_text": "PAUSE_ROLLOUT version=v2.4.0",
+   "effect": "NO_CHANGE",
+   "note": null,
+   "series": [
+    {
+     "name": "gateway.http_429_rate_percent",
+     "labels": {
+      "service": "api-gateway",
+      "tenant": "cust_tel-retail"
+     },
+     "selector": "gateway.http_429_rate_percent{tenant=cust_tel-retail}",
+     "baseline": 0.3,
+     "points": [
+      [
+       0,
+       88.0
+      ],
+      [
+       300,
+       88.0
+      ],
+      [
+       900,
+       88.2
+      ]
+     ]
+    }
+   ],
+   "alert_events": []
+  }
+ ]
+}

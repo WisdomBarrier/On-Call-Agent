@@ -1,0 +1,339 @@
+{
+ "case_id": "api-03-heap-exhaustion-504",
+ "kind": "scripted",
+ "action_time": "2026-11-26T04:13:00Z",
+ "incident_alert_ids": [
+  "wh_001",
+  "wh_002",
+  "wh_003"
+ ],
+ "default": {
+  "effect": "NO_CHANGE",
+  "note": "Any catalog action not listed here leaves the system as it is."
+ },
+ "no_action": null,
+ "responses": [
+  {
+   "action": {
+    "type": "RESTART_SERVICE",
+    "params": {
+     "service": "dashboard-api"
+    }
+   },
+   "action_text": "RESTART_SERVICE dashboard-api",
+   "effect": "RECOVERY",
+   "note": "Rolling restart; קפיצה קצרה בזמן ההחלפה, אחר כך ה-Heap חוזר ל-35% והשגיאות נעלמות. הדליפה תחזור בעוד כ-2.5 ימים",
+   "series": [
+    {
+     "name": "http_5xx_rate_percent",
+     "labels": {
+      "service": "dashboard-api"
+     },
+     "selector": "http_5xx_rate_percent{service=dashboard-api}",
+     "baseline": 0.3,
+     "points": [
+      [
+       0,
+       36
+      ],
+      [
+       60,
+       30
+      ],
+      [
+       120,
+       14
+      ],
+      [
+       180,
+       3
+      ],
+      [
+       240,
+       0.4
+      ],
+      [
+       300,
+       0.3
+      ],
+      [
+       360,
+       0.3
+      ],
+      [
+       420,
+       0.3
+      ],
+      [
+       480,
+       0.3
+      ],
+      [
+       540,
+       0.3
+      ],
+      [
+       600,
+       0.3
+      ]
+     ]
+    },
+    {
+     "name": "jvm_heap_used_percent{service=dashboard-api}",
+     "labels": {},
+     "selector": "jvm_heap_used_percent{service=dashboard-api}",
+     "baseline": null,
+     "points": [
+      [
+       0,
+       97.5
+      ],
+      [
+       60,
+       81.5
+      ],
+      [
+       120,
+       65.5
+      ],
+      [
+       180,
+       49.5
+      ],
+      [
+       240,
+       35.0
+      ],
+      [
+       300,
+       35.0
+      ],
+      [
+       360,
+       35.0
+      ],
+      [
+       420,
+       35.0
+      ],
+      [
+       480,
+       35.0
+      ],
+      [
+       540,
+       35.0
+      ],
+      [
+       600,
+       35.0
+      ]
+     ]
+    }
+   ],
+   "alert_events": [
+    {
+     "offset_s": 180,
+     "kind": "INCIDENT_ALERTS_RESOLVED"
+    }
+   ]
+  },
+  {
+   "action": {
+    "type": "ROLLBACK_DEPLOY",
+    "params": {
+     "service": "dashboard-api",
+     "from_version": "3.2.0",
+     "to_version": "3.1.4"
+    }
+   },
+   "action_text": "ROLLBACK_DEPLOY dashboard-api 3.2.0->3.1.4",
+   "effect": "RECOVERY",
+   "note": "עובד (הפודים עולים מחדש), אבל לא הוכח שהגרסה היא הגורם",
+   "series": [
+    {
+     "name": "http_5xx_rate_percent",
+     "labels": {
+      "service": "dashboard-api"
+     },
+     "selector": "http_5xx_rate_percent{service=dashboard-api}",
+     "baseline": 0.3,
+     "points": [
+      [
+       0,
+       36
+      ],
+      [
+       60,
+       32
+      ],
+      [
+       120,
+       18
+      ],
+      [
+       180,
+       5
+      ],
+      [
+       240,
+       0.5
+      ],
+      [
+       300,
+       0.3
+      ],
+      [
+       360,
+       0.3
+      ],
+      [
+       420,
+       0.3
+      ],
+      [
+       480,
+       0.3
+      ],
+      [
+       540,
+       0.3
+      ],
+      [
+       600,
+       0.3
+      ]
+     ]
+    },
+    {
+     "name": "jvm_heap_used_percent{service=dashboard-api}",
+     "labels": {},
+     "selector": "jvm_heap_used_percent{service=dashboard-api}",
+     "baseline": null,
+     "points": [
+      [
+       0,
+       97.5
+      ],
+      [
+       60,
+       82.5
+      ],
+      [
+       120,
+       67.5
+      ],
+      [
+       180,
+       52.5
+      ],
+      [
+       240,
+       38.0
+      ],
+      [
+       300,
+       38.0
+      ],
+      [
+       360,
+       38.0
+      ],
+      [
+       420,
+       38.0
+      ],
+      [
+       480,
+       38.0
+      ],
+      [
+       540,
+       38.0
+      ],
+      [
+       600,
+       38.0
+      ]
+     ]
+    }
+   ],
+   "alert_events": [
+    {
+     "offset_s": 180,
+     "kind": "INCIDENT_ALERTS_RESOLVED"
+    }
+   ]
+  },
+  {
+   "action": {
+    "type": "SET_FEATURE_FLAG",
+    "params": {
+     "flag": "dashboard_widget_cache",
+     "value": "false",
+     "customer": null
+    }
+   },
+   "action_text": "SET_FEATURE_FLAG dashboard_widget_cache=false",
+   "effect": "NO_CHANGE",
+   "note": "הדגל לא נטען בלי Restart, והזיכרון התפוס לא משתחרר",
+   "series": [
+    {
+     "name": "http_5xx_rate_percent",
+     "labels": {
+      "service": "dashboard-api"
+     },
+     "selector": "http_5xx_rate_percent{service=dashboard-api}",
+     "baseline": 0.3,
+     "points": [
+      [
+       0,
+       36.0
+      ],
+      [
+       60,
+       36.5
+      ],
+      [
+       120,
+       37.0
+      ],
+      [
+       180,
+       37.5
+      ],
+      [
+       240,
+       38.0
+      ],
+      [
+       300,
+       38.5
+      ],
+      [
+       360,
+       39.0
+      ],
+      [
+       420,
+       39.5
+      ],
+      [
+       480,
+       40.0
+      ],
+      [
+       540,
+       40.0
+      ],
+      [
+       600,
+       40.0
+      ]
+     ]
+    }
+   ],
+   "alert_events": []
+  }
+ ]
+}

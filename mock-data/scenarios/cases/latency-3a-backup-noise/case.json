@@ -1,0 +1,15 @@
+{
+ "id": "latency-3a-backup-noise",
+ "title": "קפיצת p95 בזמן הגיבוי הלילי (רעש)",
+ "world": "secops-demo",
+ "source": "generated",
+ "role": "demo",
+ "plan_scenario": "תרחיש 3א בתוכנית",
+ "origin": "mock-data/sources/latency/3a-backup-noise",
+ "window": {
+  "from": "2026-11-22T00:45:00Z",
+  "to": "2026-11-22T01:20:00Z"
+ },
+ "status": "converted",
+ "agent_view_cutoff": "2026-11-22T01:20:00Z"
+}

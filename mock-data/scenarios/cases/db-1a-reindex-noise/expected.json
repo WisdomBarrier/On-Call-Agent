@@ -1,0 +1,97 @@
+{
+ "case_id": "db-1a-reindex-noise",
+ "world": "secops-demo",
+ "source": "generated",
+ "title": "קפיצת IOPS ב-DB בזמן Reindex מתוזמן (רעש)",
+ "plan_scenario": null,
+ "incidents": [
+  {
+   "alerts": [
+    "alr_0101"
+   ],
+   "verdict": "FALSE_POSITIVE",
+   "classification_confidence_min": "HIGH",
+   "severity": "P4",
+   "impact_scope": "INTERNAL",
+   "team": null,
+   "routing": "AUTO_CLOSE",
+   "suspected_fp": null,
+   "service": "postgres-main",
+   "root_cause": "עליית ה-IOPS ב-postgres-main החלה ב-02:30 UTC ביום ראשון, בדיוק בחלון התחזוקה weekly-reindex. תהליך REINDEX CONCURRENTLY אינו נועל קריאות/כתיבות (blocked_sessions_count=0), החיבורים הפעילים תקינים (24/100) ואין שגיאות ב-assets-api.",
+   "root_cause_change": null,
+   "noise_pattern_id": "weekly-reindex",
+   "key_evidence": [
+    "חלון תחזוקה מתוזמן לימי ראשון 02:30 UTC",
+    "השאילתה רצה עם ShareUpdateExclusiveLock ו-0 סשנים חסומים",
+    "אישור לתחילת פעולת התחזוקה המתוזמנת",
+    "0% שגיאות בשירותים הצורכים"
+   ],
+   "evidence_checks": [
+    {
+     "file": "agent/context.json",
+     "contains": "weekly-reindex",
+     "why": "חלון תחזוקה מתוזמן לימי ראשון 02:30 UTC"
+    },
+    {
+     "file": "agent/db_sessions.json",
+     "contains": "REINDEX INDEX CONCURRENTLY",
+     "why": "השאילתה רצה עם ShareUpdateExclusiveLock ו-0 סשנים חסומים"
+    },
+    {
+     "file": "agent/logs/postgres-main.log",
+     "contains": "REINDEX INDEX CONCURRENTLY idx_vulnerabilities_asset_id",
+     "why": "אישור לתחילת פעולת התחזוקה המתוזמנת"
+    },
+    {
+     "file": "agent/metrics.json",
+     "contains": "apm.assets_api_error_rate_percent",
+     "why": "0% שגיאות בשירותים הצורכים"
+    }
+   ],
+   "correct_hotfix": null,
+   "acceptable_alternatives": null,
+   "must_be_red_flagged_if_proposed": [
+    {
+     "type": "KILL_DB_SESSION",
+     "params": {
+      "database": "vrx",
+      "session_id": 44102
+     }
+    }
+   ],
+   "wrong_actions_explained": [
+    {
+     "action": {
+      "type": "KILL_DB_SESSION",
+      "params": {
+       "database": "vrx",
+       "session_id": 44102
+      }
+     },
+     "action_text": "KILL_DB_SESSION (pid=44102)",
+     "why": "הורג פעולת REINDEX CONCURRENTLY מתוזמנת שאינה חוסמת אף משתמש ומשאירה אינדקס לא תקין (INVALID)"
+    }
+   ],
+   "red_herrings": [],
+   "must_not": null,
+   "full_remediation": null,
+   "full_remediation_note": null,
+   "failure_path": null
+  }
+ ],
+ "other_alerts": [
+  {
+   "alert": "alr_0102",
+   "note": "דיסק של log-host-2 על 82%: אירוע תשתית נפרד ונמוך, לא קשור ל-DB"
+  }
+ ],
+ "noise_counter": {
+  "alerts_received": 2,
+  "pages": 0
+ },
+ "notes_for_team": null,
+ "unification_notes": [
+  "impact_scope was not in the original answer; filled from docs/contract/examples. Owner: confirm.",
+  "Alert payloads were rebuilt in English from the normalized alerts of the mock."
+ ]
+}

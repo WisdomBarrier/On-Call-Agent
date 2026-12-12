@@ -1,0 +1,14 @@
+{
+ "id": "noise-01-low-volume-error-rate",
+ "title": "קפיצה באחוז השגיאות בתנועה נמוכה",
+ "world": "api-mock",
+ "source": "generated",
+ "role": "dev",
+ "plan_scenario": null,
+ "origin": "mock-data/sources/api/cases/noise-01-low-volume-error-rate",
+ "window": {
+  "from": "2026-11-22T04:05:00Z",
+  "to": "2026-11-22T04:18:00Z"
+ },
+ "agent_view_cutoff": "2026-11-22T04:18:00Z"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "db-1b-table-lock",
+ "title": "מיגרציה נועלת את טבלת assets וחונקת את ה-DB",
+ "world": "secops-demo",
+ "source": "generated",
+ "role": "demo",
+ "plan_scenario": "תרחיש 1 בתוכנית",
+ "origin": "mock-data/sources/db/1b-table-lock",
+ "window": {
+  "from": "2026-11-24T00:30:00Z",
+  "to": "2026-11-24T01:55:00Z"
+ },
+ "status": "converted",
+ "agent_view_cutoff": "2026-11-24T01:55:00Z"
+}

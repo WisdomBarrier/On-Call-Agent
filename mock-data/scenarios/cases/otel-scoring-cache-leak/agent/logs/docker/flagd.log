@@ -1,0 +1,1 @@
+2026-12-06T22:34:43.444861725Z 2026-12-06T22:34:43.405Z	info	file/filepath_sync.go:124	filepath event: ./etc/flagd/demo.flagd.json WRITE	{"component": "sync", "sync": "fileinfo"}

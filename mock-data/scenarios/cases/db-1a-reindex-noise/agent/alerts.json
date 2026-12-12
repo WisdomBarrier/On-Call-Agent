@@ -1,0 +1,82 @@
+{
+ "alerts": [
+  {
+   "id": "alr_0102",
+   "received_at": "2026-11-22T02:19:10Z",
+   "source": "prometheus",
+   "payload": {
+    "receiver": "oncall-triage",
+    "status": "firing",
+    "version": "4",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "DiskUsageHigh",
+       "mountpoint": "/var/lib/loki",
+       "service": "log-host",
+       "region": "eu-west-1",
+       "instance": "log-host-2"
+      },
+      "annotations": {
+       "summary": "disk_used_percent on log-host is 82 (threshold 80)"
+      },
+      "startsAt": "2026-11-22T02:04:10Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "fingerprint": "alr_0102",
+      "values": {
+       "A": 82
+      },
+      "for": "15m"
+     }
+    ],
+    "commonLabels": {
+     "alertname": "DiskUsageHigh",
+     "mountpoint": "/var/lib/loki",
+     "service": "log-host",
+     "region": "eu-west-1",
+     "instance": "log-host-2"
+    }
+   }
+  },
+  {
+   "id": "alr_0101",
+   "received_at": "2026-11-22T02:34:00Z",
+   "source": "prometheus",
+   "payload": {
+    "receiver": "oncall-triage",
+    "status": "firing",
+    "version": "4",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "PostgresHighWriteIOPS",
+       "severity": "warning",
+       "service": "postgres-main",
+       "region": "us-east-1",
+       "instance": "postgres-main-0"
+      },
+      "annotations": {
+       "summary": "postgres_write_iops on postgres-main is 3850 (threshold 3000)"
+      },
+      "startsAt": "2026-11-22T02:31:00Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "fingerprint": "alr_0101",
+      "values": {
+       "A": 3850
+      },
+      "for": "3m"
+     }
+    ],
+    "commonLabels": {
+     "alertname": "PostgresHighWriteIOPS",
+     "severity": "warning",
+     "service": "postgres-main",
+     "region": "us-east-1",
+     "instance": "postgres-main-0"
+    }
+   }
+  }
+ ]
+}

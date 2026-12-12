@@ -1,0 +1,4 @@
+2026-11-28T03:05:00Z deploy-controller INFO stage=canary-10pct version=v2.4.0 error_rate=0.0 threshold=0.15 count_429_as_error=false status_counts={"200": 12} passed=true
+2026-11-28T03:12:00Z deploy-controller INFO stage=rolling-50pct version=v2.4.0 error_rate=0.0 threshold=0.15 count_429_as_error=false status_counts={"200": 12, "429": 8} passed=true
+2026-11-28T03:20:00Z deploy-controller INFO stage=rolling-100pct version=v2.4.0 error_rate=0.05 threshold=0.15 count_429_as_error=false status_counts={"200": 19, "502": 1} passed=true
+2026-11-28T03:26:30Z deploy-controller INFO release=rel-2026.11.28-gw final_status=SUCCEEDED active_version=v2.4.0

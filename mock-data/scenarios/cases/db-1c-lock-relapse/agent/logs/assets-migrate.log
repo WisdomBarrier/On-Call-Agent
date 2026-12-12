@@ -1,0 +1,3 @@
+2026-11-27T01:39:05.000Z assets-migrate INFO alembic upgrade head: 20261127_owner_fk (attempt 1/6)
+2026-11-27T01:39:07.000Z assets-migrate INFO running: ALTER TABLE assets ADD CONSTRAINT assets_owner_fk ... (validates 41M rows)
+2026-11-27T01:39:08.000Z assets-migrate INFO on connection loss or termination the job controller restarts this step (backoffLimit=6)

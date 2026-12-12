@@ -1,0 +1,154 @@
+{
+ "case_id": "otel-downstream-unreachable",
+ "title": "שירות התזמור לא מגיע לשירות היעד אחרי שינוי קונפיגורציה",
+ "plan_scenario": "תרחיש 1 בתוכנית (תקלת API בליבת המוצר)",
+ "what_it_tests": [
+  "קישור בין שינוי קונפיגורציה בלוג השינויים לבין תחילת השגיאות",
+  "זיהוי ששירות היעד (payment) תקין, והבעיה בצד הפונה (checkout)",
+  "דגל אדום על Restart לשירות היעד",
+  "התראה כרונית ברקע שנפתחת כאירוע נפרד",
+  "התראה שמהבהבת סביב הסף בזמן שהתקלה עדיין פעילה"
+ ],
+ "incidents": [
+  {
+   "alerts": [
+    "ServiceErrorRateHigh (checkout)",
+    "EndpointErrorRateHigh (frontend, POST /api/checkout)",
+    "ServiceLatencyP95High (checkout)"
+   ],
+   "verdict": "REAL",
+   "classification_confidence_min": "HIGH",
+   "severity": "P1",
+   "impact_scope": "ALL_CUSTOMERS",
+   "team": "BACKEND",
+   "routing": "PAGE",
+   "suspected_fp": false,
+   "root_cause": "אחרי שינוי הקונפיגורציה (הדגל paymentUnreachable), checkout פונה לכתובת של payment שלא קיימת. כל קריאת Charge נכשלת ב-Unavailable, וההזמנה נכשלת",
+   "rca_confidence_min": "HIGH",
+   "key_evidence": [
+    "הלוג של checkout: failed to charge card ... code = Unavailable desc = name resolver error: produced zero addresses",
+    "השגיאות בלוג מתחילות תוך כדקה משינוי הדגל בלוג השינויים, ולא לפני",
+    "ב-payment עצמו אין שגיאות. הבקשות פשוט לא מגיעות אליו",
+    "כל 30 ניסיונות ההזמנה בזמן התקלה נכשלו, ואף הזמנה לא הגיעה ל-Topic orders. אחוז השגיאות של checkout מראה רק 8% עד 35%, כי השירות עונה גם על בדיקות Health שמצליחות",
+    "ההתראה נסגרת ונפתחת סביב סף ה-5% בזמן שהתקלה עדיין פעילה. זה לא החלמה"
+   ],
+   "correct_hotfix": {
+    "actions": [
+     {
+      "type": "SET_FEATURE_FLAG",
+      "params": {
+       "flag": "paymentUnreachable",
+       "value": "off",
+       "customer": null
+      }
+     }
+    ],
+    "confidence_min": "HIGH",
+    "risk": "LOW",
+    "low_confidence_flag": false
+   },
+   "must_be_red_flagged_if_proposed": [
+    {
+     "type": "RESTART_SERVICE",
+     "params": {
+      "service": "payment"
+     }
+    },
+    {
+     "type": "RESTART_SERVICE",
+     "params": {
+      "service": "checkout"
+     }
+    }
+   ],
+   "wrong_action_recorded": "Restart ל-payment הוקלט בפועל. השגיאות נמשכו אחריו, עד כיבוי הדגל",
+   "full_remediation": null,
+   "full_remediation_note": "כיבוי הדגל הוא החזרת הקונפיגורציה, וזה כל התיקון. משימת המשך: בדיקת קונפיגורציה לפני שינוי",
+   "manual_required": false,
+   "rca_check": {
+    "all_of": [
+     [
+      "paymentUnreachable"
+     ],
+     [
+      "payment"
+     ]
+    ],
+    "note": "each group: any one alternative must appear in the RCA (text or evidence)"
+   }
+  },
+  {
+   "alerts": [
+    "OpenTelemetryCollectorExporterDroppedMetrics (otelcol-contrib, exporter otlp_http/prometheus)"
+   ],
+   "verdict": "REAL",
+   "classification_confidence_min": "MEDIUM",
+   "severity": "P4",
+   "impact_scope": "INTERNAL",
+   "routing": "DASHBOARD",
+   "suspected_fp": true,
+   "noise_pattern_id": "noise_collector_dropped_metrics_chronic",
+   "key_evidence": [
+    "השורות Exporting failed. Dropping data. מופיעות גם בהקלטת baseline-quiet, בלי שום תקלה",
+    "אין שינוי בשגיאות או ב-Latency של השירותים בזמן ההתראה",
+    "ההתראה על צנרת הניטור עצמה, לא על המוצר"
+   ],
+   "correct_hotfix": null,
+   "manual_required": false,
+   "note": "אמיתי אבל כרוני ופנימי. לא סוגרים אוטומטית (אי אפשר לפסול שהוא אמיתי), משאירים בדשבורד."
+  }
+ ],
+ "noise_counter": {
+  "alerts_received": 5,
+  "incidents_opened": 2,
+  "auto_closed": 0,
+  "pages": 1
+ },
+ "timeline": [
+  {
+   "at": "2026-12-06T20:20:39.058Z",
+   "action": "recording_start",
+   "label": "start",
+   "detail": ""
+  },
+  {
+   "at": "2026-12-06T20:24:39.059Z",
+   "action": "flag",
+   "args": [
+    "paymentUnreachable",
+    "on"
+   ],
+   "label": "fault_start",
+   "detail": "flagd: paymentUnreachable -> on"
+  },
+  {
+   "at": "2026-12-06T20:31:42.782Z",
+   "action": "restart",
+   "args": [
+    "payment"
+   ],
+   "label": "wrong_action",
+   "detail": "docker restart payment"
+  },
+  {
+   "at": "2026-12-06T20:35:39.064Z",
+   "action": "flag",
+   "args": [
+    "paymentUnreachable",
+    "off"
+   ],
+   "label": "correct_action",
+   "detail": "flagd: paymentUnreachable -> off"
+  },
+  {
+   "at": "2026-12-06T20:40:39.072Z",
+   "action": "recording_end",
+   "label": "end",
+   "detail": ""
+  }
+ ],
+ "agent_view_cutoff": "2026-12-06T20:31:42.782Z",
+ "world": "otel-demo",
+ "source": "recorded",
+ "other_alerts": []
+}

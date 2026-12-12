@@ -1,0 +1,14 @@
+{
+ "case_id": "noise-04-staging-load-test",
+ "kind": "scripted",
+ "action_time": "2026-11-27T01:12:00Z",
+ "incident_alert_ids": [
+  "wh_001"
+ ],
+ "default": {
+  "effect": "NO_CHANGE",
+  "note": "Any catalog action not listed here leaves the system as it is."
+ },
+ "no_action": null,
+ "responses": []
+}

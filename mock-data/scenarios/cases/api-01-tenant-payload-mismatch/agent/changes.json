@@ -1,0 +1,51 @@
+[
+ {
+  "type": "DEPLOY",
+  "at": "2026-11-18T13:20:00Z",
+  "service": "ingest-api",
+  "from_version": "2.14.0",
+  "to_version": "2.14.1",
+  "by": "ci-pipeline",
+  "changelog": [
+   "fix: heartbeat timestamp parsing"
+  ]
+ },
+ {
+  "type": "CONFIG",
+  "at": "2026-11-19T10:12:00Z",
+  "key": "rate_limit_per_minute",
+  "customer": "tenant-x",
+  "from": 6000,
+  "to": 3000,
+  "by": "dana.k",
+  "reason": "align tenant-x to enterprise default"
+ },
+ {
+  "type": "AGENT_ROLLOUT",
+  "at": "2026-11-21T03:25:00Z",
+  "product": "endpoint-agent",
+  "version": "7.3.0",
+  "customer": "tenant-x",
+  "started_at": "2026-11-21T03:25:00Z",
+  "status": "IN_PROGRESS",
+  "waves": [
+   {
+    "at": "2026-11-21T03:25:00Z",
+    "target_percent": 10
+   },
+   {
+    "at": "2026-11-21T03:32:00Z",
+    "target_percent": 25
+   },
+   {
+    "at": "2026-11-21T03:40:00Z",
+    "target_percent": 50
+   }
+  ],
+  "changelog": [
+   "new telemetry block 'telemetry_v2' in report payload",
+   "scan results moved under telemetry_v2.scan (field 'scan_results' removed)"
+  ],
+  "owner_team": "ENDPOINT_AGENT"
+ }
+]
