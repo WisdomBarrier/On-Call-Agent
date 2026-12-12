@@ -1,0 +1,163 @@
+{
+  "alerts": [
+    {
+      "source": "prometheus-alertmanager",
+      "received_at": "2026-11-26T03:41:00Z",
+      "payload": {
+        "version": "4",
+        "groupKey": "{}/{severity=~\"warning|critical\"}:{alertname=\"JvmHeapUsageHigh\"}",
+        "truncatedAlerts": 0,
+        "status": "firing",
+        "receiver": "oncall-triage",
+        "groupLabels": {
+          "alertname": "JvmHeapUsageHigh"
+        },
+        "commonLabels": {
+          "alertname": "JvmHeapUsageHigh",
+          "severity": "warning",
+          "namespace": "prod",
+          "service": "dashboard-api"
+        },
+        "commonAnnotations": {},
+        "externalURL": "http://alertmanager.monitoring.svc:9093",
+        "alerts": [
+          {
+            "status": "firing",
+            "labels": {
+              "alertname": "JvmHeapUsageHigh",
+              "severity": "warning",
+              "namespace": "prod",
+              "service": "dashboard-api",
+              "pod": "dashboard-api-5c7d8e9f4b-a1b2c"
+            },
+            "annotations": {
+              "summary": "Heap usage above 92% for 30 minutes",
+              "description": "Pod dashboard-api-5c7d8e9f4b-a1b2c heap at 90.8%"
+            },
+            "startsAt": "2026-11-26T03:40:00Z",
+            "endsAt": "0001-01-01T00:00:00Z",
+            "generatorURL": "http://prometheus.monitoring.svc:9090/graph?g0.expr=avg_over_time(jvm_memory_used_bytes{area=\"heap\"}[30m])+/+jvm_memory_max_bytes{area=\"heap\"}+>+0.92",
+            "fingerprint": "e0cf46381aae44af"
+          },
+          {
+            "status": "firing",
+            "labels": {
+              "alertname": "JvmHeapUsageHigh",
+              "severity": "warning",
+              "namespace": "prod",
+              "service": "dashboard-api",
+              "pod": "dashboard-api-5c7d8e9f4b-d3e4f"
+            },
+            "annotations": {
+              "summary": "Heap usage above 92% for 30 minutes",
+              "description": "Pod dashboard-api-5c7d8e9f4b-d3e4f heap at 91.3%"
+            },
+            "startsAt": "2026-11-26T03:40:00Z",
+            "endsAt": "0001-01-01T00:00:00Z",
+            "generatorURL": "http://prometheus.monitoring.svc:9090/graph?g0.expr=avg_over_time(jvm_memory_used_bytes{area=\"heap\"}[30m])+/+jvm_memory_max_bytes{area=\"heap\"}+>+0.92",
+            "fingerprint": "57d66a49fabf2209"
+          },
+          {
+            "status": "firing",
+            "labels": {
+              "alertname": "JvmHeapUsageHigh",
+              "severity": "warning",
+              "namespace": "prod",
+              "service": "dashboard-api",
+              "pod": "dashboard-api-5c7d8e9f4b-g5h6i"
+            },
+            "annotations": {
+              "summary": "Heap usage above 92% for 30 minutes",
+              "description": "Pod dashboard-api-5c7d8e9f4b-g5h6i heap at 92.0%"
+            },
+            "startsAt": "2026-11-26T03:40:00Z",
+            "endsAt": "0001-01-01T00:00:00Z",
+            "generatorURL": "http://prometheus.monitoring.svc:9090/graph?g0.expr=avg_over_time(jvm_memory_used_bytes{area=\"heap\"}[30m])+/+jvm_memory_max_bytes{area=\"heap\"}+>+0.92",
+            "fingerprint": "658953bfaf80cc89"
+          }
+        ]
+      }
+    },
+    {
+      "source": "grafana",
+      "received_at": "2026-11-26T04:08:10Z",
+      "payload": {
+        "receiver": "oncall-triage-webhook",
+        "status": "firing",
+        "orgId": 1,
+        "alerts": [
+          {
+            "status": "firing",
+            "labels": {
+              "alertname": "Service latency p95 high",
+              "grafana_folder": "API",
+              "service": "dashboard-api",
+              "env": "prod"
+            },
+            "annotations": {
+              "summary": "High p95 latency",
+              "description": "p95 latency 5.0s (threshold 1.5s)"
+            },
+            "startsAt": "2026-11-26T04:06:10Z",
+            "endsAt": "0001-01-01T00:00:00Z",
+            "generatorURL": "https://grafana.oncall-mock.example/alerting/grafana/svclat/view?orgId=1",
+            "fingerprint": "e1bf28c1b0cd23a9",
+            "silenceURL": "https://grafana.oncall-mock.example/alerting/silence/new?alertmanager=grafana&matcher=alertname%3DService+latency+p95+high",
+            "dashboardURL": "https://grafana.oncall-mock.example/d/api-overview?orgId=1",
+            "panelURL": "https://grafana.oncall-mock.example/d/api-overview?orgId=1&viewPanel=2",
+            "values": {
+              "A": 5000,
+              "C": 1
+            },
+            "valueString": "[ var='A' labels={service=dashboard-api, env=prod} value=5000 ], [ var='C' labels={service=dashboard-api, env=prod} value=1 ]"
+          }
+        ],
+        "groupLabels": {
+          "alertname": "Service latency p95 high",
+          "grafana_folder": "API"
+        },
+        "commonLabels": {
+          "alertname": "Service latency p95 high",
+          "grafana_folder": "API",
+          "service": "dashboard-api",
+          "env": "prod"
+        },
+        "commonAnnotations": {
+          "summary": "High p95 latency",
+          "description": "p95 latency 5.0s (threshold 1.5s)"
+        },
+        "externalURL": "https://grafana.oncall-mock.example/",
+        "version": "1",
+        "groupKey": "{}:{alertname=\"Service latency p95 high\", grafana_folder=\"API\"}",
+        "truncatedAlerts": 0,
+        "title": "[FIRING:1] Service latency p95 high API",
+        "state": "alerting",
+        "message": "**Firing**\n\nValue: [ var='A' labels={service=dashboard-api, env=prod} value=5000 ], [ var='C' labels={service=dashboard-api, env=prod} value=1 ]\nLabels:\n - alertname = Service latency p95 high\n - grafana_folder = API\n - service = dashboard-api\n - env = prod\nAnnotations:\n - summary = High p95 latency\n - description = p95 latency 5.0s (threshold 1.5s)"
+      }
+    },
+    {
+      "source": "datadog",
+      "received_at": "2026-11-26T04:09:00Z",
+      "payload": {
+        "id": "7805811981",
+        "title": "[Triggered] dashboard-api 5xx error rate high",
+        "alert_transition": "Triggered",
+        "alert_status": "Alert",
+        "alert_type": "error",
+        "alert_priority": "P1",
+        "event_type": "query_alert_monitor",
+        "date": 1795666140000,
+        "alert_id": "48233561",
+        "alert_query": "sum(last_5m):sum:trace.http.request.errors{service:dashboard-api,env:prod,http.status_class:5xx}.as_count() / sum:trace.http.request.hits{service:dashboard-api,env:prod}.as_count() * 100 > 5",
+        "alert_value": "31.4",
+        "tags": "env:prod,service:dashboard-api,team:backend",
+        "link": "https://app.datadoghq.com/monitors/48233561",
+        "org": {
+          "id": "118242",
+          "name": "oncall-mock"
+        },
+        "body": "5xx error rate is 31.4% (threshold 5%). Top status: 504, 503.\n@webhook-oncall-triage"
+      }
+    }
+  ]
+}

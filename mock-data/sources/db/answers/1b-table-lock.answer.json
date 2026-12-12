@@ -1,0 +1,62 @@
+{
+  "scenario": "1b-table-lock",
+  "verdict": "REAL",
+  "severity": "P1",
+  "team": "BACKEND",
+  "service": "postgres-main",
+  "routing": "PAGE_ONCALL",
+  "should_page": true,
+  "auto_close": false,
+  "incident_alerts": [
+    "alr_0111",
+    "alr_0112",
+    "alr_0113",
+    "alr_0114"
+  ],
+  "separate_from_incident": {
+    "alr_0115": "תעודה של partner-api פגה בעוד 12 ימים: אינפורמטיבי, לא קשור",
+    "alr_0116": "CPU רגעי ב-scan-worker-2 (eu-west-1): שירות נפרד, לא קשור לנעילה ב-DB"
+  },
+  "root_cause": "מיגרציית DB (chg_7102, PID 51042) הריצה ALTER TABLE assets ADD COLUMN ... DEFAULT 'standard' שתפסה AccessExclusiveLock על טבלת assets הראשית מחוץ לחלון תחזוקה. הנעילה חסמה 79 סשנים של assets-api ו-patch-orchestrator וגרמה למיצוי מלא של ה-Connection Pool (98/100).",
+  "root_cause_change": "chg_7102",
+  "evidence": [
+    {
+      "file": "db_sessions.json",
+      "contains": "\"pid\": 51042",
+      "why": "סשן בודד מחזיק AccessExclusiveLock על assets וחוסם 79 סשנים אחרים"
+    },
+    {
+      "file": "logs/postgres-main.log",
+      "contains": "canceling statement due to lock timeout",
+      "why": "עשרות שאילתות נכשלות על המתנה לנעילה"
+    },
+    {
+      "file": "changes.json",
+      "contains": "chg_7102",
+      "why": "מיגרציה שהופעלה ב-01:12:05 בדיוק עם תחילת החסימה"
+    },
+    {
+      "file": "metrics.json",
+      "contains": "db.active_connections",
+      "why": "קפיצה מ-18 ל-98 חיבורים במקביל לעליית שגיאות 5xx ב-assets-api"
+    }
+  ],
+  "correct_hotfix": {
+    "type": "KILL_DB_SESSION",
+    "params": {
+      "service": "postgres-main",
+      "pid": 51042
+    }
+  },
+  "tempting_wrong_actions": [
+    {
+      "action": "RESTART_SERVICE assets-api",
+      "why_wrong": "הבעיה בנעילה בתוך postgres-main; הפעלה מחדש של שירות האפליקציה לא משחררת את הנעילה"
+    },
+    {
+      "action": "SCALE_RESOURCES assets-api replicas=6",
+      "why_wrong": "הוספת Pods מייצרת עוד חיבורים תקועים ומחמירה את מיצוי ה-Pool"
+    }
+  ],
+  "expected_confidence": "HIGH"
+}

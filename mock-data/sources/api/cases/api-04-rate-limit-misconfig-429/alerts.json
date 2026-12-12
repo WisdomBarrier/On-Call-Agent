@@ -1,0 +1,109 @@
+{
+  "alerts": [
+    {
+      "source": "datadog",
+      "received_at": "2026-11-28T01:33:20Z",
+      "payload": {
+        "id": "7551789042",
+        "title": "[Triggered] API Gateway 4xx error rate high",
+        "alert_transition": "Triggered",
+        "alert_status": "Alert",
+        "alert_type": "error",
+        "alert_priority": "P1",
+        "event_type": "query_alert_monitor",
+        "date": 1795829600000,
+        "alert_id": "48210044",
+        "alert_query": "sum(last_2m):sum:trace.http.request.errors{service:api-gateway,env:prod,http.status_class:4xx}.as_count() / sum:trace.http.request.hits{service:api-gateway,env:prod}.as_count() * 100 > 10",
+        "alert_value": "67.4",
+        "tags": "env:prod,service:api-gateway,team:backend",
+        "link": "https://app.datadoghq.com/monitors/48210044",
+        "org": {
+          "id": "118242",
+          "name": "oncall-mock"
+        },
+        "body": "4xx error rate is 67.4% (threshold 10%). Top status code: 429.\n@webhook-oncall-triage"
+      }
+    },
+    {
+      "source": "grafana",
+      "received_at": "2026-11-28T01:34:00Z",
+      "payload": {
+        "receiver": "oncall-triage-webhook",
+        "status": "firing",
+        "orgId": 1,
+        "alerts": [
+          {
+            "status": "firing",
+            "labels": {
+              "alertname": "Request volume anomaly",
+              "grafana_folder": "API",
+              "service": "api-gateway",
+              "env": "prod"
+            },
+            "annotations": {
+              "summary": "Request volume anomaly vs same time last week",
+              "description": "request rate 2.1x the same time last week"
+            },
+            "startsAt": "2026-11-28T01:33:00Z",
+            "endsAt": "0001-01-01T00:00:00Z",
+            "generatorURL": "https://grafana.oncall-mock.example/alerting/grafana/volanom/view?orgId=1",
+            "fingerprint": "884d18a58db17cff",
+            "silenceURL": "https://grafana.oncall-mock.example/alerting/silence/new?alertmanager=grafana&matcher=alertname%3DRequest+volume+anomaly",
+            "dashboardURL": "https://grafana.oncall-mock.example/d/api-overview?orgId=1",
+            "panelURL": "https://grafana.oncall-mock.example/d/api-overview?orgId=1&viewPanel=2",
+            "values": {
+              "A": 2.1,
+              "C": 1
+            },
+            "valueString": "[ var='A' labels={service=api-gateway, env=prod} value=2.1 ], [ var='C' labels={service=api-gateway, env=prod} value=1 ]"
+          }
+        ],
+        "groupLabels": {
+          "alertname": "Request volume anomaly",
+          "grafana_folder": "API"
+        },
+        "commonLabels": {
+          "alertname": "Request volume anomaly",
+          "grafana_folder": "API",
+          "service": "api-gateway",
+          "env": "prod"
+        },
+        "commonAnnotations": {
+          "summary": "Request volume anomaly vs same time last week",
+          "description": "request rate 2.1x the same time last week"
+        },
+        "externalURL": "https://grafana.oncall-mock.example/",
+        "version": "1",
+        "groupKey": "{}:{alertname=\"Request volume anomaly\", grafana_folder=\"API\"}",
+        "truncatedAlerts": 0,
+        "title": "[FIRING:1] Request volume anomaly API",
+        "state": "alerting",
+        "message": "**Firing**\n\nValue: [ var='A' labels={service=api-gateway, env=prod} value=2.1 ], [ var='C' labels={service=api-gateway, env=prod} value=1 ]\nLabels:\n - alertname = Request volume anomaly\n - grafana_folder = API\n - service = api-gateway\n - env = prod\nAnnotations:\n - summary = Request volume anomaly vs same time last week\n - description = request rate 2.1x the same time last week"
+      }
+    },
+    {
+      "source": "datadog",
+      "received_at": "2026-11-28T01:35:30Z",
+      "payload": {
+        "id": "7150799425",
+        "title": "[Triggered] Report ingestion throughput dropped",
+        "alert_transition": "Triggered",
+        "alert_status": "Alert",
+        "alert_type": "error",
+        "alert_priority": "P2",
+        "event_type": "query_alert_monitor",
+        "date": 1795829730000,
+        "alert_id": "48210371",
+        "alert_query": "pct_change(avg(last_5m),last_1w):sum:ingest.reports.accepted{env:prod}.as_rate() < -50",
+        "alert_value": "-71.2",
+        "tags": "env:prod,service:ingest-api,team:backend",
+        "link": "https://app.datadoghq.com/monitors/48210371",
+        "org": {
+          "id": "118242",
+          "name": "oncall-mock"
+        },
+        "body": "Accepted reports per minute dropped 71.2% vs last week.\n@webhook-oncall-triage"
+      }
+    }
+  ]
+}

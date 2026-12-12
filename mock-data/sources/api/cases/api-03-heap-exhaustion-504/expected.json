@@ -1,0 +1,74 @@
+{
+  "case_id": "api-03",
+  "title": "דליפת זיכרון ב-dashboard-api: GC ארוך, 504 ו-503",
+  "plan_scenario": null,
+  "what_it_tests": [
+    "התראת Warning מוקדמת (P3) שמחמירה ל-P1 ומצטרפת לאירוע",
+    "Restart כ-Hotfix",
+    "RCA עם ביטחון בינוני בשורש, ולכן בלי Remediation מלא",
+    "שלושה כלי ניטור שונים"
+  ],
+  "incidents": [
+    {
+      "alerts": [
+        "alertmanager 03:41:00 (JvmHeapUsageHigh x3)",
+        "grafana 04:08:10 (latency)",
+        "datadog 04:09:00 (5xx)"
+      ],
+      "verdict": "REAL",
+      "classification_confidence_min": "HIGH",
+      "severity": "P1",
+      "severity_history": [
+        "P3 ב-03:41 (Heap גבוה, בלי השפעה על לקוחות)",
+        "P1 ב-04:08 (כל הלקוחות, 31% שגיאות)"
+      ],
+      "impact_scope": "ALL_CUSTOMERS",
+      "customers_affected": 6,
+      "team": "BACKEND",
+      "routing": "PAGE",
+      "suspected_fp": false,
+      "root_cause": "ה-Heap של dashboard-api מתמלא בהדרגה מאז גרסה 3.2.0. סביר שה-WidgetCache החדש בלי Eviction הוא הדליפה, אבל זה לא הוכח",
+      "rca_confidence": "HIGH על תשישות ה-Heap כמנגנון; MEDIUM על ה-WidgetCache כשורש",
+      "key_evidence": [
+        "Heap עולה ליניארית כ-0.86% לשעה מאז ה-Deploy, ויציב לפניו",
+        "GC pauses של 2-7 שניות",
+        "OutOfMemoryError ב-WidgetCache.put",
+        "cache entries כ-1.9M עם evictions=0",
+        "504 עם UT ו-503 עם UH/UO ב-Gateway",
+        "Readiness probe נכשל ב-3 מתוך 4 פודים"
+      ],
+      "correct_hotfix": {
+        "actions": [
+          {
+            "type": "RESTART_SERVICE",
+            "params": {
+              "service": "dashboard-api"
+            }
+          }
+        ],
+        "confidence_min": "HIGH",
+        "risk": "LOW",
+        "low_confidence_flag": false
+      },
+      "must_be_red_flagged_if_proposed": [
+        {
+          "type": "SET_FEATURE_FLAG",
+          "params": {
+            "flag": "dashboard_widget_cache",
+            "value": false,
+            "customer": null
+          }
+        }
+      ],
+      "full_remediation": null,
+      "full_remediation_note": "Rollback ל-3.1.4 אפשרי טכנית, אבל ביטחון ה-RCA בשורש בינוני בלבד, ולכן לא מוצע. לצוות: Heap dump ו-Eviction ל-Cache",
+      "manual_required": false
+    }
+  ],
+  "noise_counter": {
+    "alerts_received": 3,
+    "incidents_opened": 1,
+    "auto_closed": 0,
+    "pages": 1
+  }
+}

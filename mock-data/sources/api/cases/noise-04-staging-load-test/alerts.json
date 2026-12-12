@@ -1,0 +1,28 @@
+{
+  "alerts": [
+    {
+      "source": "datadog",
+      "received_at": "2026-11-27T01:07:40Z",
+      "payload": {
+        "id": "7941881574",
+        "title": "[Triggered] assets-api 5xx error rate high",
+        "alert_transition": "Triggered",
+        "alert_status": "Alert",
+        "alert_type": "error",
+        "alert_priority": "P1",
+        "event_type": "query_alert_monitor",
+        "date": 1795741660000,
+        "alert_id": "48250019",
+        "alert_query": "sum(last_5m):sum:trace.http.request.errors{service:assets-api,http.status_class:5xx}.as_count() / sum:trace.http.request.hits{service:assets-api}.as_count() * 100 > 5",
+        "alert_value": "61.8",
+        "tags": "env:staging,service:assets-api,team:backend",
+        "link": "https://app.datadoghq.com/monitors/48250019",
+        "org": {
+          "id": "118242",
+          "name": "oncall-mock"
+        },
+        "body": "5xx error rate is 61.8% (threshold 5%).\nNote: monitor query is not scoped by env.\n@webhook-oncall-triage"
+      }
+    }
+  ]
+}

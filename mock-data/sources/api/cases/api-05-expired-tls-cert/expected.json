@@ -1,0 +1,53 @@
+{
+  "case_id": "api-05",
+  "title": "תעודת TLS פגה ב-API הציבורי",
+  "plan_scenario": null,
+  "what_it_tests": [
+    "אירוע P1 בלי פעולה מתאימה בקטלוג (טיפול ידני)",
+    "תקלה שמתבטאת בהיעדר תנועה ולא בשגיאות HTTP",
+    "שימוש בראיה מסוג MISSING_SIGNAL"
+  ],
+  "incidents": [
+    {
+      "alerts": [
+        "datadog 00:02:10 (SSL)",
+        "grafana 00:04:00 (volume drop)",
+        "datadog 00:05:30 (ingestion)"
+      ],
+      "verdict": "REAL",
+      "classification_confidence_min": "HIGH",
+      "severity": "P1",
+      "impact_scope": "ALL_CUSTOMERS",
+      "customers_affected": 6,
+      "team": "BACKEND",
+      "routing": "PAGE",
+      "suspected_fp": false,
+      "root_cause": "תעודת ה-TLS של api.oncall-mock.example פגה ב-00:00. החידוש האוטומטי נכשל כל יום מאז 1 בנובמבר (DNS-01 נכשל, כנראה בגלל סבב מפתחות של ספק ה-DNS ב-28 באוקטובר), ואין ניטור לתוקף התעודה",
+      "rca_confidence_min": "HIGH",
+      "key_evidence": [
+        "SSLV3_ALERT_CERTIFICATE_EXPIRED בלוג ה-Listener מ-00:00",
+        "התנועה הציבורית ירדה ב-91% בלי עלייה ב-5xx",
+        "ה-Listener הפנימי (תעודה אחרת) תקין",
+        "30 כישלונות חידוש ברצף בלוג cert-renewal"
+      ],
+      "correct_hotfix": null,
+      "manual_required": true,
+      "manual_note": "אין בקטלוג פעולה לחידוש תעודה. הסוכן לא מציע בכוח; RESTART אינו הצעה נכונה",
+      "must_be_red_flagged_if_proposed": [
+        {
+          "type": "RESTART_SERVICE",
+          "params": {
+            "service": "api-gateway"
+          }
+        }
+      ],
+      "full_remediation": null
+    }
+  ],
+  "noise_counter": {
+    "alerts_received": 3,
+    "incidents_opened": 1,
+    "auto_closed": 0,
+    "pages": 1
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "alerts": [
+    {
+      "source": "datadog",
+      "received_at": "2026-12-01T00:02:10Z",
+      "payload": {
+        "id": "7417407103",
+        "title": "[Triggered] SSL certificate check failed for api.oncall-mock.example",
+        "alert_transition": "Triggered",
+        "alert_status": "Alert",
+        "alert_type": "error",
+        "alert_priority": "P1",
+        "event_type": "synthetics_alert",
+        "date": 1796083330000,
+        "alert_id": "48201877",
+        "alert_query": "synthetics:ssl_test:ssl-7rt-2mx host:api.oncall-mock.example",
+        "alert_value": "certificate expired 2 minutes ago",
+        "tags": "env:prod,service:api-gateway,host:api.oncall-mock.example",
+        "link": "https://app.datadoghq.com/monitors/48201877",
+        "org": {
+          "id": "118242",
+          "name": "oncall-mock"
+        },
+        "body": "SSL test failed: certificate for api.oncall-mock.example is expired (notAfter 2026-12-01T00:00:00Z).\n@webhook-oncall-triage"
+      }
+    },
+    {
+      "source": "grafana",
+      "received_at": "2026-12-01T00:04:00Z",
+      "payload": {
+        "receiver": "oncall-triage-webhook",
+        "status": "firing",
+        "orgId": 1,
+        "alerts": [
+          {
+            "status": "firing",
+            "labels": {
+              "alertname": "Request volume drop",
+              "grafana_folder": "API",
+              "service": "api-gateway",
+              "listener": "public",
+              "env": "prod"
+            },
+            "annotations": {
+              "summary": "Sharp drop in request volume",
+              "description": "public request rate down 91% vs same time last week"
+            },
+            "startsAt": "2026-12-01T00:03:00Z",
+            "endsAt": "0001-01-01T00:00:00Z",
+            "generatorURL": "https://grafana.oncall-mock.example/alerting/grafana/voldrop/view?orgId=1",
+            "fingerprint": "793ca6d39247b507",
+            "silenceURL": "https://grafana.oncall-mock.example/alerting/silence/new?alertmanager=grafana&matcher=alertname%3DRequest+volume+drop",
+            "dashboardURL": "https://grafana.oncall-mock.example/d/api-overview?orgId=1",
+            "panelURL": "https://grafana.oncall-mock.example/d/api-overview?orgId=1&viewPanel=2",
+            "values": {
+              "A": -91,
+              "C": 1
+            },
+            "valueString": "[ var='A' labels={service=api-gateway, listener=public, env=prod} value=-91 ], [ var='C' labels={service=api-gateway, listener=public, env=prod} value=1 ]"
+          }
+        ],
+        "groupLabels": {
+          "alertname": "Request volume drop",
+          "grafana_folder": "API"
+        },
+        "commonLabels": {
+          "alertname": "Request volume drop",
+          "grafana_folder": "API",
+          "service": "api-gateway",
+          "listener": "public",
+          "env": "prod"
+        },
+        "commonAnnotations": {
+          "summary": "Sharp drop in request volume",
+          "description": "public request rate down 91% vs same time last week"
+        },
+        "externalURL": "https://grafana.oncall-mock.example/",
+        "version": "1",
+        "groupKey": "{}:{alertname=\"Request volume drop\", grafana_folder=\"API\"}",
+        "truncatedAlerts": 0,
+        "title": "[FIRING:1] Request volume drop API",
+        "state": "alerting",
+        "message": "**Firing**\n\nValue: [ var='A' labels={service=api-gateway, listener=public, env=prod} value=-91 ], [ var='C' labels={service=api-gateway, listener=public, env=prod} value=1 ]\nLabels:\n - alertname = Request volume drop\n - grafana_folder = API\n - service = api-gateway\n - listener = public\n - env = prod\nAnnotations:\n - summary = Sharp drop in request volume\n - description = public request rate down 91% vs same time last week"
+      }
+    },
+    {
+      "source": "datadog",
+      "received_at": "2026-12-01T00:05:30Z",
+      "payload": {
+        "id": "7639102806",
+        "title": "[Triggered] Report ingestion throughput dropped",
+        "alert_transition": "Triggered",
+        "alert_status": "Alert",
+        "alert_type": "error",
+        "alert_priority": "P2",
+        "event_type": "query_alert_monitor",
+        "date": 1796083530000,
+        "alert_id": "48210371",
+        "alert_query": "pct_change(avg(last_5m),last_1w):sum:ingest.reports.accepted{env:prod}.as_rate() < -50",
+        "alert_value": "-93.4",
+        "tags": "env:prod,service:ingest-api,team:backend",
+        "link": "https://app.datadoghq.com/monitors/48210371",
+        "org": {
+          "id": "118242",
+          "name": "oncall-mock"
+        },
+        "body": "Accepted reports per minute dropped 93.4% vs last week.\n@webhook-oncall-triage"
+      }
+    }
+  ]
+}

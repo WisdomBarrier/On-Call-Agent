@@ -1,0 +1,65 @@
+{
+ "alerts": [
+  {
+   "received_at": "2026-12-06T23:40:22.190Z",
+   "path": "/grafana",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "FrontendTrafficSpike",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "severity": "warning"
+      },
+      "annotations": {
+       "description": "Frontend server request rate above 25 req/s for 1 minute (baseline is about 13 req/s).",
+       "summary": "Frontend request rate is 28.44 req/s"
+      },
+      "startsAt": "2026-12-06T23:39:50Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-frontend-traffic/view?orgId=1",
+      "fingerprint": "d80144052d972404",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-frontend-traffic&matcher=env%3Ddemo&matcher=severity%3Dwarning&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-frontend-traffic",
+      "values": {
+       "A": 28.43665094260997,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={} type='query' value=28.43665094260997 ], [ var='C' labels={} type='threshold' value=1 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "FrontendTrafficSpike",
+     "grafana_folder": "OnCallTriage"
+    },
+    "commonLabels": {
+     "alertname": "FrontendTrafficSpike",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "severity": "warning"
+    },
+    "commonAnnotations": {
+     "description": "Frontend server request rate above 25 req/s for 1 minute (baseline is about 13 req/s).",
+     "summary": "Frontend request rate is 28.44 req/s"
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"FrontendTrafficSpike\", grafana_folder=\"OnCallTriage\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[FIRING:1] FrontendTrafficSpike OnCallTriage (demo warning)",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: A=28.43665094260997, C=1\nLabels:\n - alertname = FrontendTrafficSpike\n - env = demo\n - grafana_folder = OnCallTriage\n - severity = warning\nAnnotations:\n - description = Frontend server request rate above 25 req/s for 1 minute (baseline is about 13 req/s).\n - summary = Frontend request rate is 28.44 req/s\nSource: http://localhost/grafana/alerting/grafana/oncall-frontend-traffic/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-frontend-traffic&matcher=env%3Ddemo&matcher=severity%3Dwarning&orgId=1\n"
+   }
+  }
+ ]
+}

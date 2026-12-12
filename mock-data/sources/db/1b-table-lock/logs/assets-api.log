@@ -1,0 +1,850 @@
+2026-11-24 00:30:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 55ms
+2026-11-24 00:30:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 50ms
+2026-11-24 00:30:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 62ms
+2026-11-24 00:30:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 44ms
+2026-11-24 00:30:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 46ms
+2026-11-24 00:30:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 64ms
+2026-11-24 00:30:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 58ms
+2026-11-24 00:30:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 44ms
+2026-11-24 00:30:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 64ms
+2026-11-24 00:30:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 46ms
+2026-11-24 00:31:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 37ms
+2026-11-24 00:31:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 58ms
+2026-11-24 00:31:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 46ms
+2026-11-24 00:31:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 51ms
+2026-11-24 00:31:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 90ms
+2026-11-24 00:31:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 48ms
+2026-11-24 00:31:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 51ms
+2026-11-24 00:31:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 57ms
+2026-11-24 00:31:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 81ms
+2026-11-24 00:31:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 49ms
+2026-11-24 00:32:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 65ms
+2026-11-24 00:32:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 34ms
+2026-11-24 00:32:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 55ms
+2026-11-24 00:32:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 50ms
+2026-11-24 00:32:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 79ms
+2026-11-24 00:32:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 64ms
+2026-11-24 00:32:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 34ms
+2026-11-24 00:32:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 38ms
+2026-11-24 00:32:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 37ms
+2026-11-24 00:32:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_kestrel-media 58ms
+2026-11-24 00:33:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 108ms
+2026-11-24 00:33:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 68ms
+2026-11-24 00:33:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 62ms
+2026-11-24 00:33:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 62ms
+2026-11-24 00:33:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 60ms
+2026-11-24 00:33:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 51ms
+2026-11-24 00:33:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 59ms
+2026-11-24 00:33:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 58ms
+2026-11-24 00:33:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_kestrel-media 77ms
+2026-11-24 00:33:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_kestrel-media 77ms
+2026-11-24 00:34:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 68ms
+2026-11-24 00:34:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 49ms
+2026-11-24 00:34:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 83ms
+2026-11-24 00:34:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 49ms
+2026-11-24 00:34:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 43ms
+2026-11-24 00:34:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 75ms
+2026-11-24 00:34:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 73ms
+2026-11-24 00:34:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 52ms
+2026-11-24 00:34:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 56ms
+2026-11-24 00:34:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 80ms
+2026-11-24 00:35:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 52ms
+2026-11-24 00:35:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 66ms
+2026-11-24 00:35:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 48ms
+2026-11-24 00:35:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 31ms
+2026-11-24 00:35:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_kestrel-media 59ms
+2026-11-24 00:35:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 67ms
+2026-11-24 00:35:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 69ms
+2026-11-24 00:35:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 57ms
+2026-11-24 00:35:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 79ms
+2026-11-24 00:35:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 61ms
+2026-11-24 00:36:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 88ms
+2026-11-24 00:36:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 45ms
+2026-11-24 00:36:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 57ms
+2026-11-24 00:36:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 66ms
+2026-11-24 00:36:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 85ms
+2026-11-24 00:36:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 58ms
+2026-11-24 00:36:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 62ms
+2026-11-24 00:36:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 74ms
+2026-11-24 00:36:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 52ms
+2026-11-24 00:36:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 68ms
+2026-11-24 00:37:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 54ms
+2026-11-24 00:37:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 49ms
+2026-11-24 00:37:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 54ms
+2026-11-24 00:37:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 47ms
+2026-11-24 00:37:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 55ms
+2026-11-24 00:37:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 50ms
+2026-11-24 00:37:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 40ms
+2026-11-24 00:37:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 61ms
+2026-11-24 00:37:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 53ms
+2026-11-24 00:37:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 76ms
+2026-11-24 00:38:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 58ms
+2026-11-24 00:38:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 42ms
+2026-11-24 00:38:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 55ms
+2026-11-24 00:38:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 43ms
+2026-11-24 00:38:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 80ms
+2026-11-24 00:38:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 49ms
+2026-11-24 00:38:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 65ms
+2026-11-24 00:38:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 59ms
+2026-11-24 00:38:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 89ms
+2026-11-24 00:38:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 43ms
+2026-11-24 00:39:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_kestrel-media 42ms
+2026-11-24 00:39:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 44ms
+2026-11-24 00:39:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 43ms
+2026-11-24 00:39:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 59ms
+2026-11-24 00:39:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 48ms
+2026-11-24 00:39:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 62ms
+2026-11-24 00:39:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 49ms
+2026-11-24 00:39:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 69ms
+2026-11-24 00:39:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 47ms
+2026-11-24 00:39:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 62ms
+2026-11-24 00:40:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 45ms
+2026-11-24 00:40:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_kestrel-media 61ms
+2026-11-24 00:40:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 44ms
+2026-11-24 00:40:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 48ms
+2026-11-24 00:40:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 80ms
+2026-11-24 00:40:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 43ms
+2026-11-24 00:40:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 78ms
+2026-11-24 00:40:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 51ms
+2026-11-24 00:40:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 56ms
+2026-11-24 00:40:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 77ms
+2026-11-24 00:41:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 57ms
+2026-11-24 00:41:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 97ms
+2026-11-24 00:41:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 79ms
+2026-11-24 00:41:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 82ms
+2026-11-24 00:41:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 57ms
+2026-11-24 00:41:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 67ms
+2026-11-24 00:41:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 47ms
+2026-11-24 00:41:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 70ms
+2026-11-24 00:41:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 54ms
+2026-11-24 00:41:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 52ms
+2026-11-24 00:42:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 63ms
+2026-11-24 00:42:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 48ms
+2026-11-24 00:42:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 51ms
+2026-11-24 00:42:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 40ms
+2026-11-24 00:42:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 72ms
+2026-11-24 00:42:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 53ms
+2026-11-24 00:42:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 96ms
+2026-11-24 00:42:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 66ms
+2026-11-24 00:42:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 51ms
+2026-11-24 00:42:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 51ms
+2026-11-24 00:43:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 80ms
+2026-11-24 00:43:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 65ms
+2026-11-24 00:43:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 79ms
+2026-11-24 00:43:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 49ms
+2026-11-24 00:43:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 65ms
+2026-11-24 00:43:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 59ms
+2026-11-24 00:43:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 75ms
+2026-11-24 00:43:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 44ms
+2026-11-24 00:43:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 59ms
+2026-11-24 00:43:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 70ms
+2026-11-24 00:44:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 49ms
+2026-11-24 00:44:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 49ms
+2026-11-24 00:44:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 41ms
+2026-11-24 00:44:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 40ms
+2026-11-24 00:44:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 50ms
+2026-11-24 00:44:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 52ms
+2026-11-24 00:44:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 55ms
+2026-11-24 00:44:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 58ms
+2026-11-24 00:44:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 80ms
+2026-11-24 00:44:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 62ms
+2026-11-24 00:45:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 44ms
+2026-11-24 00:45:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 63ms
+2026-11-24 00:45:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 57ms
+2026-11-24 00:45:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 85ms
+2026-11-24 00:45:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 60ms
+2026-11-24 00:45:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 88ms
+2026-11-24 00:45:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 63ms
+2026-11-24 00:45:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 61ms
+2026-11-24 00:45:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 64ms
+2026-11-24 00:45:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 61ms
+2026-11-24 00:46:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 64ms
+2026-11-24 00:46:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 82ms
+2026-11-24 00:46:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 77ms
+2026-11-24 00:46:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 28ms
+2026-11-24 00:46:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 53ms
+2026-11-24 00:46:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 69ms
+2026-11-24 00:46:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 56ms
+2026-11-24 00:46:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 52ms
+2026-11-24 00:46:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 48ms
+2026-11-24 00:46:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 63ms
+2026-11-24 00:47:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 50ms
+2026-11-24 00:47:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 68ms
+2026-11-24 00:47:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 54ms
+2026-11-24 00:47:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 69ms
+2026-11-24 00:47:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 60ms
+2026-11-24 00:47:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 49ms
+2026-11-24 00:47:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 48ms
+2026-11-24 00:47:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 53ms
+2026-11-24 00:47:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 97ms
+2026-11-24 00:47:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 50ms
+2026-11-24 00:48:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 68ms
+2026-11-24 00:48:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 80ms
+2026-11-24 00:48:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 53ms
+2026-11-24 00:48:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 53ms
+2026-11-24 00:48:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 64ms
+2026-11-24 00:48:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 41ms
+2026-11-24 00:48:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 44ms
+2026-11-24 00:48:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 52ms
+2026-11-24 00:48:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 62ms
+2026-11-24 00:48:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 45ms
+2026-11-24 00:49:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 88ms
+2026-11-24 00:49:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 61ms
+2026-11-24 00:49:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 47ms
+2026-11-24 00:49:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 76ms
+2026-11-24 00:49:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 33ms
+2026-11-24 00:49:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 55ms
+2026-11-24 00:49:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 46ms
+2026-11-24 00:49:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 45ms
+2026-11-24 00:49:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 120ms
+2026-11-24 00:49:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 60ms
+2026-11-24 00:50:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 56ms
+2026-11-24 00:50:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_kestrel-media 51ms
+2026-11-24 00:50:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 57ms
+2026-11-24 00:50:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 47ms
+2026-11-24 00:50:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 61ms
+2026-11-24 00:50:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 48ms
+2026-11-24 00:50:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 53ms
+2026-11-24 00:50:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 57ms
+2026-11-24 00:50:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 39ms
+2026-11-24 00:50:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 52ms
+2026-11-24 00:51:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 35ms
+2026-11-24 00:51:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 104ms
+2026-11-24 00:51:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 54ms
+2026-11-24 00:51:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 62ms
+2026-11-24 00:51:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 58ms
+2026-11-24 00:51:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 50ms
+2026-11-24 00:51:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 56ms
+2026-11-24 00:51:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 74ms
+2026-11-24 00:51:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 45ms
+2026-11-24 00:51:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 28ms
+2026-11-24 00:52:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 109ms
+2026-11-24 00:52:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 47ms
+2026-11-24 00:52:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 57ms
+2026-11-24 00:52:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 55ms
+2026-11-24 00:52:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 69ms
+2026-11-24 00:52:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 50ms
+2026-11-24 00:52:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 41ms
+2026-11-24 00:52:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 65ms
+2026-11-24 00:52:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 48ms
+2026-11-24 00:52:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 56ms
+2026-11-24 00:53:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 49ms
+2026-11-24 00:53:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 67ms
+2026-11-24 00:53:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 52ms
+2026-11-24 00:53:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 58ms
+2026-11-24 00:53:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 46ms
+2026-11-24 00:53:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 59ms
+2026-11-24 00:53:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 68ms
+2026-11-24 00:53:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 57ms
+2026-11-24 00:53:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 79ms
+2026-11-24 00:53:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 62ms
+2026-11-24 00:54:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 36ms
+2026-11-24 00:54:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 62ms
+2026-11-24 00:54:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 83ms
+2026-11-24 00:54:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 66ms
+2026-11-24 00:54:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 38ms
+2026-11-24 00:54:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 104ms
+2026-11-24 00:54:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 44ms
+2026-11-24 00:54:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 81ms
+2026-11-24 00:54:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 45ms
+2026-11-24 00:55:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 46ms
+2026-11-24 00:55:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 37ms
+2026-11-24 00:54:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 63ms
+2026-11-24 00:55:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 74ms
+2026-11-24 00:55:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 52ms
+2026-11-24 00:55:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 49ms
+2026-11-24 00:55:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 71ms
+2026-11-24 00:55:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 69ms
+2026-11-24 00:55:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 43ms
+2026-11-24 00:55:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 53ms
+2026-11-24 00:55:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 74ms
+2026-11-24 00:56:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 56ms
+2026-11-24 00:56:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 38ms
+2026-11-24 00:56:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 45ms
+2026-11-24 00:56:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 80ms
+2026-11-24 00:56:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 72ms
+2026-11-24 00:56:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 59ms
+2026-11-24 00:56:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 66ms
+2026-11-24 00:56:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 76ms
+2026-11-24 00:56:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 66ms
+2026-11-24 00:56:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 46ms
+2026-11-24 00:57:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 41ms
+2026-11-24 00:57:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 50ms
+2026-11-24 00:57:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 67ms
+2026-11-24 00:57:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 52ms
+2026-11-24 00:57:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 41ms
+2026-11-24 00:57:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 52ms
+2026-11-24 00:57:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_kestrel-media 66ms
+2026-11-24 00:57:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 47ms
+2026-11-24 00:57:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 72ms
+2026-11-24 00:57:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 53ms
+2026-11-24 00:58:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 44ms
+2026-11-24 00:58:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 61ms
+2026-11-24 00:58:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 41ms
+2026-11-24 00:58:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 49ms
+2026-11-24 00:58:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 34ms
+2026-11-24 00:58:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 45ms
+2026-11-24 00:58:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 51ms
+2026-11-24 00:58:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 65ms
+2026-11-24 00:58:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_kestrel-media 71ms
+2026-11-24 00:58:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 76ms
+2026-11-24 00:59:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 58ms
+2026-11-24 00:59:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 70ms
+2026-11-24 00:59:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 64ms
+2026-11-24 00:59:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 47ms
+2026-11-24 00:59:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 44ms
+2026-11-24 00:59:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 56ms
+2026-11-24 00:59:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 80ms
+2026-11-24 00:59:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 80ms
+2026-11-24 00:59:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_kestrel-media 54ms
+2026-11-24 00:59:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 49ms
+2026-11-24 01:00:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 55ms
+2026-11-24 01:00:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 74ms
+2026-11-24 01:00:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 97ms
+2026-11-24 01:00:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 64ms
+2026-11-24 01:00:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 68ms
+2026-11-24 01:00:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 56ms
+2026-11-24 01:00:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 54ms
+2026-11-24 01:00:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 77ms
+2026-11-24 01:00:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 68ms
+2026-11-24 01:00:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 57ms
+2026-11-24 01:01:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 53ms
+2026-11-24 01:01:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 45ms
+2026-11-24 01:01:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 57ms
+2026-11-24 01:01:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 65ms
+2026-11-24 01:01:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 50ms
+2026-11-24 01:01:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 63ms
+2026-11-24 01:01:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 68ms
+2026-11-24 01:01:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 43ms
+2026-11-24 01:01:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 63ms
+2026-11-24 01:01:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 38ms
+2026-11-24 01:02:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 62ms
+2026-11-24 01:02:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 68ms
+2026-11-24 01:02:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 58ms
+2026-11-24 01:02:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 53ms
+2026-11-24 01:02:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 54ms
+2026-11-24 01:02:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 37ms
+2026-11-24 01:02:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 57ms
+2026-11-24 01:02:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 48ms
+2026-11-24 01:02:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 50ms
+2026-11-24 01:02:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 87ms
+2026-11-24 01:03:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 40ms
+2026-11-24 01:03:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 35ms
+2026-11-24 01:03:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_kestrel-media 58ms
+2026-11-24 01:03:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 53ms
+2026-11-24 01:03:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 49ms
+2026-11-24 01:03:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_kestrel-media 77ms
+2026-11-24 01:03:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 50ms
+2026-11-24 01:03:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 78ms
+2026-11-24 01:03:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 54ms
+2026-11-24 01:03:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 77ms
+2026-11-24 01:04:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 46ms
+2026-11-24 01:04:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 113ms
+2026-11-24 01:04:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 65ms
+2026-11-24 01:04:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 66ms
+2026-11-24 01:04:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 42ms
+2026-11-24 01:04:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 66ms
+2026-11-24 01:04:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 69ms
+2026-11-24 01:04:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 70ms
+2026-11-24 01:04:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 58ms
+2026-11-24 01:04:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 45ms
+2026-11-24 01:05:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 36ms
+2026-11-24 01:05:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 56ms
+2026-11-24 01:05:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 55ms
+2026-11-24 01:05:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 41ms
+2026-11-24 01:05:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 71ms
+2026-11-24 01:05:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_kestrel-media 58ms
+2026-11-24 01:05:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 49ms
+2026-11-24 01:05:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 54ms
+2026-11-24 01:05:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 63ms
+2026-11-24 01:06:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 66ms
+2026-11-24 01:06:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 59ms
+2026-11-24 01:06:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 83ms
+2026-11-24 01:05:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 55ms
+2026-11-24 01:06:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 53ms
+2026-11-24 01:06:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 56ms
+2026-11-24 01:06:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 60ms
+2026-11-24 01:06:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 47ms
+2026-11-24 01:06:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 72ms
+2026-11-24 01:06:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 69ms
+2026-11-24 01:06:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 43ms
+2026-11-24 01:07:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_kestrel-media 80ms
+2026-11-24 01:07:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 51ms
+2026-11-24 01:07:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 46ms
+2026-11-24 01:07:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 71ms
+2026-11-24 01:07:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_kestrel-media 54ms
+2026-11-24 01:07:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_kestrel-media 72ms
+2026-11-24 01:07:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 47ms
+2026-11-24 01:07:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 50ms
+2026-11-24 01:07:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 62ms
+2026-11-24 01:07:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 44ms
+2026-11-24 01:08:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 93ms
+2026-11-24 01:08:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 67ms
+2026-11-24 01:08:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 59ms
+2026-11-24 01:08:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 55ms
+2026-11-24 01:08:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 55ms
+2026-11-24 01:08:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 67ms
+2026-11-24 01:08:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 85ms
+2026-11-24 01:08:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 73ms
+2026-11-24 01:08:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 73ms
+2026-11-24 01:08:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 47ms
+2026-11-24 01:09:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 45ms
+2026-11-24 01:09:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 54ms
+2026-11-24 01:09:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 51ms
+2026-11-24 01:09:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 113ms
+2026-11-24 01:09:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 44ms
+2026-11-24 01:09:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 43ms
+2026-11-24 01:09:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 83ms
+2026-11-24 01:09:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 77ms
+2026-11-24 01:09:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 53ms
+2026-11-24 01:09:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 72ms
+2026-11-24 01:10:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_kestrel-media 69ms
+2026-11-24 01:10:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 44ms
+2026-11-24 01:10:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 46ms
+2026-11-24 01:10:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_bluefin-ins 54ms
+2026-11-24 01:10:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 52ms
+2026-11-24 01:10:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_kestrel-media 87ms
+2026-11-24 01:10:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 48ms
+2026-11-24 01:10:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_kestrel-media 81ms
+2026-11-24 01:10:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 60ms
+2026-11-24 01:10:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 65ms
+2026-11-24 01:11:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 45ms
+2026-11-24 01:11:06,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 86ms
+2026-11-24 01:11:12,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 64ms
+2026-11-24 01:11:18,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 92ms
+2026-11-24 01:11:24,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 49ms
+2026-11-24 01:11:30,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 35ms
+2026-11-24 01:11:36,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 65ms
+2026-11-24 01:11:42,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 51ms
+2026-11-24 01:11:48,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 57ms
+2026-11-24 01:11:54,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 88ms
+2026-11-24 01:12:00,000 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 43ms
+2026-11-24 01:12:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:12:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:12:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:12:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:12:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:12:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:12:42,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:12:48,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:12:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_pinecrest-gov
+2026-11-24 01:13:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:13:06,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:13:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:13:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:13:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:13:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:13:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:13:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:13:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:13:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_kestrel-media
+2026-11-24 01:14:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:14:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:14:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:14:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:14:24,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:14:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:14:36,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:14:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_pinecrest-gov
+2026-11-24 01:14:48,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:14:54,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:15:00,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:15:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:15:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:15:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:15:24,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:15:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:15:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:15:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:15:48,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:15:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:16:00,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:16:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:16:12,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:16:18,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:16:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:16:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:16:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:16:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:16:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:16:54,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:17:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:17:06,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:17:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:17:18,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:17:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:17:30,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:17:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:17:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:17:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:17:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:18:00,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:18:06,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:18:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:18:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:18:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_pinecrest-gov
+2026-11-24 01:18:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:18:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:18:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:18:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:18:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:19:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:19:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:19:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:19:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:19:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:19:36,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:19:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:19:48,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:19:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:19:30,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:20:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:20:06,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:20:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:20:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_kestrel-media
+2026-11-24 01:20:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:20:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:20:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:20:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:20:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:20:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:21:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:21:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:21:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:21:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:21:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:21:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:21:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:21:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:21:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:21:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:22:00,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:22:06,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:22:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:22:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_pinecrest-gov
+2026-11-24 01:22:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:22:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:22:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:22:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:22:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:22:54,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:23:00,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:23:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_kestrel-media
+2026-11-24 01:23:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_kestrel-media
+2026-11-24 01:23:18,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:23:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:23:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:23:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:23:42,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:23:48,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:23:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:24:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:24:06,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:24:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:24:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:24:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:24:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:24:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:24:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:24:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:24:54,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:25:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:25:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:25:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:25:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:25:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:25:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:25:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:25:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:25:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:25:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:26:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:26:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_pinecrest-gov
+2026-11-24 01:26:12,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:26:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:26:24,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:26:30,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:26:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_kestrel-media
+2026-11-24 01:26:42,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:26:48,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:26:54,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:27:00,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:27:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:27:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_kestrel-media
+2026-11-24 01:27:18,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:27:24,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:27:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:27:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:27:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:27:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:27:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:28:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_pinecrest-gov
+2026-11-24 01:28:06,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:28:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_pinecrest-gov
+2026-11-24 01:28:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:28:24,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:28:30,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:28:36,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:28:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:28:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:28:54,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:29:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:29:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:29:12,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:29:18,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:29:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:29:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:29:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:29:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:29:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:29:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:30:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:30:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:30:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:30:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:30:24,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:30:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:30:36,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:30:42,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:30:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:30:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_kestrel-media
+2026-11-24 01:31:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:31:06,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:31:12,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:31:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:31:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:31:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:31:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:31:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:31:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:31:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:32:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:32:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:32:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:32:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:32:24,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:32:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:32:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:32:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:32:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:32:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:33:00,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:33:06,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:33:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:33:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:33:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:33:30,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:33:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:33:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:33:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:33:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:34:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:34:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:34:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:34:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:34:30,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:34:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:34:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:34:42,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:34:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:34:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_kestrel-media
+2026-11-24 01:35:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:35:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:35:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:35:18,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:35:24,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:35:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:35:36,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:35:42,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:35:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:35:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:36:00,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:36:06,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:36:12,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:36:18,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:36:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:36:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:36:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:36:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:36:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:36:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:37:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:37:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:37:12,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:37:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:37:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:37:30,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:37:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:37:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:37:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_kestrel-media
+2026-11-24 01:37:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:38:00,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:38:06,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:38:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:38:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:38:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:38:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:38:36,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:38:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_kestrel-media
+2026-11-24 01:38:48,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:38:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:39:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:39:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:39:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:39:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:39:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:39:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:39:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:39:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:39:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:39:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:40:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_pinecrest-gov
+2026-11-24 01:40:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:40:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:40:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:40:24,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:40:30,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:40:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:40:42,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:40:48,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:40:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:41:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:41:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:41:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:41:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:41:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_pinecrest-gov
+2026-11-24 01:41:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:41:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:41:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:41:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:41:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:42:00,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:42:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:42:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:42:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:42:24,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:42:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:42:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:42:42,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:42:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:42:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:43:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:43:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:43:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:43:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:43:24,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:43:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:43:36,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:43:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:43:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:43:54,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:44:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:44:06,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:44:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:44:18,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:44:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:44:30,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:44:36,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:44:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:44:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:44:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:45:00,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:45:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:45:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:45:18,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:45:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:45:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:45:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:45:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:45:48,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:45:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_kestrel-media
+2026-11-24 01:46:00,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:46:06,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:46:12,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:46:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:46:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:46:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:46:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:46:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:46:48,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:46:54,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:47:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:47:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:47:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:47:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:47:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:47:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_kestrel-media
+2026-11-24 01:47:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:47:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:47:48,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:47:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:48:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:48:06,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:48:12,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:48:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:48:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:48:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:48:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:48:42,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:48:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_pinecrest-gov
+2026-11-24 01:48:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:49:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_pinecrest-gov
+2026-11-24 01:49:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:49:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:49:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:49:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:49:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:49:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:49:42,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:49:48,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:49:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:50:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_kestrel-media
+2026-11-24 01:50:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:50:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_orbit-energy
+2026-11-24 01:50:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:50:24,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:50:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:50:36,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:50:42,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:50:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:50:54,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:51:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:51:06,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:51:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_kestrel-media
+2026-11-24 01:51:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:51:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:51:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:51:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:51:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:51:48,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:51:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:52:00,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:52:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:52:12,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:52:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_pinecrest-gov
+2026-11-24 01:52:24,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:52:30,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:52:36,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:52:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_medix-health
+2026-11-24 01:52:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:52:54,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:53:00,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:53:06,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:53:12,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:53:18,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:53:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:53:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:53:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_acme-logistics
+2026-11-24 01:53:42,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:53:48,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:53:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank
+2026-11-24 01:54:00,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:54:06,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:54:12,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_kestrel-media
+2026-11-24 01:54:18,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:54:24,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_harbor-edu
+2026-11-24 01:54:30,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:54:36,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_bluefin-ins
+2026-11-24 01:54:42,000 ERROR [sqlalchemy.pool] TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00
+2026-11-24 01:54:48,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_tel-retail
+2026-11-24 01:54:54,000 ERROR [assets.db] OperationalError: (psycopg.errors.LockNotAvailable) canceling statement due to lock timeout tenant=cust_nordbank

@@ -1,0 +1,54 @@
+{
+  "case_id": "noise-05",
+  "window": {
+    "from": "2026-11-29T02:55:00Z",
+    "to": "2026-11-29T03:10:00Z"
+  },
+  "log_sampling": {
+    "gateway-access.jsonl": "1:300 לתנועה רגילה; בדיקות Synthetic במלואן"
+  },
+  "synthetic_tests": [
+    {
+      "id": "pub-3hd-8kq",
+      "name": "Public API health",
+      "url": "https://api.oncall-mock.example/api/v1/health",
+      "locations": [
+        "aws:eu-central-1",
+        "aws:us-east-1",
+        "aws:us-west-2",
+        "aws:eu-west-1",
+        "aws:ap-southeast-2"
+      ],
+      "alert_condition": "any 1 location failing for 2 consecutive runs",
+      "interval": "1m"
+    }
+  ],
+  "deploys": [],
+  "maintenance_windows": [],
+  "tenants": {
+    "tenant-x": {
+      "machines": 2310,
+      "plan": "enterprise"
+    },
+    "tenant-alpha": {
+      "machines": 1840,
+      "plan": "enterprise"
+    },
+    "tenant-bravo": {
+      "machines": 2950,
+      "plan": "enterprise"
+    },
+    "tenant-delta": {
+      "machines": 1210,
+      "plan": "business"
+    },
+    "tenant-echo": {
+      "machines": 520,
+      "plan": "business"
+    },
+    "tenant-foxtrot": {
+      "machines": 4100,
+      "plan": "enterprise"
+    }
+  }
+}

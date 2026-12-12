@@ -1,0 +1,19 @@
+{
+  "requests_per_sec_by_service": "sum by (service_name) (rate(traces_span_metrics_calls_total{span_kind=~\"SPAN_KIND_SERVER|SPAN_KIND_CONSUMER\"}[2m]))",
+  "errors_per_sec_by_service": "sum by (service_name) (rate(traces_span_metrics_calls_total{span_kind=~\"SPAN_KIND_SERVER|SPAN_KIND_CONSUMER\",status_code=\"STATUS_CODE_ERROR\"}[2m]))",
+  "error_rate_percent_by_service": "sum by (service_name) (rate(traces_span_metrics_calls_total{span_kind=~\"SPAN_KIND_SERVER|SPAN_KIND_CONSUMER\",status_code=\"STATUS_CODE_ERROR\"}[2m])) / sum by (service_name) (rate(traces_span_metrics_calls_total{span_kind=~\"SPAN_KIND_SERVER|SPAN_KIND_CONSUMER\"}[2m])) * 100",
+  "errors_per_sec_by_service_and_operation": "sum by (service_name, span_name) (rate(traces_span_metrics_calls_total{status_code=\"STATUS_CODE_ERROR\"}[2m])) > 0",
+  "latency_p95_ms_by_service": "histogram_quantile(0.95, sum by (service_name, le) (rate(traces_span_metrics_duration_milliseconds_bucket{span_kind=\"SPAN_KIND_SERVER\"}[2m])))",
+  "latency_p95_ms_by_operation": "histogram_quantile(0.95, sum by (service_name, span_name, le) (rate(traces_span_metrics_duration_milliseconds_bucket{span_kind=\"SPAN_KIND_SERVER\"}[2m])))",
+  "kafka_consumer_lag": "max by (group, topic) (kafka_consumer_group_lag_sum_ratio)",
+  "kafka_consumer_group_members": "max by (group) (kafka_consumer_group_members)",
+  "kafka_topic_offset": "max by (topic) (kafka_partition_current_offset_ratio)",
+  "container_memory_percent": "max by (container_name) (container_memory_percent_ratio)",
+  "container_memory_bytes": "max by (container_name) (container_memory_usage_total_bytes)",
+  "container_cpu_utilization": "max by (container_name) (container_cpu_utilization_ratio)",
+  "synthetic_check_2xx": "max by (http_url) (httpcheck_status{http_status_class=\"2xx\"})",
+  "synthetic_check_duration_ms": "max by (http_url) (httpcheck_duration_milliseconds)",
+  "postgres_backends": "sum(postgresql_backends)",
+  "postgres_rollbacks_per_sec": "sum(rate(postgresql_rollbacks_total[2m]))",
+  "feature_flag_evaluations_per_sec": "sum by (feature_flag_key) (rate(feature_flag_evaluation_requests_total[2m]))"
+}

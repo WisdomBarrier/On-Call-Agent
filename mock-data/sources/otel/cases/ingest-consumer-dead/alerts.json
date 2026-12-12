@@ -1,0 +1,551 @@
+{
+ "alerts": [
+  {
+   "received_at": "2026-12-06T23:05:50.165Z",
+   "path": "/grafana",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "ContainerMemoryHigh",
+       "container_name": "opensearch",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "severity": "warning"
+      },
+      "annotations": {
+       "description": "Container memory above 85% of its limit for 2 minutes.",
+       "summary": "Container opensearch memory at 96.55% of its limit"
+      },
+      "startsAt": "2026-12-06T21:05:20Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-container-mem/view?orgId=1",
+      "fingerprint": "ff3f7ac58d0525cd",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-container-mem&matcher=container_name%3Dopensearch&matcher=env%3Ddemo&matcher=severity%3Dwarning&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-container-mem",
+      "values": {
+       "A": 96.55036926269531,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={container_name=opensearch} type='query' value=96.55036926269531 ], [ var='C' labels={container_name=opensearch} type='threshold' value=1 ]",
+      "orgId": 1
+     },
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "ContainerMemoryHigh",
+       "container_name": "prometheus",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "severity": "warning"
+      },
+      "annotations": {
+       "description": "Container memory above 85% of its limit for 2 minutes.",
+       "summary": "Container prometheus memory at 87.54% of its limit"
+      },
+      "startsAt": "2026-12-06T23:05:20Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-container-mem/view?orgId=1",
+      "fingerprint": "5f239f25bc67e8d1",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-container-mem&matcher=container_name%3Dprometheus&matcher=env%3Ddemo&matcher=severity%3Dwarning&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-container-mem",
+      "values": {
+       "A": 87.537109375,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={container_name=prometheus} type='query' value=87.537109375 ], [ var='C' labels={container_name=prometheus} type='threshold' value=1 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "ContainerMemoryHigh",
+     "grafana_folder": "OnCallTriage"
+    },
+    "commonLabels": {
+     "alertname": "ContainerMemoryHigh",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "severity": "warning"
+    },
+    "commonAnnotations": {
+     "description": "Container memory above 85% of its limit for 2 minutes."
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"ContainerMemoryHigh\", grafana_folder=\"OnCallTriage\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[FIRING:2] ContainerMemoryHigh OnCallTriage (demo warning)",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: A=96.55036926269531, C=1\nLabels:\n - alertname = ContainerMemoryHigh\n - container_name = opensearch\n - env = demo\n - grafana_folder = OnCallTriage\n - severity = warning\nAnnotations:\n - description = Container memory above 85% of its limit for 2 minutes.\n - summary = Container opensearch memory at 96.55% of its limit\nSource: http://localhost/grafana/alerting/grafana/oncall-container-mem/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-container-mem&matcher=container_name%3Dopensearch&matcher=env%3Ddemo&matcher=severity%3Dwarning&orgId=1\n\nValue: A=87.537109375, C=1\nLabels:\n - alertname = ContainerMemoryHigh\n - container_name = prometheus\n - env = demo\n - grafana_folder = OnCallTriage\n - severity = warning\nAnnotations:\n - description = Container memory above 85% of its limit for 2 minutes.\n - summary = Container prometheus memory at 87.54% of its limit\nSource: http://localhost/grafana/alerting/grafana/oncall-container-mem/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-container-mem&matcher=container_name%3Dprometheus&matcher=env%3Ddemo&matcher=severity%3Dwarning&orgId=1\n"
+   }
+  },
+  {
+   "received_at": "2026-12-06T23:06:24.361Z",
+   "path": "/grafana",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "ServiceLatencyP95High",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "service_name": "shipping",
+       "severity": "warning"
+      },
+      "annotations": {
+       "description": "p95 server span duration above 1000ms for 2 minutes.",
+       "summary": "p95 latency on shipping is 1.52kms"
+      },
+      "startsAt": "2026-12-06T23:05:50Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-svc-latency/view?orgId=1",
+      "fingerprint": "9b9eb8b2e20a59f2",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-svc-latency&matcher=env%3Ddemo&matcher=service_name%3Dshipping&matcher=severity%3Dwarning&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-svc-latency",
+      "values": {
+       "A": 1519.999999999999,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={service_name=shipping} type='query' value=1519.999999999999 ], [ var='C' labels={service_name=shipping} type='threshold' value=1 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "ServiceLatencyP95High",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "shipping"
+    },
+    "commonLabels": {
+     "alertname": "ServiceLatencyP95High",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "shipping",
+     "severity": "warning"
+    },
+    "commonAnnotations": {
+     "description": "p95 server span duration above 1000ms for 2 minutes.",
+     "summary": "p95 latency on shipping is 1.52kms"
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"ServiceLatencyP95High\", grafana_folder=\"OnCallTriage\", service_name=\"shipping\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[FIRING:1] ServiceLatencyP95High OnCallTriage shipping (demo warning)",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: A=1519.999999999999, C=1\nLabels:\n - alertname = ServiceLatencyP95High\n - env = demo\n - grafana_folder = OnCallTriage\n - service_name = shipping\n - severity = warning\nAnnotations:\n - description = p95 server span duration above 1000ms for 2 minutes.\n - summary = p95 latency on shipping is 1.52kms\nSource: http://localhost/grafana/alerting/grafana/oncall-svc-latency/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-svc-latency&matcher=env%3Ddemo&matcher=service_name%3Dshipping&matcher=severity%3Dwarning&orgId=1\n"
+   }
+  },
+  {
+   "received_at": "2026-12-06T23:06:49.992Z",
+   "path": "/grafana",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "ContainerMemoryHigh",
+       "container_name": "opensearch",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "severity": "warning"
+      },
+      "annotations": {
+       "description": "Container memory above 85% of its limit for 2 minutes.",
+       "summary": "Container opensearch memory at 96.55% of its limit"
+      },
+      "startsAt": "2026-12-06T21:05:20Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-container-mem/view?orgId=1",
+      "fingerprint": "ff3f7ac58d0525cd",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-container-mem&matcher=container_name%3Dopensearch&matcher=env%3Ddemo&matcher=severity%3Dwarning&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-container-mem",
+      "values": {
+       "A": 96.54884338378906,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={container_name=opensearch} type='query' value=96.54884338378906 ], [ var='C' labels={container_name=opensearch} type='threshold' value=1 ]",
+      "orgId": 1
+     },
+     {
+      "status": "resolved",
+      "labels": {
+       "alertname": "ContainerMemoryHigh",
+       "container_name": "prometheus",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "severity": "warning"
+      },
+      "annotations": {
+       "description": "Container memory above 85% of its limit for 2 minutes.",
+       "summary": "Container prometheus memory at 84.65% of its limit"
+      },
+      "startsAt": "2026-12-06T23:05:20Z",
+      "endsAt": "2026-12-06T23:05:50Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-container-mem/view?orgId=1",
+      "fingerprint": "5f239f25bc67e8d1",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-container-mem&matcher=container_name%3Dprometheus&matcher=env%3Ddemo&matcher=severity%3Dwarning&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-container-mem",
+      "values": {
+       "A": 84.65234375,
+       "C": 0
+      },
+      "valueString": "[ var='A' labels={container_name=prometheus} type='query' value=84.65234375 ], [ var='C' labels={container_name=prometheus} type='threshold' value=0 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "ContainerMemoryHigh",
+     "grafana_folder": "OnCallTriage"
+    },
+    "commonLabels": {
+     "alertname": "ContainerMemoryHigh",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "severity": "warning"
+    },
+    "commonAnnotations": {
+     "description": "Container memory above 85% of its limit for 2 minutes."
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"ContainerMemoryHigh\", grafana_folder=\"OnCallTriage\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[FIRING:1, RESOLVED:1] ContainerMemoryHigh OnCallTriage (demo warning)",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: A=96.54884338378906, C=1\nLabels:\n - alertname = ContainerMemoryHigh\n - container_name = opensearch\n - env = demo\n - grafana_folder = OnCallTriage\n - severity = warning\nAnnotations:\n - description = Container memory above 85% of its limit for 2 minutes.\n - summary = Container opensearch memory at 96.55% of its limit\nSource: http://localhost/grafana/alerting/grafana/oncall-container-mem/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-container-mem&matcher=container_name%3Dopensearch&matcher=env%3Ddemo&matcher=severity%3Dwarning&orgId=1\n\n\n**Resolved**\n\nValue: A=84.65234375, C=0\nLabels:\n - alertname = ContainerMemoryHigh\n - container_name = prometheus\n - env = demo\n - grafana_folder = OnCallTriage\n - severity = warning\nAnnotations:\n - description = Container memory above 85% of its limit for 2 minutes.\n - summary = Container prometheus memory at 84.65% of its limit\nSource: http://localhost/grafana/alerting/grafana/oncall-container-mem/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-container-mem&matcher=container_name%3Dprometheus&matcher=env%3Ddemo&matcher=severity%3Dwarning&orgId=1\n"
+   }
+  },
+  {
+   "received_at": "2026-12-06T23:08:24.429Z",
+   "path": "/grafana",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "resolved",
+    "alerts": [
+     {
+      "status": "resolved",
+      "labels": {
+       "alertname": "ServiceLatencyP95High",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "service_name": "shipping",
+       "severity": "warning"
+      },
+      "annotations": {
+       "description": "p95 server span duration above 1000ms for 2 minutes.",
+       "summary": "p95 latency on shipping is 610ms"
+      },
+      "startsAt": "2026-12-06T23:05:50Z",
+      "endsAt": "2026-12-06T23:07:50Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-svc-latency/view?orgId=1",
+      "fingerprint": "9b9eb8b2e20a59f2",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-svc-latency&matcher=env%3Ddemo&matcher=service_name%3Dshipping&matcher=severity%3Dwarning&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-svc-latency",
+      "values": {
+       "A": 609.9999999999993,
+       "C": 0
+      },
+      "valueString": "[ var='A' labels={service_name=shipping} type='query' value=609.9999999999993 ], [ var='C' labels={service_name=shipping} type='threshold' value=0 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "ServiceLatencyP95High",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "shipping"
+    },
+    "commonLabels": {
+     "alertname": "ServiceLatencyP95High",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "service_name": "shipping",
+     "severity": "warning"
+    },
+    "commonAnnotations": {
+     "description": "p95 server span duration above 1000ms for 2 minutes.",
+     "summary": "p95 latency on shipping is 610ms"
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"ServiceLatencyP95High\", grafana_folder=\"OnCallTriage\", service_name=\"shipping\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[RESOLVED] ServiceLatencyP95High OnCallTriage shipping (demo warning)",
+    "state": "ok",
+    "message": "**Resolved**\n\nValue: A=609.9999999999993, C=0\nLabels:\n - alertname = ServiceLatencyP95High\n - env = demo\n - grafana_folder = OnCallTriage\n - service_name = shipping\n - severity = warning\nAnnotations:\n - description = p95 server span duration above 1000ms for 2 minutes.\n - summary = p95 latency on shipping is 610ms\nSource: http://localhost/grafana/alerting/grafana/oncall-svc-latency/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-svc-latency&matcher=env%3Ddemo&matcher=service_name%3Dshipping&matcher=severity%3Dwarning&orgId=1\n"
+   }
+  },
+  {
+   "received_at": "2026-12-06T23:08:49.984Z",
+   "path": "/grafana",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "ContainerMemoryHigh",
+       "container_name": "opensearch",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "severity": "warning"
+      },
+      "annotations": {
+       "description": "Container memory above 85% of its limit for 2 minutes.",
+       "summary": "Container opensearch memory at 96.68% of its limit"
+      },
+      "startsAt": "2026-12-06T21:05:20Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-container-mem/view?orgId=1",
+      "fingerprint": "ff3f7ac58d0525cd",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-container-mem&matcher=container_name%3Dopensearch&matcher=env%3Ddemo&matcher=severity%3Dwarning&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-container-mem",
+      "values": {
+       "A": 96.67778015136719,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={container_name=opensearch} type='query' value=96.67778015136719 ], [ var='C' labels={container_name=opensearch} type='threshold' value=1 ]",
+      "orgId": 1
+     },
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "ContainerMemoryHigh",
+       "container_name": "prometheus",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "severity": "warning"
+      },
+      "annotations": {
+       "description": "Container memory above 85% of its limit for 2 minutes.",
+       "summary": "Container prometheus memory at 85.41% of its limit"
+      },
+      "startsAt": "2026-12-06T23:08:20Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-container-mem/view?orgId=1",
+      "fingerprint": "5f239f25bc67e8d1",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-container-mem&matcher=container_name%3Dprometheus&matcher=env%3Ddemo&matcher=severity%3Dwarning&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-container-mem",
+      "values": {
+       "A": 85.412109375,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={container_name=prometheus} type='query' value=85.412109375 ], [ var='C' labels={container_name=prometheus} type='threshold' value=1 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "ContainerMemoryHigh",
+     "grafana_folder": "OnCallTriage"
+    },
+    "commonLabels": {
+     "alertname": "ContainerMemoryHigh",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "severity": "warning"
+    },
+    "commonAnnotations": {
+     "description": "Container memory above 85% of its limit for 2 minutes."
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"ContainerMemoryHigh\", grafana_folder=\"OnCallTriage\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[FIRING:2] ContainerMemoryHigh OnCallTriage (demo warning)",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: A=96.67778015136719, C=1\nLabels:\n - alertname = ContainerMemoryHigh\n - container_name = opensearch\n - env = demo\n - grafana_folder = OnCallTriage\n - severity = warning\nAnnotations:\n - description = Container memory above 85% of its limit for 2 minutes.\n - summary = Container opensearch memory at 96.68% of its limit\nSource: http://localhost/grafana/alerting/grafana/oncall-container-mem/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-container-mem&matcher=container_name%3Dopensearch&matcher=env%3Ddemo&matcher=severity%3Dwarning&orgId=1\n\nValue: A=85.412109375, C=1\nLabels:\n - alertname = ContainerMemoryHigh\n - container_name = prometheus\n - env = demo\n - grafana_folder = OnCallTriage\n - severity = warning\nAnnotations:\n - description = Container memory above 85% of its limit for 2 minutes.\n - summary = Container prometheus memory at 85.41% of its limit\nSource: http://localhost/grafana/alerting/grafana/oncall-container-mem/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-container-mem&matcher=container_name%3Dprometheus&matcher=env%3Ddemo&matcher=severity%3Dwarning&orgId=1\n"
+   }
+  },
+  {
+   "received_at": "2026-12-06T23:11:49.996Z",
+   "path": "/grafana",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "ContainerMemoryHigh",
+       "container_name": "opensearch",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "severity": "warning"
+      },
+      "annotations": {
+       "description": "Container memory above 85% of its limit for 2 minutes.",
+       "summary": "Container opensearch memory at 95.98% of its limit"
+      },
+      "startsAt": "2026-12-06T21:05:20Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-container-mem/view?orgId=1",
+      "fingerprint": "ff3f7ac58d0525cd",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-container-mem&matcher=container_name%3Dopensearch&matcher=env%3Ddemo&matcher=severity%3Dwarning&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-container-mem",
+      "values": {
+       "A": 95.9808349609375,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={container_name=opensearch} type='query' value=95.9808349609375 ], [ var='C' labels={container_name=opensearch} type='threshold' value=1 ]",
+      "orgId": 1
+     },
+     {
+      "status": "resolved",
+      "labels": {
+       "alertname": "ContainerMemoryHigh",
+       "container_name": "prometheus",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "severity": "warning"
+      },
+      "annotations": {
+       "description": "Container memory above 85% of its limit for 2 minutes.",
+       "summary": "Container prometheus memory at 84.49% of its limit"
+      },
+      "startsAt": "2026-12-06T23:08:20Z",
+      "endsAt": "2026-12-06T23:11:20Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-container-mem/view?orgId=1",
+      "fingerprint": "5f239f25bc67e8d1",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-container-mem&matcher=container_name%3Dprometheus&matcher=env%3Ddemo&matcher=severity%3Dwarning&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-container-mem",
+      "values": {
+       "A": 84.494140625,
+       "C": 0
+      },
+      "valueString": "[ var='A' labels={container_name=prometheus} type='query' value=84.494140625 ], [ var='C' labels={container_name=prometheus} type='threshold' value=0 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "ContainerMemoryHigh",
+     "grafana_folder": "OnCallTriage"
+    },
+    "commonLabels": {
+     "alertname": "ContainerMemoryHigh",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "severity": "warning"
+    },
+    "commonAnnotations": {
+     "description": "Container memory above 85% of its limit for 2 minutes."
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"ContainerMemoryHigh\", grafana_folder=\"OnCallTriage\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[FIRING:1, RESOLVED:1] ContainerMemoryHigh OnCallTriage (demo warning)",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: A=95.9808349609375, C=1\nLabels:\n - alertname = ContainerMemoryHigh\n - container_name = opensearch\n - env = demo\n - grafana_folder = OnCallTriage\n - severity = warning\nAnnotations:\n - description = Container memory above 85% of its limit for 2 minutes.\n - summary = Container opensearch memory at 95.98% of its limit\nSource: http://localhost/grafana/alerting/grafana/oncall-container-mem/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-container-mem&matcher=container_name%3Dopensearch&matcher=env%3Ddemo&matcher=severity%3Dwarning&orgId=1\n\n\n**Resolved**\n\nValue: A=84.494140625, C=0\nLabels:\n - alertname = ContainerMemoryHigh\n - container_name = prometheus\n - env = demo\n - grafana_folder = OnCallTriage\n - severity = warning\nAnnotations:\n - description = Container memory above 85% of its limit for 2 minutes.\n - summary = Container prometheus memory at 84.49% of its limit\nSource: http://localhost/grafana/alerting/grafana/oncall-container-mem/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-container-mem&matcher=container_name%3Dprometheus&matcher=env%3Ddemo&matcher=severity%3Dwarning&orgId=1\n"
+   }
+  },
+  {
+   "received_at": "2026-12-06T23:11:53.234Z",
+   "path": "/grafana",
+   "source": "grafana",
+   "payload": {
+    "receiver": "oncall-triage-webhook",
+    "status": "firing",
+    "alerts": [
+     {
+      "status": "firing",
+      "labels": {
+       "alertname": "KafkaConsumerGroupNoMembers",
+       "env": "demo",
+       "grafana_folder": "OnCallTriage",
+       "group": "fraud-detection",
+       "severity": "critical"
+      },
+      "annotations": {
+       "description": "No consumer in the group has been connected for 1 minute.",
+       "summary": "Consumer group fraud-detection has no active members"
+      },
+      "startsAt": "2026-12-06T23:11:20Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost/grafana/alerting/grafana/oncall-kafka-no-members/view?orgId=1",
+      "fingerprint": "247d57dca535e8ee",
+      "silenceURL": "http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-kafka-no-members&matcher=env%3Ddemo&matcher=group%3Dfraud-detection&matcher=severity%3Dcritical&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "ruleUID": "oncall-kafka-no-members",
+      "values": {
+       "A": 0,
+       "C": 1
+      },
+      "valueString": "[ var='A' labels={group=fraud-detection} type='query' value=0 ], [ var='C' labels={group=fraud-detection} type='threshold' value=1 ]",
+      "orgId": 1
+     }
+    ],
+    "groupLabels": {
+     "alertname": "KafkaConsumerGroupNoMembers",
+     "grafana_folder": "OnCallTriage"
+    },
+    "commonLabels": {
+     "alertname": "KafkaConsumerGroupNoMembers",
+     "env": "demo",
+     "grafana_folder": "OnCallTriage",
+     "group": "fraud-detection",
+     "severity": "critical"
+    },
+    "commonAnnotations": {
+     "description": "No consumer in the group has been connected for 1 minute.",
+     "summary": "Consumer group fraud-detection has no active members"
+    },
+    "externalURL": "http://localhost/grafana/",
+    "appVersion": "13.3.2",
+    "version": "1",
+    "groupKey": "{}:{alertname=\"KafkaConsumerGroupNoMembers\", grafana_folder=\"OnCallTriage\"}",
+    "truncatedAlerts": 0,
+    "orgId": 1,
+    "title": "[FIRING:1] KafkaConsumerGroupNoMembers OnCallTriage (demo fraud-detection critical)",
+    "state": "alerting",
+    "message": "**Firing**\n\nValue: A=0, C=1\nLabels:\n - alertname = KafkaConsumerGroupNoMembers\n - env = demo\n - grafana_folder = OnCallTriage\n - group = fraud-detection\n - severity = critical\nAnnotations:\n - description = No consumer in the group has been connected for 1 minute.\n - summary = Consumer group fraud-detection has no active members\nSource: http://localhost/grafana/alerting/grafana/oncall-kafka-no-members/view?orgId=1\nSilence: http://localhost/grafana/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Doncall-kafka-no-members&matcher=env%3Ddemo&matcher=group%3Dfraud-detection&matcher=severity%3Dcritical&orgId=1\n"
+   }
+  }
+ ]
+}

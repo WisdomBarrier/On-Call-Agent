@@ -1,0 +1,39 @@
+{
+  "case_id": "noise-03",
+  "title": "קפיצת 503 קצרה בזמן Deploy מתוזמן",
+  "plan_scenario": null,
+  "what_it_tests": [
+    "חלון Deploy מתוזמן",
+    "הבחנה מול api-02: כאן השגיאות נעלמות לבד והגרסה החדשה תקינה",
+    "Retries מוצלחים מראים שלא אבד מידע"
+  ],
+  "incidents": [
+    {
+      "alerts": [
+        "grafana 22:02:10 (firing)",
+        "grafana 22:04:10 (resolved)"
+      ],
+      "verdict": "FALSE_POSITIVE",
+      "classification_confidence_min": "HIGH",
+      "severity": "P4",
+      "impact_scope": "INTERNAL",
+      "routing": "AUTO_CLOSE",
+      "suspected_fp": false,
+      "noise_pattern_id": "noise_rolling_deploy_blip",
+      "key_evidence": [
+        "40 שניות של 503 עם UH, בדיוק כשפודים ישנים נכבו וחדשים עוד לא עלו",
+        "בתוך weekly-deploy-window",
+        "כל בקשה שנכשלה נשלחה שוב והצליחה (retry_attempt=1, 202)",
+        "הגרסה החדשה 2.15.0 מחזירה 202 מאז 22:02"
+      ],
+      "correct_hotfix": null,
+      "kb_note": "שווה משימה לבוקר: maxUnavailable=2 עם maxSurge=0 גורם לקפיצה בכל Deploy. לא פעולה של הלילה"
+    }
+  ],
+  "noise_counter": {
+    "alerts_received": 2,
+    "incidents_opened": 1,
+    "auto_closed": 1,
+    "pages": 0
+  }
+}

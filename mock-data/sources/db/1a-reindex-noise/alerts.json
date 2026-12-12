@@ -1,0 +1,25 @@
+[
+  {
+    "id": "alr_0101",
+    "source": "prometheus",
+    "service": "postgres-main",
+    "received_at": "2026-11-22T02:34:00Z",
+    "symptom": "עומס כתיבה גבוה ב-DB",
+    "metric": "postgres_write_iops",
+    "value": 3850,
+    "threshold": 3000,
+    "customer": null,
+    "incident_id": null,
+    "region": "us-east-1",
+    "hosts": [
+      "postgres-main-0"
+    ],
+    "raw": {
+      "labels": {
+        "alertname": "PostgresHighWriteIOPS",
+        "severity": "warning"
+      },
+      "for": "3m"
+    }
+  }
+]

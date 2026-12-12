@@ -1,0 +1,47 @@
+{
+  "case_id": "noise-01",
+  "window": {
+    "from": "2026-11-22T04:05:00Z",
+    "to": "2026-11-22T04:18:00Z"
+  },
+  "log_sampling": {
+    "reports-access.jsonl": "במלואו (תנועה נמוכה)",
+    "reports-api.jsonl": "במלואו"
+  },
+  "services": {
+    "reports-api": {
+      "version": "1.7.0",
+      "kind": "internal, scheduled report exports",
+      "customer_facing": false,
+      "retries": "scheduler retries failed jobs up to 3 times"
+    }
+  },
+  "deploys": [],
+  "maintenance_windows": [],
+  "tenants": {
+    "tenant-x": {
+      "machines": 2310,
+      "plan": "enterprise"
+    },
+    "tenant-alpha": {
+      "machines": 1840,
+      "plan": "enterprise"
+    },
+    "tenant-bravo": {
+      "machines": 2950,
+      "plan": "enterprise"
+    },
+    "tenant-delta": {
+      "machines": 1210,
+      "plan": "business"
+    },
+    "tenant-echo": {
+      "machines": 520,
+      "plan": "business"
+    },
+    "tenant-foxtrot": {
+      "machines": 4100,
+      "plan": "enterprise"
+    }
+  }
+}

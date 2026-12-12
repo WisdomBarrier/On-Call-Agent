@@ -1,0 +1,49 @@
+[
+  {
+    "id": "alr_0401",
+    "source": "datadog",
+    "service": "agent-ingest",
+    "received_at": "2026-11-26T02:41:10Z",
+    "symptom": "4xx rate high for tenant",
+    "metric": "http_4xx_rate_percent",
+    "value": 21.6,
+    "threshold": 5.0,
+    "customer": "cust_orbit-energy",
+    "incident_id": null,
+    "region": "us-east-1",
+    "hosts": [],
+    "raw": {
+      "monitor_id": 88410733,
+      "tags": [
+        "env:prod",
+        "service:agent-ingest",
+        "tenant:cust_orbit-energy"
+      ],
+      "for": "3m"
+    },
+    "_series": "agent_ingest.http_4xx_rate_percent{tenant=cust_orbit-energy}"
+  },
+  {
+    "id": "alr_0402",
+    "source": "grafana",
+    "service": "agent-ingest",
+    "received_at": "2026-11-26T02:41:40Z",
+    "symptom": "5xx rate high for tenant",
+    "metric": "http_5xx_rate_percent",
+    "value": 4.8,
+    "threshold": 2.0,
+    "customer": "cust_orbit-energy",
+    "incident_id": null,
+    "region": "us-east-1",
+    "hosts": [],
+    "raw": {
+      "labels": {
+        "alertname": "TenantIngest5xxHigh",
+        "severity": "critical",
+        "tenant": "cust_orbit-energy"
+      },
+      "for": "2m"
+    },
+    "_series": "agent_ingest.http_5xx_rate_percent{tenant=cust_orbit-energy}"
+  }
+]

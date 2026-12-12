@@ -1,0 +1,45 @@
+[
+  {
+    "id": "alr_0703",
+    "source": "cert-monitor",
+    "service": "partner-api",
+    "received_at": "2026-11-28T03:10:00Z",
+    "symptom": "Certificate expiring",
+    "metric": "cert_days_left",
+    "value": 8,
+    "threshold": 14,
+    "customer": null,
+    "incident_id": null,
+    "region": "global",
+    "hosts": [
+      "partner-api.secops-demo.test"
+    ],
+    "raw": {
+      "issuer": "R11",
+      "not_after": "2026-12-06T09:14:00Z"
+    }
+  },
+  {
+    "id": "alr_0704",
+    "source": "prometheus",
+    "service": "scan-worker",
+    "received_at": "2026-11-28T03:22:00Z",
+    "symptom": "CPU high",
+    "metric": "cpu_percent",
+    "value": 91,
+    "threshold": 90,
+    "customer": null,
+    "incident_id": null,
+    "region": "eu-west-1",
+    "hosts": [
+      "scan-worker-2"
+    ],
+    "raw": {
+      "labels": {
+        "alertname": "HostCPUHigh",
+        "instance": "scan-worker-2:9100"
+      },
+      "for": "5m"
+    }
+  }
+]

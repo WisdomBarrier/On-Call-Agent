@@ -1,0 +1,3 @@
+2026-11-27T01:38:20Z Normal  Upgrade  helmrelease/assets-api  upgraded 4.12.1 -> 4.13.0 (hooks: pre-upgrade job/assets-migrate)
+2026-11-27T01:38:50Z Normal  SuccessfulCreate  job/assets-migrate  Created pod: assets-migrate-x7k2p (backoffLimit=6, restartPolicy=OnFailure)
+2026-11-27T01:39:04Z Normal  Started  pod/assets-migrate-x7k2p  Started container migrate (attempt 1/6)

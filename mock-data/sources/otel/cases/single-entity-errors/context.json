@@ -1,0 +1,76 @@
+{
+  "case_id": "single-entity-errors",
+  "window": {
+    "from": "2026-12-06T22:07:19.819Z",
+    "to": "2026-12-06T22:18:22.661Z"
+  },
+  "environment": "OpenTelemetry Demo 3.1.0 (Astronomy Shop) on Docker Compose, single host. Real services, synthetic load from load-generator.",
+  "vicarius_framing": "Service names are the demo's own. Each scenario reproduces a failure pattern that is plausible in a SaaS platform like vRx; see docs/research/otel-vicarius-scenarios.md.",
+  "services": {
+    "frontend-proxy": {
+      "role": "edge proxy (Envoy) in front of the storefront and the API",
+      "team": "BACKEND"
+    },
+    "frontend": {
+      "role": "web frontend + API layer (Next.js)",
+      "team": "FRONTEND"
+    },
+    "checkout": {
+      "role": "orchestrates an order: calls cart, currency, payment, shipping, email; publishes to Kafka",
+      "team": "BACKEND"
+    },
+    "product-catalog": {
+      "role": "catalog lookups, backed by Postgres (astronomy-db)",
+      "team": "BACKEND"
+    },
+    "recommendation": {
+      "role": "ranking service called by frontend",
+      "team": "BACKEND"
+    },
+    "cart": {
+      "role": "session state, backed by Valkey",
+      "team": "BACKEND"
+    },
+    "payment": {
+      "role": "executes the charge for checkout",
+      "team": "BACKEND"
+    },
+    "fraud-detection": {
+      "role": "Kafka consumer of the 'orders' topic",
+      "team": "BACKEND"
+    },
+    "accounting": {
+      "role": "Kafka consumer of the 'orders' topic",
+      "team": "BACKEND"
+    },
+    "ad": {
+      "role": "ads widget, non-core",
+      "team": "FRONTEND"
+    },
+    "currency, shipping, quote, email": {
+      "role": "supporting services",
+      "team": "BACKEND"
+    },
+    "kafka": {
+      "role": "message broker for orders"
+    },
+    "astronomy-db": {
+      "role": "Postgres"
+    },
+    "flagd": {
+      "role": "feature flag service (OpenFeature)"
+    }
+  },
+  "action_catalog_mapping": {
+    "RESTART_SERVICE": "docker restart <service>",
+    "SET_FEATURE_FLAG": "change a flag in flagd",
+    "KILL_DB_SESSION": "pg_terminate_backend(<pid>) on astronomy-db"
+  },
+  "maintenance_windows": [],
+  "change_log": [
+    {
+      "at": "2026-12-06T22:11:19.824Z",
+      "change": "flagd: productCatalogFailure -> on"
+    }
+  ]
+}

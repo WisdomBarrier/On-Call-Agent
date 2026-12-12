@@ -1,0 +1,34 @@
+# Copyright The OpenTelemetry Authors
+# SPDX-License-Identifier: Apache-2.0
+# Modified for the On-Call Triage Agent recordings: alerts go to a local webhook sink.
+
+---
+apiVersion: 1
+
+contactPoints:
+  - orgId: 1
+    name: grafana-default-email
+    receivers:
+      - uid: grafana-default-email-uid
+        type: email
+        settings:
+          addresses: admin@example.com
+  - orgId: 1
+    name: oncall-triage-webhook
+    receivers:
+      - uid: oncall-triage-webhook-uid
+        type: webhook
+        settings:
+          url: http://alert-sink:8099/grafana
+          httpMethod: POST
+
+policies:
+  - orgId: 1
+    receiver: oncall-triage-webhook
+    group_by:
+      - grafana_folder
+      - alertname
+      - service_name
+    group_wait: 30s
+    group_interval: 1m
+    repeat_interval: 4h

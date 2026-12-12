@@ -1,0 +1,12 @@
+2026-11-23T01:00:02.000Z nightly-backup INFO starting pg_basebackup host=postgres-main-0 target=s3://db-backups-prod/2026/11/23/
+2026-11-23T01:01:30.000Z nightly-backup WARN io wait high on postgres-main-0 iowait=38%
+2026-11-23T01:03:02.000Z nightly-backup INFO progress 10% 4.5GB/41.0GB rate=210MB/s
+2026-11-23T01:06:02.000Z nightly-backup INFO progress 21% 8.8GB/41.0GB rate=225MB/s
+2026-11-23T01:09:02.000Z nightly-backup INFO progress 32% 13.3GB/41.0GB rate=206MB/s
+2026-11-23T01:12:02.000Z nightly-backup INFO progress 43% 17.9GB/41.0GB rate=222MB/s
+2026-11-23T01:15:02.000Z nightly-backup INFO progress 54% 22.2GB/41.0GB rate=204MB/s
+2026-11-23T01:18:02.000Z nightly-backup INFO progress 64% 26.6GB/41.0GB rate=220MB/s
+2026-11-23T01:21:02.000Z nightly-backup INFO progress 76% 31.3GB/41.0GB rate=216MB/s
+2026-11-23T01:24:02.000Z nightly-backup INFO progress 87% 35.8GB/41.0GB rate=201MB/s
+2026-11-23T01:27:02.000Z nightly-backup INFO progress 98% 40.5GB/41.0GB rate=199MB/s
+2026-11-23T01:27:40.000Z nightly-backup INFO completed 41.0GB in 27m38s checksum=ok

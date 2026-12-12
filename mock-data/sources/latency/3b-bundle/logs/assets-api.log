@@ -1,0 +1,1067 @@
+2026-11-22 23:02:30,904 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 56ms
+2026-11-22 23:03:27,948 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-22 23:03:29,826 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-22 23:04:38,019 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 145ms
+2026-11-22 23:04:38,646 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 60ms
+2026-11-22 23:04:50,960 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-22 23:04:56,583 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 72ms
+2026-11-22 23:05:16,495 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 31ms
+2026-11-22 23:06:41,879 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 71ms
+2026-11-22 23:08:29,599 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 36ms
+2026-11-22 23:09:31,756 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-22 23:09:49,861 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-22 23:10:26,010 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 86ms
+2026-11-22 23:10:57,795 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 37ms
+2026-11-22 23:11:17,344 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-22 23:11:47,130 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 41ms
+2026-11-22 23:13:12,061 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-22 23:14:46,023 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-22 23:15:22,507 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 60ms
+2026-11-22 23:15:42,634 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 57ms
+2026-11-22 23:16:20,217 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-22 23:16:36,457 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 55ms
+2026-11-22 23:17:00,137 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 84ms
+2026-11-22 23:17:44,931 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 64ms
+2026-11-22 23:17:47,408 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 86ms
+2026-11-22 23:19:07,736 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 119ms
+2026-11-22 23:19:31,289 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 68ms
+2026-11-22 23:19:43,284 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 154ms
+2026-11-22 23:20:29,110 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 115ms
+2026-11-22 23:20:59,688 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_8034
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-22 23:21:08,227 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 65ms
+2026-11-22 23:22:43,229 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 56ms
+2026-11-22 23:23:54,546 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 51ms
+2026-11-22 23:23:55,475 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 41ms
+2026-11-22 23:23:59,788 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 108ms
+2026-11-22 23:24:05,063 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 35ms
+2026-11-22 23:24:25,903 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 151ms
+2026-11-22 23:24:27,083 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 34ms
+2026-11-22 23:24:38,297 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 130ms
+2026-11-22 23:24:41,632 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 72ms
+2026-11-22 23:25:09,065 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 64ms
+2026-11-22 23:25:09,329 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 108ms
+2026-11-22 23:25:37,404 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-22 23:26:10,671 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-22 23:26:46,062 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 51ms
+2026-11-22 23:27:07,479 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 76ms
+2026-11-22 23:27:46,369 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 186ms
+2026-11-22 23:28:00,388 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 61ms
+2026-11-22 23:28:29,740 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 53ms
+2026-11-22 23:28:36,168 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 164ms
+2026-11-22 23:29:10,967 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 88ms
+2026-11-22 23:29:17,235 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-22 23:31:05,581 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 56ms
+2026-11-22 23:31:31,968 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 31ms
+2026-11-22 23:32:23,807 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_7494
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-22 23:33:44,066 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 55ms
+2026-11-22 23:33:45,217 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-22 23:34:01,115 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 42ms
+2026-11-22 23:36:12,113 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 90ms
+2026-11-22 23:37:38,719 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 198ms
+2026-11-22 23:37:39,505 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 44ms
+2026-11-22 23:37:49,535 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 58ms
+2026-11-22 23:38:15,418 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-22 23:36:08,150 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 118ms
+2026-11-22 23:38:30,711 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 137ms
+2026-11-22 23:38:58,500 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-22 23:39:59,076 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 61ms
+2026-11-22 23:42:00,710 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-22 23:42:05,803 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 118ms
+2026-11-22 23:42:12,104 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 66ms
+2026-11-22 23:42:24,922 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 54ms
+2026-11-22 23:42:31,027 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 40ms
+2026-11-22 23:42:33,143 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 90ms
+2026-11-22 23:42:51,814 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 137ms
+2026-11-22 23:42:55,109 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 70ms
+2026-11-22 23:42:57,614 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 196ms
+2026-11-22 23:43:30,034 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-22 23:44:09,502 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 94ms
+2026-11-22 23:44:25,732 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 47ms
+2026-11-22 23:44:32,528 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 22ms
+2026-11-22 23:44:40,823 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 37ms
+2026-11-22 23:45:23,090 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 143ms
+2026-11-22 23:46:13,382 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 31ms
+2026-11-22 23:46:17,555 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 64ms
+2026-11-22 23:46:48,149 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 32ms
+2026-11-22 23:46:57,398 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-22 23:48:52,606 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 146ms
+2026-11-22 23:49:31,645 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 68ms
+2026-11-22 23:50:41,528 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_6392
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-22 23:51:21,984 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 87ms
+2026-11-22 23:51:40,485 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 53ms
+2026-11-22 23:51:57,245 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 32ms
+2026-11-22 23:52:11,828 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 47ms
+2026-11-22 23:53:03,696 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 59ms
+2026-11-22 23:54:00,440 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 64ms
+2026-11-22 23:54:55,078 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 72ms
+2026-11-22 23:56:11,702 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 209ms
+2026-11-22 23:57:12,666 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-22 23:57:57,191 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 110ms
+2026-11-22 23:58:59,038 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 62ms
+2026-11-22 23:59:23,946 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 42ms
+2026-11-23 00:01:27,353 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 14ms
+2026-11-23 00:02:49,385 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 67ms
+2026-11-23 00:03:19,523 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 118ms
+2026-11-23 00:03:59,193 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 00:04:35,305 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 00:05:12,860 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 33ms
+2026-11-23 00:06:36,157 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 49ms
+2026-11-23 00:06:47,512 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 156ms
+2026-11-23 00:06:47,680 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 00:09:31,849 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 131ms
+2026-11-23 00:10:42,556 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 94ms
+2026-11-23 00:10:46,127 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 99ms
+2026-11-23 00:11:40,766 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 00:11:44,247 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 41ms
+2026-11-23 00:12:50,511 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 67ms
+2026-11-23 00:12:52,337 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_7247
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-23 00:12:53,543 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 67ms
+2026-11-23 00:13:23,472 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 31ms
+2026-11-23 00:13:35,340 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 00:15:22,120 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 134ms
+2026-11-23 00:15:52,587 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 91ms
+2026-11-23 00:16:14,964 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 68ms
+2026-11-23 00:16:30,728 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 27ms
+2026-11-23 00:17:04,702 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 86ms
+2026-11-23 00:17:44,667 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 30ms
+2026-11-23 00:18:32,042 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 43ms
+2026-11-23 00:18:36,134 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 203ms
+2026-11-23 00:18:45,717 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 00:19:21,908 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 42ms
+2026-11-23 00:20:23,903 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 63ms
+2026-11-23 00:21:19,790 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 00:21:46,462 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 99ms
+2026-11-23 00:22:08,380 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 00:22:51,846 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 40ms
+2026-11-23 00:23:11,365 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 98ms
+2026-11-23 00:23:15,264 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 32ms
+2026-11-23 00:24:05,422 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 69ms
+2026-11-23 00:24:29,022 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 46ms
+2026-11-23 00:25:41,807 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 93ms
+2026-11-23 00:25:42,343 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 00:26:23,620 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 00:26:46,709 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 115ms
+2026-11-23 00:26:51,847 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 84ms
+2026-11-23 00:26:59,562 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 00:27:32,693 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 81ms
+2026-11-23 00:28:06,604 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 78ms
+2026-11-23 00:29:18,503 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 27ms
+2026-11-23 00:29:25,513 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 40ms
+2026-11-23 00:29:32,029 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 74ms
+2026-11-23 00:30:40,026 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 00:30:55,321 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 93ms
+2026-11-23 00:31:23,610 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 64ms
+2026-11-23 00:31:51,875 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 00:32:17,943 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 163ms
+2026-11-23 00:32:40,789 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 41ms
+2026-11-23 00:32:45,306 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 69ms
+2026-11-23 00:32:50,973 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 00:34:15,287 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_9151
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-23 00:34:28,492 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 00:35:55,387 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 81ms
+2026-11-23 00:36:19,364 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 88ms
+2026-11-23 00:36:27,150 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 48ms
+2026-11-23 00:37:20,470 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 95ms
+2026-11-23 00:37:26,488 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 59ms
+2026-11-23 00:39:40,238 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 00:39:55,911 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 105ms
+2026-11-23 00:40:13,938 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 00:41:12,241 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 61ms
+2026-11-23 00:41:49,396 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 00:42:26,226 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 33ms
+2026-11-23 00:42:37,513 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 85ms
+2026-11-23 00:42:40,660 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 00:43:52,747 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 00:44:18,297 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 55ms
+2026-11-23 00:44:49,829 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 177ms
+2026-11-23 00:45:00,582 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 74ms
+2026-11-23 00:45:14,604 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 69ms
+2026-11-23 00:48:14,626 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 74ms
+2026-11-23 00:48:20,439 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 104ms
+2026-11-23 00:48:22,436 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 130ms
+2026-11-23 00:48:38,970 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 00:48:42,481 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 73ms
+2026-11-23 00:48:45,315 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 107ms
+2026-11-23 00:49:36,570 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 53ms
+2026-11-23 00:49:41,714 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 162ms
+2026-11-23 00:49:46,131 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_9396
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-23 00:50:19,645 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 29ms
+2026-11-23 00:51:05,377 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 68ms
+2026-11-23 00:52:32,520 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 32ms
+2026-11-23 00:53:00,806 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_9596
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-23 00:53:00,943 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 47ms
+2026-11-23 00:53:08,032 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 109ms
+2026-11-23 00:53:50,240 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 00:54:20,134 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 76ms
+2026-11-23 00:54:57,512 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 00:55:47,978 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 80ms
+2026-11-23 00:55:49,327 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 69ms
+2026-11-23 00:56:24,537 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 00:56:42,708 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 36ms
+2026-11-23 00:57:32,512 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 67ms
+2026-11-23 00:57:35,698 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 52ms
+2026-11-23 00:58:00,340 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 47ms
+2026-11-23 00:58:17,188 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 172ms
+2026-11-23 00:59:44,411 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 50ms
+2026-11-23 00:59:53,754 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 00:59:58,586 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 40ms
+2026-11-23 01:00:24,526 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 105ms
+2026-11-23 01:00:33,754 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 34ms
+2026-11-23 01:00:43,486 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 01:01:02,704 WARNING [db] slow query 1404ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:01:14,074 WARNING [db] slow query 1607ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:01:14,090 WARNING [db] slow query 1424ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:01:36,734 WARNING [db] slow query 788ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:01:49,733 WARNING [db] slow query 2384ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:01:52,746 WARNING [db] slow query 1968ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:01:56,729 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 888ms
+2026-11-23 01:02:02,436 WARNING [db] slow query 1991ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:02:05,902 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 470ms
+2026-11-23 01:02:14,247 WARNING [db] slow query 1632ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:02:22,273 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 549ms
+2026-11-23 01:02:32,897 WARNING [db] slow query 2136ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:02:48,538 WARNING [db] slow query 1538ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:02:52,722 WARNING [db] slow query 1919ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:02:57,279 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 614ms
+2026-11-23 01:02:58,284 WARNING [db] slow query 1043ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:03:04,540 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 760ms
+2026-11-23 01:03:36,380 WARNING [db] slow query 2021ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:04:04,600 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 01:04:04,626 WARNING [db] slow query 1549ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:04:04,869 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 70ms
+2026-11-23 01:05:18,421 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 35ms
+2026-11-23 01:05:51,524 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 164ms
+2026-11-23 01:05:57,959 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 57ms
+2026-11-23 01:06:04,916 WARNING [db] slow query 1280ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:06:29,733 WARNING [db] slow query 1459ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:06:34,882 WARNING [db] slow query 1551ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:06:53,766 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 36ms
+2026-11-23 01:07:37,334 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 151ms
+2026-11-23 01:07:41,391 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 45ms
+2026-11-23 01:07:54,427 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 172ms
+2026-11-23 01:08:07,760 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 72ms
+2026-11-23 01:08:32,807 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 92ms
+2026-11-23 01:08:44,609 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 93ms
+2026-11-23 01:08:46,010 WARNING [db] slow query 3044ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:09:00,743 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 01:09:24,172 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 127ms
+2026-11-23 01:09:41,042 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 01:09:51,030 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 49ms
+2026-11-23 01:10:01,818 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 128ms
+2026-11-23 01:10:06,145 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 44ms
+2026-11-23 01:10:15,954 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 74ms
+2026-11-23 01:11:41,200 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 20ms
+2026-11-23 01:11:43,590 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 57ms
+2026-11-23 01:11:51,763 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 01:12:22,768 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 31ms
+2026-11-23 01:12:35,327 WARNING [db] slow query 3055ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:12:39,447 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 151ms
+2026-11-23 01:13:51,515 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 48ms
+2026-11-23 01:13:57,027 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 62ms
+2026-11-23 01:14:41,572 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 65ms
+2026-11-23 01:15:01,794 WARNING [db] slow query 1404ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:15:39,514 WARNING [db] slow query 3797ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:17:51,183 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 56ms
+2026-11-23 01:18:43,497 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 01:19:20,370 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 36ms
+2026-11-23 01:19:56,976 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 147ms
+2026-11-23 01:20:01,199 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 122ms
+2026-11-23 01:20:49,908 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 01:20:56,179 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 39ms
+2026-11-23 01:21:21,871 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 74ms
+2026-11-23 01:22:10,132 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 37ms
+2026-11-23 01:22:11,587 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 111ms
+2026-11-23 01:22:28,371 WARNING [db] slow query 1070ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:22:36,269 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 139ms
+2026-11-23 01:22:42,193 WARNING [db] slow query 1387ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:23:48,476 WARNING [db] slow query 1380ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:24:45,413 WARNING [db] slow query 1369ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:25:14,812 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 01:25:17,406 WARNING [db] slow query 2716ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:26:06,502 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 196ms
+2026-11-23 01:26:34,958 WARNING [db] slow query 1552ms SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = %s ORDER BY a.last_seen DESC LIMIT 50
+2026-11-23 01:26:36,851 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 01:26:50,097 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 52ms
+2026-11-23 01:26:56,247 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 150ms
+2026-11-23 01:27:43,104 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 148ms
+2026-11-23 01:27:43,996 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 48ms
+2026-11-23 01:27:55,240 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 60ms
+2026-11-23 01:28:00,482 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 202ms
+2026-11-23 01:28:43,292 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 43ms
+2026-11-23 01:29:08,455 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 41ms
+2026-11-23 01:29:16,223 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 01:29:26,613 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 67ms
+2026-11-23 01:29:56,073 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 133ms
+2026-11-23 01:30:04,526 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 01:30:22,670 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 38ms
+2026-11-23 01:30:27,041 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 84ms
+2026-11-23 01:30:45,871 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 01:31:59,724 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 49ms
+2026-11-23 01:32:04,363 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 104ms
+2026-11-23 01:32:15,000 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 79ms
+2026-11-23 01:33:39,071 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 110ms
+2026-11-23 01:34:22,287 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 01:34:46,396 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 78ms
+2026-11-23 01:35:15,076 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 22ms
+2026-11-23 01:35:47,775 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 59ms
+2026-11-23 01:35:55,542 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_9546
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-23 01:36:21,457 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 67ms
+2026-11-23 01:36:33,643 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 136ms
+2026-11-23 01:36:38,603 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 85ms
+2026-11-23 01:36:39,578 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 35ms
+2026-11-23 01:37:13,123 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 70ms
+2026-11-23 01:37:49,467 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 78ms
+2026-11-23 01:38:53,480 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 79ms
+2026-11-23 01:39:15,977 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 95ms
+2026-11-23 01:39:29,058 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 109ms
+2026-11-23 01:40:45,846 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 252ms
+2026-11-23 01:40:46,683 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 01:41:14,817 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 130ms
+2026-11-23 01:41:58,066 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 160ms
+2026-11-23 01:42:05,216 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 01:42:21,582 INFO [assets.views] GET /assets status=401 tenant=cust_nordbank 47ms
+2026-11-23 01:43:22,422 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 84ms
+2026-11-23 01:44:16,375 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 59ms
+2026-11-23 01:44:33,925 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 97ms
+2026-11-23 01:45:11,668 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 01:45:22,077 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 127ms
+2026-11-23 01:45:25,775 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 95ms
+2026-11-23 01:46:15,918 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 157ms
+2026-11-23 01:46:45,890 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 64ms
+2026-11-23 01:47:03,363 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 01:47:50,775 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 01:48:15,752 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 233ms
+2026-11-23 01:48:27,471 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 45ms
+2026-11-23 01:48:51,014 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 01:50:20,181 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 01:51:00,207 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 235ms
+2026-11-23 01:52:14,128 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 87ms
+2026-11-23 01:53:07,874 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 45ms
+2026-11-23 01:53:46,691 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 148ms
+2026-11-23 01:53:51,931 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 107ms
+2026-11-23 01:54:14,444 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 42ms
+2026-11-23 01:54:52,607 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 146ms
+2026-11-23 01:55:01,317 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 61ms
+2026-11-23 01:55:29,031 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 106ms
+2026-11-23 01:55:31,198 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 168ms
+2026-11-23 01:56:47,921 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_6174
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-23 01:56:58,901 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 01:57:29,698 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 88ms
+2026-11-23 01:59:01,504 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 94ms
+2026-11-23 01:59:06,873 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 01:59:10,649 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 02:01:17,247 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_5373
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-23 02:02:06,859 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 71ms
+2026-11-23 02:02:43,304 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 96ms
+2026-11-23 02:04:16,101 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 57ms
+2026-11-23 02:04:24,187 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 02:05:29,161 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 83ms
+2026-11-23 02:06:02,441 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 183ms
+2026-11-23 02:06:22,162 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 101ms
+2026-11-23 02:07:28,849 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 38ms
+2026-11-23 02:07:29,457 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 93ms
+2026-11-23 02:08:03,823 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 76ms
+2026-11-23 02:10:55,095 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 79ms
+2026-11-23 02:11:19,191 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 116ms
+2026-11-23 02:12:17,250 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 21ms
+2026-11-23 02:12:35,934 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 02:12:37,104 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 02:12:55,251 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 02:13:01,237 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 75ms
+2026-11-23 02:13:46,729 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 168ms
+2026-11-23 02:15:12,553 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 02:15:14,970 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 69ms
+2026-11-23 02:15:24,933 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 02:16:12,950 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 43ms
+2026-11-23 02:16:28,755 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 128ms
+2026-11-23 02:16:55,843 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 40ms
+2026-11-23 02:16:57,656 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 02:17:57,390 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 65ms
+2026-11-23 02:18:33,566 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 99ms
+2026-11-23 02:18:34,584 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 48ms
+2026-11-23 02:19:11,220 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 106ms
+2026-11-23 02:19:14,019 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 48ms
+2026-11-23 02:19:27,609 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 72ms
+2026-11-23 02:20:08,021 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 101ms
+2026-11-23 02:20:42,674 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 88ms
+2026-11-23 02:20:57,342 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 77ms
+2026-11-23 02:21:21,590 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 46ms
+2026-11-23 02:21:24,678 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 56ms
+2026-11-23 02:21:59,016 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 82ms
+2026-11-23 02:22:26,569 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 40ms
+2026-11-23 02:22:31,868 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 41ms
+2026-11-23 02:23:14,947 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 91ms
+2026-11-23 02:24:30,972 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 77ms
+2026-11-23 02:25:05,869 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 78ms
+2026-11-23 02:26:37,648 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 45ms
+2026-11-23 02:26:54,892 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 107ms
+2026-11-23 02:27:21,278 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 55ms
+2026-11-23 02:27:55,085 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 02:28:38,256 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 79ms
+2026-11-23 02:28:57,437 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 02:29:04,458 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 96ms
+2026-11-23 02:29:57,578 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 105ms
+2026-11-23 02:30:25,412 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 32ms
+2026-11-23 02:30:38,603 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 62ms
+2026-11-23 02:31:03,768 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 69ms
+2026-11-23 02:31:57,331 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 129ms
+2026-11-23 02:32:03,034 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 25ms
+2026-11-23 02:32:30,163 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 33ms
+2026-11-23 02:32:43,899 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 104ms
+2026-11-23 02:33:04,920 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_5474
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-23 02:34:00,321 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 34ms
+2026-11-23 02:34:36,253 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 46ms
+2026-11-23 02:35:35,977 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 02:35:41,243 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 104ms
+2026-11-23 02:35:47,507 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 32ms
+2026-11-23 02:36:35,997 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 84ms
+2026-11-23 02:36:42,524 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 60ms
+2026-11-23 02:38:04,304 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_5121
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-23 02:38:26,129 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 77ms
+2026-11-23 02:39:08,628 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 76ms
+2026-11-23 02:41:56,686 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 55ms
+2026-11-23 02:42:29,871 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 02:42:57,451 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 46ms
+2026-11-23 02:43:00,599 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 134ms
+2026-11-23 02:43:35,932 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 242ms
+2026-11-23 02:45:38,280 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 149ms
+2026-11-23 02:45:45,403 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 158ms
+2026-11-23 02:47:20,831 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 92ms
+2026-11-23 02:47:27,608 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 95ms
+2026-11-23 02:47:29,205 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 37ms
+2026-11-23 02:48:00,217 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 02:48:27,977 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 33ms
+2026-11-23 02:49:23,133 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 197ms
+2026-11-23 02:49:54,507 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_7608
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-23 02:50:38,988 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 105ms
+2026-11-23 02:50:57,205 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 74ms
+2026-11-23 02:52:22,977 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 160ms
+2026-11-23 02:52:49,991 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 84ms
+2026-11-23 02:53:19,463 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 62ms
+2026-11-23 02:54:42,084 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 02:54:45,254 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 104ms
+2026-11-23 02:54:57,466 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 86ms
+2026-11-23 02:56:27,182 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_9048
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-23 02:56:48,833 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 69ms
+2026-11-23 02:58:58,474 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 02:58:59,892 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 89ms
+2026-11-23 02:59:02,025 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 52ms
+2026-11-23 02:59:55,121 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 03:00:17,637 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 30ms
+2026-11-23 03:00:19,407 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 03:00:55,941 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 03:01:00,957 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 28ms
+2026-11-23 03:01:17,927 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 55ms
+2026-11-23 03:02:51,772 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 03:02:57,108 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_9332
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-23 03:03:36,478 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 34ms
+2026-11-23 03:04:10,152 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 57ms
+2026-11-23 03:04:39,056 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 03:04:41,516 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 41ms
+2026-11-23 03:04:52,213 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 60ms
+2026-11-23 03:05:06,789 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 175ms
+2026-11-23 03:05:46,016 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 43ms
+2026-11-23 03:05:56,123 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 03:06:02,449 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 32ms
+2026-11-23 03:09:35,154 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 71ms
+2026-11-23 03:09:55,485 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 54ms
+2026-11-23 03:10:23,099 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 26ms
+2026-11-23 03:10:26,335 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 99ms
+2026-11-23 03:10:33,319 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 129ms
+2026-11-23 03:11:23,304 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 42ms
+2026-11-23 03:11:27,376 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 03:11:55,769 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 116ms
+2026-11-23 03:12:24,612 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 60ms
+2026-11-23 03:12:42,142 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 40ms
+2026-11-23 03:12:55,681 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 202ms
+2026-11-23 03:13:14,004 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 03:13:22,676 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 87ms
+2026-11-23 03:15:14,902 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 33ms
+2026-11-23 03:15:15,297 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 03:16:27,098 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 259ms
+2026-11-23 03:16:34,342 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_7303
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-23 03:16:41,110 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 53ms
+2026-11-23 03:18:22,468 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 37ms
+2026-11-23 03:18:22,733 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 112ms
+2026-11-23 03:18:25,620 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 74ms
+2026-11-23 03:19:00,380 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 03:19:39,295 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 64ms
+2026-11-23 03:20:44,185 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 41ms
+2026-11-23 03:21:37,222 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 208ms
+2026-11-23 03:22:35,167 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 36ms
+2026-11-23 03:22:56,446 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 03:23:38,877 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 63ms
+2026-11-23 03:24:41,462 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 33ms
+2026-11-23 03:25:09,319 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 03:25:36,671 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 56ms
+2026-11-23 03:26:25,487 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 108ms
+2026-11-23 03:27:14,339 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 03:27:36,811 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 73ms
+2026-11-23 03:27:37,677 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_6490
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-23 03:27:41,813 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 50ms
+2026-11-23 03:28:03,419 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 36ms
+2026-11-23 03:28:22,456 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 63ms
+2026-11-23 03:28:22,956 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_5278
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-23 03:28:51,798 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 03:29:12,354 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 03:29:42,721 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 42ms
+2026-11-23 03:30:03,277 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 173ms
+2026-11-23 03:30:25,350 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 271ms
+2026-11-23 03:30:31,407 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 99ms
+2026-11-23 03:30:43,918 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 56ms
+2026-11-23 03:31:22,795 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 129ms
+2026-11-23 03:31:32,713 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 03:31:42,506 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 97ms
+2026-11-23 03:31:55,393 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 168ms
+2026-11-23 03:31:59,558 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 39ms
+2026-11-23 03:33:48,695 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 42ms
+2026-11-23 03:33:51,811 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 03:34:35,936 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 52ms
+2026-11-23 03:35:05,900 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 48ms
+2026-11-23 03:36:46,178 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 51ms
+2026-11-23 03:36:49,631 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 209ms
+2026-11-23 03:37:06,507 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 153ms
+2026-11-23 03:37:44,047 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 80ms
+2026-11-23 03:37:54,784 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 79ms
+2026-11-23 03:39:10,989 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 39ms
+2026-11-23 03:39:53,841 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 173ms
+2026-11-23 03:40:19,409 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 68ms
+2026-11-23 03:41:57,472 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 60ms
+2026-11-23 03:41:57,851 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 03:42:00,778 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 25ms
+2026-11-23 03:42:01,492 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 84ms
+2026-11-23 03:42:01,498 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 03:42:03,094 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 57ms
+2026-11-23 03:42:28,544 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 03:42:35,652 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 132ms
+2026-11-23 03:42:53,406 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 49ms
+2026-11-23 03:44:37,050 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 69ms
+2026-11-23 03:45:24,582 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 98ms
+2026-11-23 03:47:02,757 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 03:47:14,421 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 03:47:58,521 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 73ms
+2026-11-23 03:48:13,661 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 94ms
+2026-11-23 03:48:27,536 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 33ms
+2026-11-23 03:48:34,303 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 272ms
+2026-11-23 03:48:41,657 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 03:49:09,978 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 166ms
+2026-11-23 03:49:14,017 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 50ms
+2026-11-23 03:49:29,571 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 48ms
+2026-11-23 03:49:36,577 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 03:50:39,277 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 48ms
+2026-11-23 03:50:59,221 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 86ms
+2026-11-23 03:51:17,969 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 56ms
+2026-11-23 03:51:24,405 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 52ms
+2026-11-23 03:51:34,233 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 51ms
+2026-11-23 03:51:43,223 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 69ms
+2026-11-23 03:51:58,755 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 49ms
+2026-11-23 03:52:07,616 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 31ms
+2026-11-23 03:52:12,751 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 03:52:12,962 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 45ms
+2026-11-23 03:52:49,290 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 193ms
+2026-11-23 03:53:14,790 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 116ms
+2026-11-23 03:53:26,823 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 03:54:41,558 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 85ms
+2026-11-23 03:54:47,354 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 110ms
+2026-11-23 03:55:52,827 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 147ms
+2026-11-23 03:55:54,947 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 58ms
+2026-11-23 03:56:08,524 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 107ms
+2026-11-23 03:56:13,854 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 25ms
+2026-11-23 03:56:17,428 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 03:56:40,763 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 45ms
+2026-11-23 03:57:13,873 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 77ms
+2026-11-23 03:58:52,980 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 37ms
+2026-11-23 04:01:22,450 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 57ms
+2026-11-23 04:03:04,309 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 174ms
+2026-11-23 04:05:50,593 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 140ms
+2026-11-23 04:06:32,469 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 89ms
+2026-11-23 04:07:33,864 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 04:08:58,952 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 52ms
+2026-11-23 04:09:33,571 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 78ms
+2026-11-23 04:09:55,238 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 128ms
+2026-11-23 04:10:02,562 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 58ms
+2026-11-23 04:11:40,598 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 113ms
+2026-11-23 04:12:36,096 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 102ms
+2026-11-23 04:12:36,096 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 102ms
+2026-11-23 04:13:05,405 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 179ms
+2026-11-23 04:13:29,855 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 53ms
+2026-11-23 04:13:30,617 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 46ms
+2026-11-23 04:14:33,695 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 19ms
+2026-11-23 04:14:48,923 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 58ms
+2026-11-23 04:15:18,161 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 44ms
+2026-11-23 04:15:24,273 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 39ms
+2026-11-23 04:15:29,724 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 45ms
+2026-11-23 04:15:42,284 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 52ms
+2026-11-23 04:16:32,126 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 193ms
+2026-11-23 04:16:57,260 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_9536
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-23 04:18:00,510 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 04:18:46,814 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 04:19:18,329 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 164ms
+2026-11-23 04:19:40,050 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 82ms
+2026-11-23 04:20:22,721 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 76ms
+2026-11-23 04:20:45,588 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 55ms
+2026-11-23 04:21:02,776 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 92ms
+2026-11-23 04:21:08,498 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_9343
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-23 04:21:24,707 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 47ms
+2026-11-23 04:22:04,990 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 54ms
+2026-11-23 04:22:54,523 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 110ms
+2026-11-23 04:22:58,818 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 04:23:21,291 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 263ms
+2026-11-23 04:23:22,900 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 04:23:25,063 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 87ms
+2026-11-23 04:23:30,048 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 72ms
+2026-11-23 04:23:42,094 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 36ms
+2026-11-23 04:24:01,545 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 45ms
+2026-11-23 04:24:03,299 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 114ms
+2026-11-23 04:24:11,489 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 04:24:19,582 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 04:24:28,442 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 168ms
+2026-11-23 04:25:08,802 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 60ms
+2026-11-23 04:25:17,432 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 59ms
+2026-11-23 04:27:19,872 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 77ms
+2026-11-23 04:28:31,218 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 373ms
+2026-11-23 04:29:09,917 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 50ms
+2026-11-23 04:30:12,116 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 46ms
+2026-11-23 04:30:52,820 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 43ms
+2026-11-23 04:31:52,739 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 163ms
+2026-11-23 04:32:13,599 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 156ms
+2026-11-23 04:32:39,575 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 102ms
+2026-11-23 04:32:59,807 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 57ms
+2026-11-23 04:33:45,364 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 147ms
+2026-11-23 04:35:52,332 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 26ms
+2026-11-23 04:36:33,638 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 244ms
+2026-11-23 04:36:38,229 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 87ms
+2026-11-23 04:36:42,036 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 69ms
+2026-11-23 04:37:06,695 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 33ms
+2026-11-23 04:37:35,537 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 91ms
+2026-11-23 04:37:56,232 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 04:38:11,929 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 51ms
+2026-11-23 04:38:35,274 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 61ms
+2026-11-23 04:38:58,877 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 138ms
+2026-11-23 04:39:21,515 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 126ms
+2026-11-23 04:39:42,708 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 04:39:45,864 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 83ms
+2026-11-23 04:39:58,101 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 60ms
+2026-11-23 04:40:50,266 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 86ms
+2026-11-23 04:41:36,931 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 65ms
+2026-11-23 04:42:34,410 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 88ms
+2026-11-23 04:43:10,528 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 97ms
+2026-11-23 04:44:24,992 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 04:45:37,977 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 58ms
+2026-11-23 04:46:37,696 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 88ms
+2026-11-23 04:46:38,008 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 101ms
+2026-11-23 04:46:59,753 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 41ms
+2026-11-23 04:47:29,008 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 123ms
+2026-11-23 04:47:35,554 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 117ms
+2026-11-23 04:48:05,397 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 40ms
+2026-11-23 04:50:44,145 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 110ms
+2026-11-23 04:51:12,399 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 78ms
+2026-11-23 04:51:16,361 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 94ms
+2026-11-23 04:51:49,671 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 04:52:27,462 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 04:52:38,574 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 57ms
+2026-11-23 04:53:20,200 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 04:54:02,997 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 50ms
+2026-11-23 04:54:05,216 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 36ms
+2026-11-23 04:54:58,718 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 75ms
+2026-11-23 04:56:07,607 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_9334
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-23 04:56:26,711 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 51ms
+2026-11-23 04:56:28,124 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 79ms
+2026-11-23 04:57:23,986 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 83ms
+2026-11-23 04:57:48,453 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 81ms
+2026-11-23 04:57:48,453 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 81ms
+2026-11-23 04:58:09,364 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 199ms
+2026-11-23 04:58:29,554 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 70ms
+2026-11-23 04:58:43,687 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 112ms
+2026-11-23 05:00:51,507 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 05:01:11,746 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 155ms
+2026-11-23 05:01:16,963 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 170ms
+2026-11-23 05:01:51,181 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 28ms
+2026-11-23 05:03:41,139 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 57ms
+2026-11-23 05:03:58,071 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_7661
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-23 05:04:23,693 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 85ms
+2026-11-23 05:05:43,016 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 41ms
+2026-11-23 05:06:10,674 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 05:06:36,554 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 109ms
+2026-11-23 05:06:46,430 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 05:07:12,970 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 71ms
+2026-11-23 05:07:18,730 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 51ms
+2026-11-23 05:08:08,580 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 05:08:32,389 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 121ms
+2026-11-23 05:08:32,389 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 121ms
+2026-11-23 05:09:16,796 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 89ms
+2026-11-23 05:09:24,856 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 162ms
+2026-11-23 05:10:06,464 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 47ms
+2026-11-23 05:10:19,940 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 05:10:34,489 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 434ms
+2026-11-23 05:10:46,460 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 85ms
+2026-11-23 05:10:48,663 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 62ms
+2026-11-23 05:11:40,296 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 47ms
+2026-11-23 05:11:49,957 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 44ms
+2026-11-23 05:11:54,584 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 52ms
+2026-11-23 05:11:55,752 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 107ms
+2026-11-23 05:12:14,681 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 05:12:41,155 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 59ms
+2026-11-23 05:13:20,875 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 50ms
+2026-11-23 05:13:39,633 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 45ms
+2026-11-23 05:14:02,480 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 74ms
+2026-11-23 05:14:46,879 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 97ms
+2026-11-23 05:14:47,927 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 05:15:20,366 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 80ms
+2026-11-23 05:15:24,477 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 97ms
+2026-11-23 05:16:09,612 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 05:16:44,179 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 142ms
+2026-11-23 05:16:48,058 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 40ms
+2026-11-23 05:17:52,433 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 94ms
+2026-11-23 05:17:59,664 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 48ms
+2026-11-23 05:18:45,165 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 63ms
+2026-11-23 05:19:03,523 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 97ms
+2026-11-23 05:19:31,949 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 60ms
+2026-11-23 05:19:33,643 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 69ms
+2026-11-23 05:19:35,792 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 118ms
+2026-11-23 05:19:50,181 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 77ms
+2026-11-23 05:20:15,386 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 67ms
+2026-11-23 05:20:30,958 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 90ms
+2026-11-23 05:20:30,958 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 90ms
+2026-11-23 05:20:39,152 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 36ms
+2026-11-23 05:20:41,899 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 05:21:03,048 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 42ms
+2026-11-23 05:22:02,975 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 68ms
+2026-11-23 05:23:46,536 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 44ms
+2026-11-23 05:23:52,448 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 141ms
+2026-11-23 05:24:00,602 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 37ms
+2026-11-23 05:26:13,771 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 86ms
+2026-11-23 05:26:52,887 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 99ms
+2026-11-23 05:27:10,462 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 129ms
+2026-11-23 05:27:44,675 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 110ms
+2026-11-23 05:28:00,810 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 74ms
+2026-11-23 05:28:17,568 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 83ms
+2026-11-23 05:29:23,045 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 102ms
+2026-11-23 05:30:03,386 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 185ms
+2026-11-23 05:30:53,513 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 54ms
+2026-11-23 05:31:54,610 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 157ms
+2026-11-23 05:32:26,387 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 103ms
+2026-11-23 05:32:27,213 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 107ms
+2026-11-23 05:33:08,945 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 47ms
+2026-11-23 05:33:36,351 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 66ms
+2026-11-23 05:34:19,223 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 45ms
+2026-11-23 05:35:58,484 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 92ms
+2026-11-23 05:36:25,906 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 32ms
+2026-11-23 05:36:56,850 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 70ms
+2026-11-23 05:37:52,369 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 05:38:01,452 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 70ms
+2026-11-23 05:38:25,065 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 100ms
+2026-11-23 05:39:41,104 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 128ms
+2026-11-23 05:39:42,637 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 50ms
+2026-11-23 05:40:17,360 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 05:40:38,664 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 88ms
+2026-11-23 05:41:17,988 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 05:41:30,566 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 114ms
+2026-11-23 05:42:39,407 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 05:42:59,384 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 79ms
+2026-11-23 05:43:10,760 INFO [assets.views] GET /assets status=401 tenant=cust_harbor-edu 33ms
+2026-11-23 05:43:29,806 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 115ms
+2026-11-23 05:43:32,378 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 05:43:51,016 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 47ms
+2026-11-23 05:44:18,781 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 75ms
+2026-11-23 05:44:38,761 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 05:44:59,839 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 102ms
+2026-11-23 05:45:00,642 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 73ms
+2026-11-23 05:45:30,689 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 182ms
+2026-11-23 05:45:53,768 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 62ms
+2026-11-23 05:47:03,730 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 17ms
+2026-11-23 05:47:20,854 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 65ms
+2026-11-23 05:48:45,678 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 05:48:47,535 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 123ms
+2026-11-23 05:48:54,292 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 05:49:10,313 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 65ms
+2026-11-23 05:50:31,311 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 62ms
+2026-11-23 05:51:04,256 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 160ms
+2026-11-23 05:51:47,291 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 46ms
+2026-11-23 05:52:04,528 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 94ms
+2026-11-23 05:52:35,536 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 05:53:26,460 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 05:53:33,672 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 05:54:39,810 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 126ms
+2026-11-23 05:54:56,188 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 67ms
+2026-11-23 05:55:02,137 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 42ms
+2026-11-23 05:55:53,687 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 05:56:35,932 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 62ms
+2026-11-23 05:56:49,072 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 182ms
+2026-11-23 05:58:18,998 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 05:58:42,806 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 54ms
+2026-11-23 05:56:45,136 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 108ms
+2026-11-23 05:59:29,498 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 92ms
+2026-11-23 05:59:31,814 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 149ms
+2026-11-23 05:59:31,892 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 06:00:03,278 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 44ms
+2026-11-23 06:00:07,838 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 47ms
+2026-11-23 06:00:12,085 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 160ms
+2026-11-23 06:00:18,552 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 51ms
+2026-11-23 06:00:19,229 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 42ms
+2026-11-23 06:01:12,851 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 24ms
+2026-11-23 06:01:26,245 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 241ms
+2026-11-23 06:01:34,260 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 29ms
+2026-11-23 06:02:40,871 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 59ms
+2026-11-23 06:02:49,835 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 49ms
+2026-11-23 06:02:57,254 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 42ms
+2026-11-23 06:03:13,360 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 75ms
+2026-11-23 06:03:15,393 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 207ms
+2026-11-23 06:03:16,035 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 264ms
+2026-11-23 06:03:26,209 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 29ms
+2026-11-23 06:03:28,683 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 183ms
+2026-11-23 06:03:39,667 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 06:03:50,009 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 75ms
+2026-11-23 06:04:09,842 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 122ms
+2026-11-23 06:05:07,219 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 121ms
+2026-11-23 06:05:22,945 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 134ms
+2026-11-23 06:05:32,454 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 50ms
+2026-11-23 06:05:44,445 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 88ms
+2026-11-23 06:06:12,959 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 103ms
+2026-11-23 06:06:30,914 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 06:08:13,111 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 140ms
+2026-11-23 06:09:35,329 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 77ms
+2026-11-23 06:09:53,149 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 06:10:40,178 INFO [assets.views] GET /assets status=401 tenant=cust_tel-retail 23ms
+2026-11-23 06:10:46,768 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 139ms
+2026-11-23 06:10:52,413 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 193ms
+2026-11-23 06:11:41,013 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 40ms
+2026-11-23 06:12:13,500 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 113ms
+2026-11-23 06:12:36,161 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 68ms
+2026-11-23 06:12:36,603 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 77ms
+2026-11-23 06:12:51,064 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 116ms
+2026-11-23 06:13:25,186 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 69ms
+2026-11-23 06:13:43,801 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 83ms
+2026-11-23 06:13:50,941 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 06:13:59,801 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 39ms
+2026-11-23 06:14:11,262 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 109ms
+2026-11-23 06:14:27,301 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 161ms
+2026-11-23 06:15:08,179 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 76ms
+2026-11-23 06:16:01,588 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 56ms
+2026-11-23 06:17:09,009 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 41ms
+2026-11-23 06:17:40,663 ERROR [reports.export] export failed tenant=cust_orbit-energy job=rj_8853
+Traceback (most recent call last):
+  File "/app/reports/export.py", line 214, in run_export
+    weights = cfg["risk_weights"]
+KeyError: 'risk_weights'
+2026-11-23 06:18:46,221 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 89ms
+2026-11-23 06:19:21,564 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 67ms
+2026-11-23 06:19:53,111 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 150ms
+2026-11-23 06:19:57,795 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 81ms
+2026-11-23 06:19:58,221 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 154ms
+2026-11-23 06:21:01,318 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 06:21:20,863 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 06:21:46,190 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 70ms
+2026-11-23 06:22:04,632 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 55ms
+2026-11-23 06:22:34,229 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 178ms
+2026-11-23 06:22:56,030 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 06:23:03,928 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 31ms
+2026-11-23 06:23:37,201 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 06:23:44,462 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 06:24:16,899 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 33ms
+2026-11-23 06:24:27,791 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 48ms
+2026-11-23 06:24:42,990 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 06:24:42,990 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 06:24:43,368 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 25ms
+2026-11-23 06:24:55,918 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 50ms
+2026-11-23 06:25:19,493 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 06:25:31,977 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 06:25:50,325 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 74ms
+2026-11-23 06:26:03,183 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 105ms
+2026-11-23 06:26:18,410 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 61ms
+2026-11-23 06:26:58,727 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 65ms
+2026-11-23 06:27:07,895 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 60ms
+2026-11-23 06:27:57,104 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 59ms
+2026-11-23 06:28:11,814 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 110ms
+2026-11-23 06:28:41,714 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 161ms
+2026-11-23 06:29:15,395 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 114ms
+2026-11-23 06:29:40,010 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 84ms
+2026-11-23 06:30:01,760 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 56ms
+2026-11-23 06:30:03,888 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 89ms
+2026-11-23 06:30:14,845 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 100ms
+2026-11-23 06:30:16,719 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 67ms
+2026-11-23 06:30:20,776 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 95ms
+2026-11-23 06:30:30,571 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 85ms
+2026-11-23 06:30:46,607 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 63ms
+2026-11-23 06:31:49,116 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 108ms
+2026-11-23 06:32:08,604 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 47ms
+2026-11-23 06:32:15,005 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 149ms
+2026-11-23 06:31:10,170 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 100ms
+2026-11-23 06:32:17,689 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 89ms
+2026-11-23 06:32:24,675 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 54ms
+2026-11-23 06:32:54,692 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 06:34:54,944 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 81ms
+2026-11-23 06:35:01,031 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 67ms
+2026-11-23 06:35:14,592 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 138ms
+2026-11-23 06:35:31,359 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 183ms
+2026-11-23 06:35:32,926 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 95ms
+2026-11-23 06:35:33,983 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 48ms
+2026-11-23 06:35:36,965 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 90ms
+2026-11-23 06:37:01,269 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 97ms
+2026-11-23 06:37:32,133 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 52ms
+2026-11-23 06:37:49,941 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 73ms
+2026-11-23 06:39:36,912 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 06:39:46,548 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 06:39:51,409 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 138ms
+2026-11-23 06:40:28,802 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 65ms
+2026-11-23 06:40:45,780 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 106ms
+2026-11-23 06:40:50,982 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 396ms
+2026-11-23 06:41:07,688 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 56ms
+2026-11-23 06:43:08,920 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 95ms
+2026-11-23 06:43:18,277 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 06:43:59,522 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 42ms
+2026-11-23 06:44:09,579 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 06:44:52,993 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 126ms
+2026-11-23 06:44:53,047 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 40ms
+2026-11-23 06:44:53,219 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 71ms
+2026-11-23 06:44:54,565 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 06:45:09,242 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 36ms
+2026-11-23 06:45:20,432 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 80ms
+2026-11-23 06:45:24,036 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 47ms
+2026-11-23 06:45:53,658 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 51ms
+2026-11-23 06:46:05,916 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 06:46:13,835 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 06:46:15,572 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 35ms
+2026-11-23 06:47:04,479 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 94ms
+2026-11-23 06:47:11,751 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 190ms
+2026-11-23 06:47:51,584 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 134ms
+2026-11-23 06:48:07,039 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 67ms
+2026-11-23 06:48:14,924 INFO [assets.views] GET /assets status=200 tenant=cust_pinecrest-gov 30ms
+2026-11-23 06:48:20,364 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 61ms
+2026-11-23 06:48:46,897 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 112ms
+2026-11-23 06:49:08,875 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 65ms
+2026-11-23 06:49:16,386 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 45ms
+2026-11-23 06:49:42,935 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 94ms
+2026-11-23 06:50:00,825 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 30ms
+2026-11-23 06:50:54,930 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 57ms
+2026-11-23 06:50:55,201 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 161ms
+2026-11-23 06:51:07,881 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 93ms
+2026-11-23 06:51:58,958 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 124ms
+2026-11-23 06:52:00,712 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 86ms
+2026-11-23 06:52:41,041 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 50ms
+2026-11-23 06:52:45,053 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 104ms
+2026-11-23 06:53:07,953 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 06:53:59,189 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 61ms
+2026-11-23 06:54:08,009 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 45ms
+2026-11-23 06:54:12,487 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 73ms
+2026-11-23 06:55:00,194 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 56ms
+2026-11-23 06:55:18,279 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 51ms
+2026-11-23 06:55:33,730 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 127ms
+2026-11-23 06:56:09,981 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 27ms
+2026-11-23 06:56:13,976 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 06:57:03,071 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 53ms
+2026-11-23 06:57:18,696 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 17ms
+2026-11-23 06:57:42,087 INFO [assets.views] GET /assets status=200 tenant=cust_kestrel-media 157ms
+2026-11-23 06:57:51,038 INFO [assets.views] GET /assets status=200 tenant=cust_bluefin-ins 32ms
+2026-11-23 06:57:58,596 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 30ms
+2026-11-23 06:58:06,467 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 06:58:11,812 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 06:58:42,472 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 62ms
+2026-11-23 06:59:03,834 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 60ms
+2026-11-23 06:59:07,969 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 07:00:23,930 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 104ms
+2026-11-23 07:00:28,488 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 38ms
+2026-11-23 07:00:43,978 WARNING [py.warnings] /app/assets/pagination.py:88: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal
+2026-11-23 07:00:47,022 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-23 07:00:54,246 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 142ms
+2026-11-23 07:00:57,600 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 34ms
+2026-11-23 07:01:00,534 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 259ms
+2026-11-23 07:01:33,699 INFO [assets.views] GET /assets status=200 tenant=cust_medix-health 32ms
+2026-11-23 07:01:51,461 INFO [assets.views] GET /assets status=200 tenant=cust_tel-retail 30ms
+2026-11-23 07:02:04,408 INFO [assets.views] GET /assets status=200 tenant=cust_harbor-edu 45ms
+2026-11-23 07:02:12,789 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 44ms
+2026-11-23 07:03:09,310 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 293ms
+2026-11-23 07:03:34,194 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 48ms
+2026-11-23 07:03:48,476 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 44ms
+2026-11-23 07:04:01,769 INFO [assets.views] GET /assets status=200 tenant=cust_orbit-energy 189ms
+2026-11-23 07:04:10,592 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 43ms
+2026-11-23 07:04:40,941 INFO [assets.views] GET /assets status=200 tenant=cust_nordbank 75ms
+2026-11-23 07:04:48,524 INFO [assets.views] GET /assets status=200 tenant=cust_acme-logistics 86ms

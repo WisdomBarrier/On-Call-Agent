@@ -1,0 +1,39 @@
+[
+  {
+    "id": "chg_7401",
+    "at": "2026-11-26T02:10:12Z",
+    "type": "CONFIG",
+    "service": "api-gateway",
+    "key": "rate_limit_per_minute",
+    "customer": "cust_orbit-energy",
+    "from": "3000",
+    "to": "2400",
+    "by": "noa.k",
+    "ticket": "CS-1188"
+  },
+  {
+    "id": "chg_7402",
+    "at": "2026-11-26T02:35:00Z",
+    "type": "AGENT_ROLLOUT",
+    "service": "endpoint-agent",
+    "customer": "cust_orbit-energy",
+    "from_version": "7.2.4",
+    "to_version": "7.3.0",
+    "by": "rollout-controller",
+    "waves": [
+      {
+        "at": "2026-11-26T02:35:00Z",
+        "target_machines": 120
+      },
+      {
+        "at": "2026-11-26T02:43:00Z",
+        "target_machines": 480
+      },
+      {
+        "at": "2026-11-26T02:53:00Z",
+        "target_machines": 900
+      }
+    ],
+    "status": "IN_PROGRESS"
+  }
+]

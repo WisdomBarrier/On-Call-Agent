@@ -1,0 +1,866 @@
+2026-11-27 01:20:02,470 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 73ms
+2026-11-27 01:20:05,993 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 90ms
+2026-11-27 01:20:09,320 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 67ms
+2026-11-27 01:20:12,843 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 58ms
+2026-11-27 01:20:14,566 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 81ms
+2026-11-27 01:20:18,885 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 69ms
+2026-11-27 01:20:21,382 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 78ms
+2026-11-27 01:20:24,037 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 37ms
+2026-11-27 01:20:26,216 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 69ms
+2026-11-27 01:20:27,981 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 46ms
+2026-11-27 01:20:30,527 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 53ms
+2026-11-27 01:20:35,197 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_harbor-edu
+2026-11-27 01:20:35,197 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 48ms
+2026-11-27 01:20:38,036 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 89ms
+2026-11-27 01:20:41,777 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 47ms
+2026-11-27 01:20:45,878 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 67ms
+2026-11-27 01:20:49,939 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 71ms
+2026-11-27 01:20:51,892 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 38ms
+2026-11-27 01:20:56,305 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 41ms
+2026-11-27 01:21:00,153 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 79ms
+2026-11-27 01:21:01,721 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 72ms
+2026-11-27 01:21:05,512 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 57ms
+2026-11-27 01:21:09,835 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 46ms
+2026-11-27 01:21:11,833 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 66ms
+2026-11-27 01:21:14,035 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 62ms
+2026-11-27 01:21:16,735 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 52ms
+2026-11-27 01:21:20,572 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 90ms
+2026-11-27 01:21:25,373 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 38ms
+2026-11-27 01:21:27,044 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 45ms
+2026-11-27 01:21:32,010 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 37ms
+2026-11-27 01:21:34,103 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 49ms
+2026-11-27 01:21:34,103 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 49ms
+2026-11-27 01:21:38,337 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 65ms
+2026-11-27 01:21:42,411 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 66ms
+2026-11-27 01:21:46,493 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 42ms
+2026-11-27 01:21:49,929 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 54ms
+2026-11-27 01:21:51,937 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 63ms
+2026-11-27 01:21:55,316 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 60ms
+2026-11-27 01:21:58,882 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 61ms
+2026-11-27 01:22:03,367 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 35ms
+2026-11-27 01:22:08,359 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 67ms
+2026-11-27 01:22:11,963 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 45ms
+2026-11-27 01:22:15,675 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 74ms
+2026-11-27 01:22:17,967 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 73ms
+2026-11-27 01:22:20,898 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 79ms
+2026-11-27 01:22:25,082 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 39ms
+2026-11-27 01:22:29,782 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 76ms
+2026-11-27 01:22:31,651 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 74ms
+2026-11-27 01:22:34,666 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 70ms
+2026-11-27 01:22:39,535 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 52ms
+2026-11-27 01:22:42,672 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 51ms
+2026-11-27 01:22:45,562 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 73ms
+2026-11-27 01:22:47,739 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 89ms
+2026-11-27 01:22:52,135 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 48ms
+2026-11-27 01:22:53,738 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 44ms
+2026-11-27 01:22:56,515 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 87ms
+2026-11-27 01:23:01,286 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 58ms
+2026-11-27 01:23:05,524 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 37ms
+2026-11-27 01:23:09,463 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 51ms
+2026-11-27 01:23:12,937 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 52ms
+2026-11-27 01:23:15,757 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 45ms
+2026-11-27 01:23:18,653 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 48ms
+2026-11-27 01:23:20,859 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 79ms
+2026-11-27 01:23:23,012 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 89ms
+2026-11-27 01:23:26,604 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 42ms
+2026-11-27 01:23:30,486 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 77ms
+2026-11-27 01:23:32,396 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 61ms
+2026-11-27 01:23:36,863 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 60ms
+2026-11-27 01:23:39,139 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 86ms
+2026-11-27 01:23:41,200 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 90ms
+2026-11-27 01:23:44,040 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 55ms
+2026-11-27 01:23:47,308 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 59ms
+2026-11-27 01:23:51,253 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 42ms
+2026-11-27 01:23:53,935 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 83ms
+2026-11-27 01:23:57,427 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 42ms
+2026-11-27 01:24:01,962 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 71ms
+2026-11-27 01:24:01,962 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 71ms
+2026-11-27 01:24:04,435 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 49ms
+2026-11-27 01:24:07,625 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 65ms
+2026-11-27 01:24:12,496 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 42ms
+2026-11-27 01:24:16,704 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 86ms
+2026-11-27 01:24:19,589 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 39ms
+2026-11-27 01:24:21,719 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 40ms
+2026-11-27 01:24:24,410 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 51ms
+2026-11-27 01:24:27,022 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 89ms
+2026-11-27 01:24:31,888 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 42ms
+2026-11-27 01:24:33,452 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 69ms
+2026-11-27 01:24:38,424 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-27 01:24:38,424 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 52ms
+2026-11-27 01:24:41,648 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 62ms
+2026-11-27 01:24:45,762 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 72ms
+2026-11-27 01:24:50,516 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 71ms
+2026-11-27 01:24:54,760 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 81ms
+2026-11-27 01:24:57,309 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 78ms
+2026-11-27 01:25:01,899 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 69ms
+2026-11-27 01:25:04,732 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 68ms
+2026-11-27 01:25:09,561 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 59ms
+2026-11-27 01:25:13,392 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 90ms
+2026-11-27 01:25:17,852 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 54ms
+2026-11-27 01:25:20,313 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 53ms
+2026-11-27 01:25:24,539 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 79ms
+2026-11-27 01:25:28,396 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 80ms
+2026-11-27 01:25:30,709 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 88ms
+2026-11-27 01:25:32,220 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 46ms
+2026-11-27 01:25:36,477 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 60ms
+2026-11-27 01:25:39,255 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_pinecrest-gov
+2026-11-27 01:25:44,143 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 71ms
+2026-11-27 01:25:39,255 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 71ms
+2026-11-27 01:25:48,694 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 63ms
+2026-11-27 01:25:50,257 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 48ms
+2026-11-27 01:25:53,982 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 84ms
+2026-11-27 01:25:56,887 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 74ms
+2026-11-27 01:25:58,926 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 51ms
+2026-11-27 01:26:00,924 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 56ms
+2026-11-27 01:26:03,791 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 85ms
+2026-11-27 01:26:07,743 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 88ms
+2026-11-27 01:26:09,333 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 48ms
+2026-11-27 01:26:13,510 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 37ms
+2026-11-27 01:26:17,314 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 57ms
+2026-11-27 01:26:20,346 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 45ms
+2026-11-27 01:26:25,294 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 62ms
+2026-11-27 01:26:27,604 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_pinecrest-gov
+2026-11-27 01:26:27,604 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 41ms
+2026-11-27 01:26:29,679 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 70ms
+2026-11-27 01:26:31,970 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 89ms
+2026-11-27 01:26:35,531 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 87ms
+2026-11-27 01:26:38,457 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 41ms
+2026-11-27 01:26:41,361 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 79ms
+2026-11-27 01:26:45,960 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 55ms
+2026-11-27 01:26:49,361 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 48ms
+2026-11-27 01:26:52,511 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 50ms
+2026-11-27 01:26:56,055 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 68ms
+2026-11-27 01:26:54,487 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 46ms
+2026-11-27 01:27:00,448 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 47ms
+2026-11-27 01:27:05,133 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 56ms
+2026-11-27 01:27:08,397 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 65ms
+2026-11-27 01:27:10,037 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 45ms
+2026-11-27 01:27:12,485 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 78ms
+2026-11-27 01:27:15,135 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 53ms
+2026-11-27 01:27:18,153 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 58ms
+2026-11-27 01:27:22,987 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 68ms
+2026-11-27 01:27:25,911 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 86ms
+2026-11-27 01:27:28,943 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 35ms
+2026-11-27 01:27:32,973 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 45ms
+2026-11-27 01:27:37,139 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 82ms
+2026-11-27 01:27:38,899 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 59ms
+2026-11-27 01:27:42,581 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 59ms
+2026-11-27 01:27:45,356 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 56ms
+2026-11-27 01:27:48,118 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 46ms
+2026-11-27 01:27:52,909 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 87ms
+2026-11-27 01:27:57,868 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 40ms
+2026-11-27 01:28:00,738 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 78ms
+2026-11-27 01:28:05,290 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 81ms
+2026-11-27 01:28:07,519 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 43ms
+2026-11-27 01:28:11,026 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 74ms
+2026-11-27 01:28:12,791 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 57ms
+2026-11-27 01:28:16,491 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 78ms
+2026-11-27 01:28:19,088 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 37ms
+2026-11-27 01:28:22,719 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 47ms
+2026-11-27 01:28:27,700 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 89ms
+2026-11-27 01:28:29,457 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 41ms
+2026-11-27 01:28:31,517 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 72ms
+2026-11-27 01:28:35,596 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 40ms
+2026-11-27 01:28:40,300 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 77ms
+2026-11-27 01:28:43,571 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 71ms
+2026-11-27 01:28:47,279 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 65ms
+2026-11-27 01:28:50,661 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 61ms
+2026-11-27 01:28:55,042 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 45ms
+2026-11-27 01:28:59,860 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 60ms
+2026-11-27 01:29:04,528 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 72ms
+2026-11-27 01:29:07,420 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 75ms
+2026-11-27 01:29:11,776 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 37ms
+2026-11-27 01:29:15,769 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 69ms
+2026-11-27 01:29:19,864 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 47ms
+2026-11-27 01:29:24,594 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 37ms
+2026-11-27 01:29:29,526 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 82ms
+2026-11-27 01:29:31,448 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 56ms
+2026-11-27 01:29:33,161 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 88ms
+2026-11-27 01:29:35,661 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 59ms
+2026-11-27 01:29:37,166 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_acme-logistics
+2026-11-27 01:29:37,166 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 79ms
+2026-11-27 01:29:39,809 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 61ms
+2026-11-27 01:29:41,653 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 83ms
+2026-11-27 01:29:44,986 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 55ms
+2026-11-27 01:29:47,153 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 45ms
+2026-11-27 01:29:50,340 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 71ms
+2026-11-27 01:29:53,838 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 40ms
+2026-11-27 01:29:57,387 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 80ms
+2026-11-27 01:30:00,660 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 55ms
+2026-11-27 01:30:03,465 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 38ms
+2026-11-27 01:30:08,094 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 53ms
+2026-11-27 01:30:11,970 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 36ms
+2026-11-27 01:30:13,638 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 41ms
+2026-11-27 01:30:15,815 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 73ms
+2026-11-27 01:30:19,574 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 89ms
+2026-11-27 01:30:21,358 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 79ms
+2026-11-27 01:30:24,904 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-27 01:30:24,904 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 43ms
+2026-11-27 01:30:27,126 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 70ms
+2026-11-27 01:30:28,812 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 79ms
+2026-11-27 01:30:32,313 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 55ms
+2026-11-27 01:30:35,405 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 56ms
+2026-11-27 01:30:39,373 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 46ms
+2026-11-27 01:30:42,162 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 84ms
+2026-11-27 01:30:44,416 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 70ms
+2026-11-27 01:30:48,891 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 38ms
+2026-11-27 01:30:51,329 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 90ms
+2026-11-27 01:30:56,131 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 51ms
+2026-11-27 01:30:54,515 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 42ms
+2026-11-27 01:31:00,809 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 65ms
+2026-11-27 01:31:04,322 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 72ms
+2026-11-27 01:31:07,235 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 65ms
+2026-11-27 01:31:10,934 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 64ms
+2026-11-27 01:31:15,239 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 51ms
+2026-11-27 01:31:19,563 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 72ms
+2026-11-27 01:31:21,795 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 42ms
+2026-11-27 01:31:26,761 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 62ms
+2026-11-27 01:31:30,967 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 78ms
+2026-11-27 01:31:33,745 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 80ms
+2026-11-27 01:31:37,878 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 54ms
+2026-11-27 01:31:40,258 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 81ms
+2026-11-27 01:31:43,293 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 40ms
+2026-11-27 01:31:47,497 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 38ms
+2026-11-27 01:31:51,918 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 56ms
+2026-11-27 01:31:56,677 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_acme-logistics
+2026-11-27 01:31:56,677 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 63ms
+2026-11-27 01:32:00,936 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 56ms
+2026-11-27 01:32:04,949 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 53ms
+2026-11-27 01:32:08,872 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 68ms
+2026-11-27 01:32:13,153 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 58ms
+2026-11-27 01:32:15,115 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 55ms
+2026-11-27 01:32:19,847 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 83ms
+2026-11-27 01:32:24,606 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 49ms
+2026-11-27 01:32:27,210 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 66ms
+2026-11-27 01:32:29,175 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 88ms
+2026-11-27 01:32:31,232 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 75ms
+2026-11-27 01:32:33,959 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 70ms
+2026-11-27 01:32:35,893 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 76ms
+2026-11-27 01:32:40,705 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 83ms
+2026-11-27 01:32:44,089 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 55ms
+2026-11-27 01:32:48,818 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 54ms
+2026-11-27 01:32:51,727 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 87ms
+2026-11-27 01:32:56,621 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 83ms
+2026-11-27 01:33:01,574 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 40ms
+2026-11-27 01:33:05,982 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 81ms
+2026-11-27 01:33:10,387 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 79ms
+2026-11-27 01:33:15,280 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 57ms
+2026-11-27 01:33:18,655 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 69ms
+2026-11-27 01:33:21,849 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 66ms
+2026-11-27 01:33:25,081 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 75ms
+2026-11-27 01:33:30,067 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 45ms
+2026-11-27 01:33:34,903 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 55ms
+2026-11-27 01:33:36,525 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 40ms
+2026-11-27 01:33:39,830 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 73ms
+2026-11-27 01:33:41,776 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 64ms
+2026-11-27 01:33:46,567 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 75ms
+2026-11-27 01:33:43,800 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 84ms
+2026-11-27 01:33:48,543 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_tel-retail
+2026-11-27 01:33:48,543 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 35ms
+2026-11-27 01:33:50,340 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 56ms
+2026-11-27 01:33:53,402 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 80ms
+2026-11-27 01:33:56,974 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 76ms
+2026-11-27 01:34:00,598 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 84ms
+2026-11-27 01:34:05,166 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 87ms
+2026-11-27 01:34:08,566 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 69ms
+2026-11-27 01:34:10,920 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 71ms
+2026-11-27 01:34:12,461 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 85ms
+2026-11-27 01:34:16,275 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 45ms
+2026-11-27 01:34:20,031 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 90ms
+2026-11-27 01:34:22,249 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 55ms
+2026-11-27 01:34:26,594 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_acme-logistics
+2026-11-27 01:34:26,594 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 67ms
+2026-11-27 01:34:29,294 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 65ms
+2026-11-27 01:34:31,455 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 63ms
+2026-11-27 01:34:33,132 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 71ms
+2026-11-27 01:34:34,640 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 38ms
+2026-11-27 01:34:39,487 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 81ms
+2026-11-27 01:34:44,474 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 46ms
+2026-11-27 01:34:48,711 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 39ms
+2026-11-27 01:34:53,475 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 54ms
+2026-11-27 01:34:56,762 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 69ms
+2026-11-27 01:34:59,237 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 55ms
+2026-11-27 01:35:03,790 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 47ms
+2026-11-27 01:35:08,229 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_pinecrest-gov
+2026-11-27 01:35:08,229 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 39ms
+2026-11-27 01:35:10,611 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 57ms
+2026-11-27 01:35:14,306 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 71ms
+2026-11-27 01:35:19,173 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 57ms
+2026-11-27 01:35:21,575 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 85ms
+2026-11-27 01:35:23,128 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 41ms
+2026-11-27 01:35:27,790 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 63ms
+2026-11-27 01:35:32,292 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 50ms
+2026-11-27 01:35:34,274 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 63ms
+2026-11-27 01:35:40,221 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 41ms
+2026-11-27 01:35:36,172 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 83ms
+2026-11-27 01:35:43,950 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 73ms
+2026-11-27 01:35:46,045 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 75ms
+2026-11-27 01:35:48,504 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 50ms
+2026-11-27 01:35:50,878 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 82ms
+2026-11-27 01:35:54,632 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 39ms
+2026-11-27 01:35:58,131 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 49ms
+2026-11-27 01:36:00,147 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 67ms
+2026-11-27 01:36:04,264 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 45ms
+2026-11-27 01:36:07,282 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 83ms
+2026-11-27 01:36:09,773 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 70ms
+2026-11-27 01:36:13,467 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 48ms
+2026-11-27 01:36:16,805 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 56ms
+2026-11-27 01:36:21,611 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 38ms
+2026-11-27 01:36:25,587 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_medix-health
+2026-11-27 01:36:25,587 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 87ms
+2026-11-27 01:36:29,079 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 44ms
+2026-11-27 01:36:33,016 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_tel-retail
+2026-11-27 01:36:33,016 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 65ms
+2026-11-27 01:36:37,383 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 61ms
+2026-11-27 01:36:40,327 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 86ms
+2026-11-27 01:36:42,497 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 51ms
+2026-11-27 01:36:47,200 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_nordbank
+2026-11-27 01:36:47,200 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 66ms
+2026-11-27 01:36:51,353 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 45ms
+2026-11-27 01:36:54,221 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 60ms
+2026-11-27 01:36:58,373 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 69ms
+2026-11-27 01:37:03,172 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 58ms
+2026-11-27 01:37:07,833 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 67ms
+2026-11-27 01:37:11,396 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 64ms
+2026-11-27 01:37:14,050 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 54ms
+2026-11-27 01:37:18,983 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 85ms
+2026-11-27 01:37:21,348 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 90ms
+2026-11-27 01:37:25,820 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 64ms
+2026-11-27 01:37:30,770 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 53ms
+2026-11-27 01:37:34,903 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 59ms
+2026-11-27 01:37:37,334 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 36ms
+2026-11-27 01:37:39,338 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 68ms
+2026-11-27 01:37:42,750 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 54ms
+2026-11-27 01:37:45,655 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 37ms
+2026-11-27 01:37:49,383 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 68ms
+2026-11-27 01:37:51,791 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 49ms
+2026-11-27 01:37:55,617 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 48ms
+2026-11-27 01:37:57,835 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 88ms
+2026-11-27 01:38:00,599 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 67ms
+2026-11-27 01:38:04,119 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 64ms
+2026-11-27 01:38:08,673 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 62ms
+2026-11-27 01:38:11,430 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 59ms
+2026-11-27 01:38:15,795 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_pinecrest-gov
+2026-11-27 01:38:15,795 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 47ms
+2026-11-27 01:38:19,718 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 84ms
+2026-11-27 01:38:21,857 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 66ms
+2026-11-27 01:38:24,666 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 61ms
+2026-11-27 01:38:27,424 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 87ms
+2026-11-27 01:38:30,037 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 66ms
+2026-11-27 01:38:32,230 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 56ms
+2026-11-27 01:38:35,513 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 44ms
+2026-11-27 01:38:38,261 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 53ms
+2026-11-27 01:38:40,537 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 52ms
+2026-11-27 01:38:43,561 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 64ms
+2026-11-27 01:38:46,386 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 42ms
+2026-11-27 01:38:50,749 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 39ms
+2026-11-27 01:38:53,146 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 38ms
+2026-11-27 01:38:56,574 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 81ms
+2026-11-27 01:38:59,009 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 59ms
+2026-11-27 01:39:01,569 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 74ms
+2026-11-27 01:39:06,202 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 49ms
+2026-11-27 01:39:10,522 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:39:14,916 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:39:19,603 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 48ms
+2026-11-27 01:39:23,806 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:39:25,692 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:39:30,297 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:39:33,929 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 60ms
+2026-11-27 01:39:36,123 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:39:38,791 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:39:40,936 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 40ms
+2026-11-27 01:39:43,839 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:39:45,556 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:39:47,880 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:39:49,873 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-27 01:39:49,873 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 45ms
+2026-11-27 01:39:53,101 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:39:57,278 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:40:00,767 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:40:04,183 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:40:05,982 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 58ms
+2026-11-27 01:40:07,734 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:40:12,089 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:40:15,762 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:40:18,833 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:40:20,949 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:40:24,740 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:40:27,696 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 47ms
+2026-11-27 01:40:30,351 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:40:38,931 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 78ms
+2026-11-27 01:40:35,224 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:40:41,190 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 41ms
+2026-11-27 01:40:41,190 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 41ms
+2026-11-27 01:40:45,083 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:40:47,057 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 73ms
+2026-11-27 01:40:49,750 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:40:51,778 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:40:54,101 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 84ms
+2026-11-27 01:40:56,046 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:41:00,486 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:41:04,550 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:41:09,098 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:41:10,856 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 39ms
+2026-11-27 01:41:13,791 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:41:15,572 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:41:18,192 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 72ms
+2026-11-27 01:41:20,733 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:41:25,676 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:41:28,081 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:41:30,445 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_nordbank
+2026-11-27 01:41:30,445 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:41:35,348 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:41:39,235 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:41:43,389 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:41:47,269 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:41:49,428 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 69ms
+2026-11-27 01:41:51,231 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:41:55,598 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:41:58,460 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:42:02,038 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:42:04,859 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 50ms
+2026-11-27 01:42:08,671 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_pinecrest-gov
+2026-11-27 01:42:08,671 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:42:12,926 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 77ms
+2026-11-27 01:42:14,816 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:42:18,373 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:42:22,430 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:42:22,430 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:42:24,989 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:42:29,525 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 49ms
+2026-11-27 01:42:33,562 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:42:37,896 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:42:42,212 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:42:47,124 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:42:48,799 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:42:51,283 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:42:54,783 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:42:59,191 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:43:02,261 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 40ms
+2026-11-27 01:43:05,061 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:43:13,458 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:43:09,048 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:43:18,406 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 57ms
+2026-11-27 01:43:22,726 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:43:25,155 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:43:27,721 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_nordbank
+2026-11-27 01:43:27,721 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:43:30,618 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_pinecrest-gov
+2026-11-27 01:43:30,618 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 65ms
+2026-11-27 01:43:35,502 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:43:39,363 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 54ms
+2026-11-27 01:43:41,537 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:43:45,051 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:43:49,060 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:43:52,411 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 84ms
+2026-11-27 01:43:54,102 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:43:57,771 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 87ms
+2026-11-27 01:44:02,196 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:44:04,747 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-27 01:44:04,747 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:44:07,328 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_medix-health
+2026-11-27 01:44:07,328 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:44:11,014 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:44:13,109 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:44:16,240 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_pinecrest-gov
+2026-11-27 01:44:16,240 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:44:19,564 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:44:23,740 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:44:25,708 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 69ms
+2026-11-27 01:44:25,708 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 69ms
+2026-11-27 01:44:28,530 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:44:32,552 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:44:34,609 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 78ms
+2026-11-27 01:44:37,462 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:44:39,457 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:44:44,146 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:44:46,671 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:44:50,890 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_pinecrest-gov
+2026-11-27 01:44:50,890 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:44:55,490 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:44:58,318 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:45:02,788 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 38ms
+2026-11-27 01:45:06,854 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:45:06,854 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:45:08,971 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 80ms
+2026-11-27 01:45:12,075 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:45:14,817 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:45:19,209 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:45:22,349 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 43ms
+2026-11-27 01:45:25,427 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:45:27,907 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:45:31,764 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:45:34,305 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:45:37,770 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:45:41,308 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:45:44,390 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:45:46,543 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 43ms
+2026-11-27 01:45:51,486 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:45:53,478 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:45:57,813 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_harbor-edu
+2026-11-27 01:45:57,813 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:46:00,181 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:46:02,349 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:46:05,391 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 87ms
+2026-11-27 01:46:08,577 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:46:13,126 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:46:17,944 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:46:21,379 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 62ms
+2026-11-27 01:46:24,733 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:46:27,002 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:46:29,954 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_medix-health
+2026-11-27 01:46:29,954 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 76ms
+2026-11-27 01:46:34,419 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:46:38,265 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 50ms
+2026-11-27 01:46:40,543 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 60ms
+2026-11-27 01:46:42,810 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:46:45,256 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 52ms
+2026-11-27 01:46:47,124 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:46:51,616 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:46:53,477 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_acme-logistics
+2026-11-27 01:46:53,477 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:46:56,745 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:46:59,763 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:47:01,606 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:47:04,519 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-27 01:47:04,519 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:47:08,404 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:47:12,240 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:47:16,135 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:47:20,817 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:47:23,093 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 39ms
+2026-11-27 01:47:27,805 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 47ms
+2026-11-27 01:47:30,725 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 60ms
+2026-11-27 01:47:35,599 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:47:38,638 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:47:43,150 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:47:47,495 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 87ms
+2026-11-27 01:47:51,112 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:47:55,193 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:47:57,413 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 41ms
+2026-11-27 01:48:02,396 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_acme-logistics
+2026-11-27 01:48:02,396 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:48:04,486 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 82ms
+2026-11-27 01:48:08,651 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:48:12,317 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:48:17,293 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 77ms
+2026-11-27 01:48:19,743 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:48:21,962 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:48:23,762 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:48:25,353 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:48:27,974 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:48:29,542 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:48:33,949 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:48:36,763 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:48:41,610 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:48:43,485 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:48:47,384 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:48:52,007 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 45ms
+2026-11-27 01:48:55,400 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:48:58,908 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:49:03,162 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_tel-retail
+2026-11-27 01:49:03,162 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:49:07,173 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:49:10,836 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:49:12,869 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 86ms
+2026-11-27 01:49:17,141 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:49:20,946 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:49:24,416 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:49:29,094 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:49:31,111 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 87ms
+2026-11-27 01:49:32,699 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 39ms
+2026-11-27 01:49:35,690 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:49:39,039 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:49:43,717 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:49:46,408 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:49:48,933 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 68ms
+2026-11-27 01:49:50,838 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:49:52,756 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:49:56,828 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:49:59,472 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:50:01,494 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 83ms
+2026-11-27 01:50:03,699 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:50:06,866 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:50:09,187 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:50:12,903 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:50:16,320 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:50:20,094 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:50:24,096 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 51ms
+2026-11-27 01:50:28,919 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:50:31,756 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:50:35,063 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:50:37,231 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:50:41,802 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 80ms
+2026-11-27 01:50:46,087 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:50:48,754 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:50:51,050 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:50:53,611 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 68ms
+2026-11-27 01:50:56,833 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_harbor-edu
+2026-11-27 01:50:56,833 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:51:00,863 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:51:05,128 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:51:07,430 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 89ms
+2026-11-27 01:51:10,850 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:51:15,192 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:51:18,844 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:51:22,588 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:51:26,951 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:51:31,022 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:51:35,948 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:51:38,297 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:51:42,604 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:51:45,483 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 41ms
+2026-11-27 01:51:47,218 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:51:51,939 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:51:56,657 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:51:59,079 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 77ms
+2026-11-27 01:52:02,317 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:52:05,253 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 59ms
+2026-11-27 01:52:09,692 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:52:13,820 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:52:16,896 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 78ms
+2026-11-27 01:52:18,837 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:52:20,453 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:52:24,089 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_orbit-energy
+2026-11-27 01:52:24,089 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:52:26,491 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:52:28,878 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:52:30,984 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 35ms
+2026-11-27 01:52:33,040 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:52:36,434 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:52:39,073 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 76ms
+2026-11-27 01:52:43,289 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:52:46,202 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:52:49,245 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:52:53,269 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:52:55,868 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 56ms
+2026-11-27 01:52:58,272 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:53:00,918 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:53:03,469 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 58ms
+2026-11-27 01:53:06,963 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 37ms
+2026-11-27 01:53:11,782 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:53:15,140 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:53:19,287 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_acme-logistics
+2026-11-27 01:53:19,287 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:53:21,556 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:53:24,008 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 57ms
+2026-11-27 01:53:28,475 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:53:30,030 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:53:34,776 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:53:36,804 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:53:39,275 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:53:43,378 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:53:47,284 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 87ms
+2026-11-27 01:53:50,930 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:53:52,586 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:53:57,491 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:53:59,387 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 55ms
+2026-11-27 01:54:03,365 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 35ms
+2026-11-27 01:54:07,096 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:54:11,720 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:54:16,615 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:54:20,644 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:54:25,571 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:54:27,867 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 71ms
+2026-11-27 01:54:32,312 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:54:36,755 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:54:41,392 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:54:45,462 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:54:48,190 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 82ms
+2026-11-27 01:54:53,061 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:54:55,412 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:54:57,854 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:55:00,529 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:55:02,599 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:55:06,829 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:55:08,555 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:55:11,096 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:55:12,675 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:55:17,499 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_pinecrest-gov
+2026-11-27 01:55:17,499 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 38ms
+2026-11-27 01:55:20,708 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 79ms
+2026-11-27 01:55:22,656 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:55:25,076 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:55:26,778 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:55:28,562 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_harbor-edu
+2026-11-27 01:55:28,562 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:55:32,978 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 89ms
+2026-11-27 01:55:37,232 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:55:39,848 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:55:42,686 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:55:47,497 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:55:51,998 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 77ms
+2026-11-27 01:55:53,505 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 64ms
+2026-11-27 01:55:57,702 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:56:00,832 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:56:03,491 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 73ms
+2026-11-27 01:56:05,198 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_acme-logistics
+2026-11-27 01:56:05,198 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:56:09,235 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 58ms
+2026-11-27 01:56:13,265 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:56:17,912 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:56:21,254 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 43ms
+2026-11-27 01:56:23,472 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 48ms
+2026-11-27 01:56:26,948 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 90ms
+2026-11-27 01:56:30,342 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:56:34,539 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:56:38,864 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:56:43,639 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:56:48,550 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:56:52,531 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:56:54,909 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 38ms
+2026-11-27 01:56:59,128 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:57:02,431 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 70ms
+2026-11-27 01:57:07,215 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 36ms
+2026-11-27 01:57:09,325 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:57:11,377 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 81ms
+2026-11-27 01:57:14,471 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:57:19,147 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:57:23,887 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:57:27,353 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:57:29,402 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:57:33,760 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:57:37,230 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:57:39,842 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:57:43,409 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:57:45,886 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:57:48,109 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 76ms
+2026-11-27 01:57:54,794 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:57:50,602 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:57:57,662 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 85ms
+2026-11-27 01:57:59,283 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:58:03,360 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 77ms
+2026-11-27 01:58:07,186 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:58:10,052 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:58:12,956 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:58:15,690 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:58:19,228 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:58:23,419 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 01:58:26,441 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:58:30,933 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 88ms
+2026-11-27 01:58:35,932 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 39ms
+2026-11-27 01:58:38,311 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:58:42,111 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:58:44,644 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:58:47,605 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:58:51,305 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:58:55,321 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 01:58:57,248 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 52ms
+2026-11-27 01:59:00,774 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 63ms
+2026-11-27 01:59:03,557 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 57ms
+2026-11-27 01:59:05,436 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:59:07,578 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 69ms
+2026-11-27 01:59:10,701 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 01:59:13,737 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:59:15,316 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 78ms
+2026-11-27 01:59:17,092 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 63ms
+2026-11-27 01:59:18,982 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:59:20,741 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:59:23,279 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:59:25,276 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:59:30,135 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:59:34,948 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:59:36,825 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 01:59:40,425 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 01:59:43,863 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 01:59:47,792 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:59:49,573 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 71ms
+2026-11-27 01:59:52,631 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 62ms
+2026-11-27 01:59:55,964 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 01:59:59,723 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 02:00:01,785 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 02:00:05,399 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 02:00:07,010 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 65ms
+2026-11-27 02:00:08,750 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 02:00:12,123 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 02:00:16,133 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 02:00:19,963 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 02:00:22,609 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 37ms
+2026-11-27 02:00:24,452 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 02:00:27,825 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 02:00:31,569 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 02:00:34,674 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 89ms
+2026-11-27 02:00:39,279 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_tel-retail 48ms
+2026-11-27 02:00:40,867 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 02:00:42,668 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 02:00:45,700 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 02:00:50,458 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 02:00:54,630 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 02:00:57,644 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 02:01:00,053 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 02:01:03,491 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_medix-health 54ms
+2026-11-27 02:01:07,757 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 02:01:12,528 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 02:01:16,423 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 02:01:20,012 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 55ms
+2026-11-27 02:01:21,516 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 02:01:23,043 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 02:01:24,982 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 02:01:29,203 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 56ms
+2026-11-27 02:01:32,953 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 02:01:36,682 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 02:01:40,817 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 02:01:42,922 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 72ms
+2026-11-27 02:01:46,343 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 02:01:47,922 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_orbit-energy 76ms
+2026-11-27 02:01:50,851 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 02:01:55,616 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 02:02:00,579 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 54ms
+2026-11-27 02:02:04,759 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 02:02:07,035 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 02:02:10,916 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 02:02:13,115 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 02:02:17,942 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 02:02:20,873 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 02:02:25,184 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 02:02:28,990 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 02:02:32,178 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 02:02:35,121 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 02:02:38,373 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 02:02:41,319 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 02:02:45,271 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 02:02:49,512 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 02:02:54,270 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 36ms
+2026-11-27 02:02:58,658 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 02:03:03,044 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 02:03:07,384 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 02:03:09,958 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_harbor-edu
+2026-11-27 02:03:09,958 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 02:03:14,607 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 02:03:14,607 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank
+2026-11-27 02:03:18,410 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_pinecrest-gov 74ms
+2026-11-27 02:03:20,551 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 02:03:23,388 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_nordbank
+2026-11-27 02:03:23,388 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 37ms
+2026-11-27 02:03:27,931 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 02:03:29,516 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 02:03:32,779 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 02:03:37,103 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 02:03:40,929 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 02:03:44,673 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 02:03:49,607 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 02:03:51,976 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 02:03:55,655 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_nordbank
+2026-11-27 02:03:55,655 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_nordbank 50ms
+2026-11-27 02:03:59,112 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 02:04:01,064 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 02:04:03,562 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 02:04:07,012 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 02:04:11,367 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 02:04:14,072 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 02:04:17,107 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 02:04:20,530 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 02:04:23,127 WARNING [assets.tenancy] tenant config missing key 'risk_weights', using defaults tenant=cust_acme-logistics
+2026-11-27 02:04:23,127 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_acme-logistics
+2026-11-27 02:04:24,863 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 02:04:28,093 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 02:04:30,627 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_tel-retail
+2026-11-27 02:04:32,600 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_harbor-edu 51ms
+2026-11-27 02:04:37,121 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_medix-health
+2026-11-27 02:04:38,758 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 02:04:43,594 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 02:04:48,468 INFO [assets.views] GET /api/v2/assets status=200 tenant=cust_acme-logistics 90ms
+2026-11-27 02:04:51,858 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_orbit-energy
+2026-11-27 02:04:55,631 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_pinecrest-gov
+2026-11-27 02:04:59,459 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_harbor-edu
+2026-11-27 02:05:01,473 ERROR [assets.db] QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00 tenant=cust_nordbank

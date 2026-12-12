@@ -1,0 +1,16 @@
+[
+  {
+    "id": "chg_6801",
+    "at": "2026-11-21T20:15:00Z",
+    "type": "DEPLOY",
+    "service": "assets-api",
+    "from_version": "4.11.9",
+    "to_version": "4.12.0",
+    "by": "ci-bot",
+    "pipeline": 8760,
+    "commits": [
+      "perf: optimize asset tag filtering"
+    ],
+    "rollout": "canary 10% -> 100%"
+  }
+]

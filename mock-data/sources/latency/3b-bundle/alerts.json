@@ -1,0 +1,89 @@
+[
+  {
+    "id": "alr_0302",
+    "source": "cdn-analytics",
+    "service": "static-cdn",
+    "received_at": "2026-11-23T00:46:30Z",
+    "symptom": "יחס Cache Hit נמוך",
+    "metric": "cache_hit_ratio",
+    "value": 0.71,
+    "threshold": 0.85,
+    "customer": null,
+    "incident_id": null,
+    "region": "global",
+    "hosts": [
+      "IAD5",
+      "ORD1",
+      "FRA2"
+    ],
+    "raw": {
+      "rule": "edge-cache-hit-low",
+      "window": "5m",
+      "state": "firing"
+    }
+  },
+  {
+    "id": "alr_0303",
+    "source": "rum-monitor",
+    "service": "web",
+    "received_at": "2026-11-23T00:58:00Z",
+    "symptom": "LCP p75 מעל הסף",
+    "metric": "lcp_p75_seconds",
+    "value": 4.1,
+    "threshold": 4.0,
+    "customer": null,
+    "incident_id": null,
+    "region": "us-east-1",
+    "hosts": [],
+    "raw": {
+      "app": "web",
+      "env": "prod",
+      "page_group": "dashboard",
+      "sample_size": 118
+    }
+  },
+  {
+    "id": "alr_0304",
+    "source": "synthetics",
+    "service": "web-app-login-check",
+    "received_at": "2026-11-23T01:09:40Z",
+    "symptom": "בדיקה סינתטית איטית",
+    "metric": "check_duration_seconds",
+    "value": 6.2,
+    "threshold": 5.0,
+    "customer": null,
+    "incident_id": null,
+    "region": "us-east-1",
+    "hosts": [
+      "synthetic-agent-use1-2"
+    ],
+    "raw": {
+      "check": "login-and-open-dashboard",
+      "steps_failed": 0,
+      "attempt": 2
+    }
+  },
+  {
+    "id": "alr_0301",
+    "source": "datadog",
+    "service": "web-app",
+    "received_at": "2026-11-23T01:20:00Z",
+    "symptom": "זמן טעינה גבוה ומתמשך",
+    "metric": "page_load_seconds",
+    "value": 4.5,
+    "threshold": 2.5,
+    "customer": null,
+    "incident_id": null,
+    "region": "us-east-1",
+    "hosts": [],
+    "raw": {
+      "monitor_id": 88410217,
+      "tags": [
+        "env:prod",
+        "team:web",
+        "service:web-app"
+      ],
+      "for": "40m"
+    }
+  }
+]

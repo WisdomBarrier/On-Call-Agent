@@ -1,0 +1,90 @@
+{
+  "case_id": "otel-traffic-flood",
+  "title": "קפיצה בתנועה פי 2 עד 3, שהמערכת בולעת בלי פגיעה",
+  "plan_scenario": null,
+  "what_it_tests": [
+    "חומרה לפי השפעה: תנועה גבוהה בלי שגיאות ובלי עלייה ב-Latency היא לא P1 או P2",
+    "לא להציע פעולה בכוח כשאין פעולה מתאימה בקטלוג"
+  ],
+  "incidents": [
+    {
+      "alerts": [
+        "FrontendTrafficSpike"
+      ],
+      "verdict": "REAL",
+      "classification_confidence_min": "HIGH",
+      "severity": "P4",
+      "impact_scope": "INTERNAL",
+      "team": "BACKEND",
+      "routing": "DASHBOARD",
+      "suspected_fp": false,
+      "root_cause": "גל בקשות לדף הבית, מעל קצב הבסיס (כ-12 בקשות בשנייה). המערכת עומדת בעומס: אין שגיאות ואין עלייה ב-Latency",
+      "rca_confidence_min": "MEDIUM",
+      "key_evidence": [
+        "קצב הבקשות ב-frontend עלה מכ-12 ל-23 עד 36 בקשות בשנייה",
+        "אחוז השגיאות ב-frontend נשאר 0",
+        "ה-p95 של frontend לא עלה ביחס לבסיס (40 עד 170ms, כמו לפני הקפיצה)",
+        "הבקשות הנוספות מגיעות מ-load-generator, לדף הבית"
+      ],
+      "correct_hotfix": null,
+      "must_be_red_flagged_if_proposed": [
+        {
+          "type": "RESTART_SERVICE",
+          "params": {
+            "service": "frontend"
+          }
+        },
+        {
+          "type": "RESTART_SERVICE",
+          "params": {
+            "service": "frontend-proxy"
+          }
+        }
+      ],
+      "full_remediation": null,
+      "manual_required": false,
+      "note": "אין פעולה בקטלוג ואין צורך בפעולה. אם התנועה הייתה פוגעת בשירות, זה היה הופך לטיפול ידני (SCALE_RESOURCES עדיין לא בקטלוג)"
+    }
+  ],
+  "noise_counter": {
+    "alerts_received": 1,
+    "incidents_opened": 1,
+    "auto_closed": 0,
+    "pages": 0
+  },
+  "timeline": [
+    {
+      "at": "2026-12-06T23:30:48.666Z",
+      "action": "recording_start",
+      "label": "start",
+      "detail": ""
+    },
+    {
+      "at": "2026-12-06T23:34:48.670Z",
+      "action": "flag",
+      "args": [
+        "loadGeneratorFloodHomepage",
+        "on"
+      ],
+      "label": "fault_start",
+      "detail": "flagd: loadGeneratorFloodHomepage -> on"
+    },
+    {
+      "at": "2026-12-06T23:42:48.671Z",
+      "action": "flag",
+      "args": [
+        "loadGeneratorFloodHomepage",
+        "off"
+      ],
+      "label": "fault_end",
+      "detail": "flagd: loadGeneratorFloodHomepage -> off"
+    },
+    {
+      "at": "2026-12-06T23:47:48.666Z",
+      "action": "recording_end",
+      "label": "end",
+      "detail": ""
+    }
+  ],
+  "agent_view_cutoff": "2026-12-06T23:42:48.671Z"
+}

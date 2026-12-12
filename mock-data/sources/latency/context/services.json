@@ -1,0 +1,126 @@
+[
+  {
+    "service": "web-app",
+    "team": "FRONTEND",
+    "tier": 1,
+    "runtime": "nginx static + SPA",
+    "served_via": "static-cdn",
+    "regions": [
+      "us-east-1",
+      "eu-west-1"
+    ],
+    "repo": "web-app"
+  },
+  {
+    "service": "static-cdn",
+    "team": "FRONTEND",
+    "tier": 1,
+    "runtime": "CDN",
+    "regions": [
+      "global"
+    ]
+  },
+  {
+    "service": "api-gateway",
+    "team": "BACKEND",
+    "tier": 1,
+    "runtime": "envoy",
+    "regions": [
+      "us-east-1",
+      "eu-west-1"
+    ],
+    "hosts": [
+      "gw-use1-a",
+      "gw-use1-b",
+      "gw-euw1-a"
+    ]
+  },
+  {
+    "service": "assets-api",
+    "team": "BACKEND",
+    "tier": 1,
+    "runtime": "python/gunicorn",
+    "regions": [
+      "us-east-1"
+    ]
+  },
+  {
+    "service": "reports-service",
+    "team": "BACKEND",
+    "tier": 2,
+    "runtime": "python",
+    "regions": [
+      "us-east-1"
+    ]
+  },
+  {
+    "service": "auth-service",
+    "team": "BACKEND",
+    "tier": 1,
+    "runtime": "go",
+    "regions": [
+      "us-east-1",
+      "eu-west-1"
+    ]
+  },
+  {
+    "service": "agent-ingest",
+    "team": "ENDPOINT_AGENT",
+    "tier": 1,
+    "runtime": "go",
+    "regions": [
+      "us-east-1",
+      "eu-west-1"
+    ]
+  },
+  {
+    "service": "patch-orchestrator",
+    "team": "ENDPOINT_AGENT",
+    "tier": 1,
+    "runtime": "python",
+    "regions": [
+      "us-east-1"
+    ]
+  },
+  {
+    "service": "scan-worker",
+    "team": "BACKEND",
+    "tier": 2,
+    "runtime": "python",
+    "regions": [
+      "eu-west-1"
+    ],
+    "hosts": [
+      "scan-worker-1",
+      "scan-worker-2",
+      "scan-worker-3"
+    ]
+  },
+  {
+    "service": "postgres-main",
+    "team": "BACKEND",
+    "tier": 1,
+    "runtime": "postgres 16",
+    "regions": [
+      "us-east-1"
+    ]
+  },
+  {
+    "service": "partner-api",
+    "team": "BACKEND",
+    "tier": 3,
+    "runtime": "python",
+    "regions": [
+      "us-east-1"
+    ]
+  },
+  {
+    "service": "log-host",
+    "team": "BACKEND",
+    "tier": 3,
+    "runtime": "loki",
+    "regions": [
+      "eu-west-1"
+    ]
+  }
+]

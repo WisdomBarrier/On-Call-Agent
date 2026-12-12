@@ -1,0 +1,49 @@
+[
+  {
+    "id": "alr_0701",
+    "source": "datadog",
+    "service": "api-gateway",
+    "received_at": "2026-11-28T03:28:40Z",
+    "symptom": "429 rate high for tenant",
+    "metric": "http_429_rate_percent",
+    "value": 86.1,
+    "threshold": 10.0,
+    "customer": "cust_tel-retail",
+    "incident_id": null,
+    "region": "us-east-1",
+    "hosts": [],
+    "raw": {
+      "monitor_id": 88410902,
+      "tags": [
+        "env:prod",
+        "service:api-gateway",
+        "tenant:cust_tel-retail"
+      ],
+      "for": "3m"
+    },
+    "_series": "gateway.http_429_rate_percent{tenant=cust_tel-retail}"
+  },
+  {
+    "id": "alr_0702",
+    "source": "prometheus",
+    "service": "agent-ingest",
+    "received_at": "2026-11-28T03:31:00Z",
+    "symptom": "Report backlog growing",
+    "metric": "backlog_reports",
+    "value": 17350,
+    "threshold": 10000,
+    "customer": "cust_tel-retail",
+    "incident_id": null,
+    "region": "us-east-1",
+    "hosts": [],
+    "raw": {
+      "labels": {
+        "alertname": "IngestBacklogHigh",
+        "severity": "warning",
+        "tenant": "cust_tel-retail"
+      },
+      "for": "5m"
+    },
+    "_series": "agent_ingest.backlog_reports{tenant=cust_tel-retail}"
+  }
+]

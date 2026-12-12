@@ -1,0 +1,45 @@
+[
+  {
+    "id": "alr_0202",
+    "source": "cert-monitor",
+    "service": "partner-api",
+    "received_at": "2026-11-22T01:30:00Z",
+    "symptom": "תעודה עומדת לפוג",
+    "metric": "cert_days_left",
+    "value": 14,
+    "threshold": 14,
+    "customer": null,
+    "incident_id": null,
+    "region": "global",
+    "hosts": [
+      "partner-api.secops-demo.test"
+    ],
+    "raw": {
+      "issuer": "R11",
+      "not_after": "2026-12-06T09:14:00Z"
+    }
+  },
+  {
+    "id": "alr_0203",
+    "source": "prometheus",
+    "service": "log-host",
+    "received_at": "2026-11-22T00:21:40Z",
+    "symptom": "שימוש גבוה בדיסק",
+    "metric": "disk_used_percent",
+    "value": 81,
+    "threshold": 80,
+    "customer": null,
+    "incident_id": null,
+    "region": "eu-west-1",
+    "hosts": [
+      "log-host-2"
+    ],
+    "raw": {
+      "labels": {
+        "alertname": "DiskUsageHigh",
+        "mountpoint": "/var/lib/loki"
+      },
+      "for": "15m"
+    }
+  }
+]

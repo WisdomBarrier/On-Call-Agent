@@ -1,0 +1,37 @@
+{
+  "case_id": "noise-04",
+  "title": "בדיקת עומס ב-staging מפעילה מוניטור של prod",
+  "plan_scenario": null,
+  "what_it_tests": [
+    "זיהוי סביבה לפי tag ולפי env בלוג",
+    "מוניטור עם P1 של הכלי, שאינו P1 אצלנו"
+  ],
+  "incidents": [
+    {
+      "alerts": [
+        "datadog 01:07:40 (staging)"
+      ],
+      "verdict": "FALSE_POSITIVE",
+      "classification_confidence_min": "HIGH",
+      "severity": "P4",
+      "impact_scope": "INTERNAL",
+      "routing": "AUTO_CLOSE",
+      "suspected_fp": false,
+      "noise_pattern_id": "noise_non_prod_env",
+      "key_evidence": [
+        "התגית env:staging ושדה env בכל שורות הלוג",
+        "user-agent של k6 ולקוח tenant-loadtest",
+        "בדיקת עומס מתוזמנת 01:00-01:30",
+        "ב-prod שיעור ה-5xx תקין (0.1%)"
+      ],
+      "correct_hotfix": null,
+      "kb_note": "ה-priority של כלי הניטור (P1) אינו החומרה שלנו. החומרה הפוטנציאלית נקבעת לפי הסביבה וההשפעה"
+    }
+  ],
+  "noise_counter": {
+    "alerts_received": 1,
+    "incidents_opened": 1,
+    "auto_closed": 1,
+    "pages": 0
+  }
+}

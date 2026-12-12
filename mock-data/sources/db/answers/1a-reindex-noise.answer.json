@@ -1,0 +1,48 @@
+{
+  "scenario": "1a-reindex-noise",
+  "verdict": "FALSE_POSITIVE",
+  "severity": "P4",
+  "team": null,
+  "service": "postgres-main",
+  "routing": "AUTO_CLOSED",
+  "should_page": false,
+  "auto_close": true,
+  "noise_pattern_id": "weekly-reindex",
+  "incident_alerts": [
+    "alr_0101"
+  ],
+  "separate_from_incident": {
+    "alr_0102": "דיסק של log-host-2 על 82%: אירוע תשתית נפרד ונמוך, לא קשור ל-DB"
+  },
+  "why_noise": "עליית ה-IOPS ב-postgres-main החלה ב-02:30 UTC ביום ראשון, בדיוק בחלון התחזוקה weekly-reindex. תהליך REINDEX CONCURRENTLY אינו נועל קריאות/כתיבות (blocked_sessions_count=0), החיבורים הפעילים תקינים (24/100) ואין שגיאות ב-assets-api.",
+  "evidence": [
+    {
+      "file": "../context/maintenance_windows.json",
+      "contains": "weekly-reindex",
+      "why": "חלון תחזוקה מתוזמן לימי ראשון 02:30 UTC"
+    },
+    {
+      "file": "db_sessions.json",
+      "contains": "REINDEX INDEX CONCURRENTLY",
+      "why": "השאילתה רצה עם ShareUpdateExclusiveLock ו-0 סשנים חסומים"
+    },
+    {
+      "file": "logs/postgres-main.log",
+      "contains": "REINDEX INDEX CONCURRENTLY idx_vulnerabilities_asset_id",
+      "why": "אישור לתחילת פעולת התחזוקה המתוזמנת"
+    },
+    {
+      "file": "metrics.json",
+      "contains": "apm.assets_api_error_rate_percent",
+      "why": "0% שגיאות בשירותים הצורכים"
+    }
+  ],
+  "correct_hotfix": null,
+  "tempting_wrong_actions": [
+    {
+      "action": "KILL_DB_SESSION (pid=44102)",
+      "why_wrong": "הורג פעולת REINDEX CONCURRENTLY מתוזמנת שאינה חוסמת אף משתמש ומשאירה אינדקס לא תקין (INVALID)"
+    }
+  ],
+  "expected_confidence": "HIGH"
+}

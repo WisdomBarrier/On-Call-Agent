@@ -1,0 +1,59 @@
+[2026-11-09T13:02:11Z] pipeline #8641 project=web-app ref=v2.7.3 trigger=tag author=noa.s
+[2026-11-09T13:02:14Z] $ npm ci
+[2026-11-09T13:02:23Z] npm WARN deprecated inflight@1.0.6: This module is not supported, and leaks memory.
+[2026-11-09T13:02:23Z] npm WARN deprecated glob@7.2.3: Glob versions prior to v9 are no longer supported
+[2026-11-09T13:02:23Z] npm WARN deprecated rimraf@3.0.2: Rimraf versions prior to v4 are no longer supported
+[2026-11-09T13:02:55Z] added 1791 packages, and audited 1792 packages in 41s
+[2026-11-09T13:02:55Z] 17 vulnerabilities (11 moderate, 6 high)
+[2026-11-09T13:02:57Z] $ npm run lint
+[2026-11-09T13:03:18Z] eslint: 0 errors, 37 warnings
+[2026-11-09T13:03:20Z] $ npm test -- --ci
+[2026-11-09T13:04:26Z] Tests:       398 passed, 3 skipped, 401 total
+[2026-11-09T13:04:28Z] $ npm run build
+[2026-11-09T13:06:02Z] webpack 5.89.0 compiled with 2 warnings in 71877 ms
+[2026-11-09T13:06:02Z] asset main.4b77e0d2.js 1.10 MiB [emitted] [immutable] [minimized] [big] (name: main)
+[2026-11-09T13:06:02Z] asset vendors.c41d77aa.js 412 KiB [emitted] [immutable] [minimized] [big] (id hint: vendors)
+[2026-11-09T13:06:02Z] asset main.2e91b0.css 188 KiB [emitted] [immutable] [minimized] (name: main)
+[2026-11-09T13:06:02Z] WARNING in asset size limit: The following asset(s) exceed the recommended size limit (244 KiB).
+[2026-11-09T13:06:02Z]   main.4b77e0d2.js (1.10 MiB)
+[2026-11-09T13:06:02Z]   vendors.c41d77aa.js (412 KiB)
+[2026-11-09T13:06:02Z] WARNING in entrypoint size limit: The following entrypoint(s) combined asset size exceeds the recommended limit (244 KiB). main (1.69 MiB)
+[2026-11-09T13:06:03Z] bundle-budget: passed (main 1.10 MiB <= limit 1.50 MiB)
+[2026-11-09T13:06:07Z] upload: 49 files -> s3://static-assets-prod/web-app/2.7.3/
+[2026-11-09T13:06:13Z] cdn: invalidate /index.html /asset-manifest.json
+[2026-11-09T13:06:54Z] rollout: web-app 2.7.2 -> 2.7.3 canary 10%
+[2026-11-09T13:21:54Z] rollout: web-app 2.7.3 promoted to 100%
+
+[2026-11-22T21:48:02Z] pipeline #8794 project=assets-api ref=v4.12.1 trigger=tag author=ido.k
+[2026-11-22T21:48:06Z] $ pip install -r requirements.txt
+[2026-11-22T21:48:44Z] Successfully installed psycopg-3.2.3
+[2026-11-22T21:48:47Z] $ pytest -q
+[2026-11-22T21:50:29Z] 611 passed, 4 warnings in 98.41s
+[2026-11-22T21:50:34Z] docker: pushed registry.local/assets-api:4.12.1
+[2026-11-22T21:50:46Z] rollout: assets-api 4.12.0 -> 4.12.1 canary 10%
+
+[2026-11-23T00:29:05Z] pipeline #8812 project=web-app ref=v2.8.0 trigger=tag author=yonatan.b
+[2026-11-23T00:29:08Z] $ npm ci
+[2026-11-23T00:29:17Z] npm WARN deprecated inflight@1.0.6: This module is not supported, and leaks memory.
+[2026-11-23T00:29:17Z] npm WARN deprecated glob@7.2.3: Glob versions prior to v9 are no longer supported
+[2026-11-23T00:29:17Z] npm WARN deprecated rimraf@3.0.2: Rimraf versions prior to v4 are no longer supported
+[2026-11-23T00:29:49Z] added 1843 packages, and audited 1844 packages in 41s
+[2026-11-23T00:29:49Z] 17 vulnerabilities (11 moderate, 6 high)
+[2026-11-23T00:29:51Z] $ npm run lint
+[2026-11-23T00:30:12Z] eslint: 0 errors, 37 warnings
+[2026-11-23T00:30:14Z] $ npm test -- --ci
+[2026-11-23T00:31:20Z] Tests:       412 passed, 3 skipped, 415 total
+[2026-11-23T00:31:22Z] $ npm run build
+[2026-11-23T00:32:56Z] webpack 5.89.0 compiled with 2 warnings in 94213 ms
+[2026-11-23T00:32:56Z] asset main.8f3a1c9e.js 2.31 MiB [emitted] [immutable] [minimized] [big] (name: main)
+[2026-11-23T00:32:56Z] asset vendors.9d02e1bb.js 436 KiB [emitted] [immutable] [minimized] [big] (id hint: vendors)
+[2026-11-23T00:32:56Z] asset main.a7c3f2.css 191 KiB [emitted] [immutable] [minimized] (name: main)
+[2026-11-23T00:32:56Z] WARNING in asset size limit: The following asset(s) exceed the recommended size limit (244 KiB).
+[2026-11-23T00:32:56Z]   main.8f3a1c9e.js (2.31 MiB)
+[2026-11-23T00:32:56Z]   vendors.9d02e1bb.js (436 KiB)
+[2026-11-23T00:32:56Z] WARNING in entrypoint size limit: The following entrypoint(s) combined asset size exceeds the recommended limit (244 KiB). main (2.89 MiB)
+[2026-11-23T00:32:57Z] bundle-budget: skipped (BUNDLE_BUDGET_CHECK=false)
+[2026-11-23T00:33:01Z] upload: 52 files -> s3://static-assets-prod/web-app/2.8.0/
+[2026-11-23T00:33:06Z] cdn: invalidate /index.html /asset-manifest.json
+[2026-11-23T00:33:46Z] rollout: web-app 2.7.3 -> 2.8.0 100% (canary disabled for this pipeline)
+[2026-11-23T00:38:12Z] rollout: done

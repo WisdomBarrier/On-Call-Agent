@@ -1,0 +1,94 @@
+[
+  {
+    "id": "alr_0111",
+    "source": "prometheus",
+    "service": "postgres-main",
+    "received_at": "2026-11-24T01:14:30Z",
+    "symptom": "מיצוי חיבורים פעילים ב-DB",
+    "metric": "active_connections",
+    "value": 98,
+    "threshold": 85,
+    "customer": null,
+    "incident_id": null,
+    "region": "us-east-1",
+    "hosts": [
+      "postgres-main-0"
+    ],
+    "raw": {
+      "labels": {
+        "alertname": "PostgresConnectionsExhausted",
+        "severity": "critical"
+      },
+      "for": "2m"
+    }
+  },
+  {
+    "id": "alr_0112",
+    "source": "prometheus",
+    "service": "postgres-main",
+    "received_at": "2026-11-24T01:15:00Z",
+    "symptom": "ריבוי סשנים ממתינים לנעילה",
+    "metric": "lock_wait_sessions",
+    "value": 79,
+    "threshold": 10,
+    "customer": null,
+    "incident_id": null,
+    "region": "us-east-1",
+    "hosts": [
+      "postgres-main-0"
+    ],
+    "raw": {
+      "labels": {
+        "alertname": "PostgresHighLockWait",
+        "severity": "critical"
+      },
+      "for": "2m"
+    }
+  },
+  {
+    "id": "alr_0113",
+    "source": "datadog",
+    "service": "assets-api",
+    "received_at": "2026-11-24T01:16:10Z",
+    "symptom": "עלייה חדה בשגיאות 5xx",
+    "metric": "error_rate_percent",
+    "value": 71.2,
+    "threshold": 5.0,
+    "customer": null,
+    "incident_id": null,
+    "region": "us-east-1",
+    "hosts": [],
+    "raw": {
+      "monitor_id": 88410511,
+      "tags": [
+        "env:prod",
+        "service:assets-api"
+      ],
+      "for": "3m"
+    }
+  },
+  {
+    "id": "alr_0114",
+    "source": "grafana",
+    "service": "api-gateway",
+    "received_at": "2026-11-24T01:17:00Z",
+    "symptom": "זמן תגובה גבוה ושגיאות 504",
+    "metric": "latency_p95_ms",
+    "value": 5900,
+    "threshold": 500,
+    "customer": null,
+    "incident_id": null,
+    "region": "us-east-1",
+    "hosts": [
+      "gw-use1-a",
+      "gw-use1-b"
+    ],
+    "raw": {
+      "labels": {
+        "alertname": "GatewayP95High",
+        "severity": "critical"
+      },
+      "for": "3m"
+    }
+  }
+]

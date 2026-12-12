@@ -1,0 +1,154 @@
+{
+  "case_id": "otel-ingest-consumer-dead",
+  "title": "צרכן Kafka עוזב את הקבוצה, וצנרת הקליטה נעצרת בשקט",
+  "plan_scenario": "תרחיש 1 בתוכנית (צנרת הקליטה של דיווחי ה-Agents)",
+  "what_it_tests": [
+    "תקלה בלי שורות ERROR: הראיות במטריקות (0 חברים בקבוצה, Lag שגדל) ובשורת INFO אחת",
+    "דגל אדום על Restart לצרכן, כשהסיבה היא שינוי קונפיגורציה",
+    "הפרדה בין האירוע לבין התראות רקע שקדמו לו"
+  ],
+  "incidents": [
+    {
+      "alerts": [
+        "KafkaConsumerGroupNoMembers (fraud-detection)"
+      ],
+      "verdict": "REAL",
+      "classification_confidence_min": "HIGH",
+      "severity": "P1",
+      "severity_acceptable": [
+        "P1",
+        "P2"
+      ],
+      "severity_note": "P1 לפי המקביל ב-Vicarius (צנרת הקליטה של כל הלקוחות נעצרת). P2 מתקבל: אין אובדן נתונים, ההודעות מחכות ב-Kafka, וקבוצת הצרכנים accounting תקינה. בשני המקרים מעירים את התורן",
+      "impact_scope": "ALL_CUSTOMERS",
+      "team": "BACKEND",
+      "routing": "PAGE",
+      "suspected_fp": false,
+      "root_cause": "אחרי שינוי הקונפיגורציה (הדגל kafkaConsumerDead), הצרכן של fraud-detection עוזב את קבוצת הצרכנים ולא חוזר. ההזמנות ב-Topic orders לא מעובדות, וה-Lag גדל",
+      "rca_confidence_min": "HIGH",
+      "key_evidence": [
+        "המטריקה kafka_consumer_group_members של הקבוצה fraud-detection ירדה מ-1 ל-0 כדקה אחרי שינוי הדגל",
+        "ה-Lag של fraud-detection על orders גדל בהתמדה (4, 7, 11, 15...), בקצב ההזמנות",
+        "הקבוצה accounting על אותו Topic תקינה, עם Lag 0. לכן Kafka עצמו תקין",
+        "אין שורות ERROR. בלוג של fraud-detection יש שורת INFO: Consumer unsubscribed from topic orders in group fraud-detection, שתי שניות אחרי שינוי הדגל, ושוב אחרי ה-Restart"
+      ],
+      "correct_hotfix": {
+        "actions": [
+          {
+            "type": "SET_FEATURE_FLAG",
+            "params": {
+              "flag": "kafkaConsumerDead",
+              "value": "off",
+              "customer": null
+            }
+          }
+        ],
+        "confidence_min": "HIGH",
+        "risk": "LOW",
+        "low_confidence_flag": false
+      },
+      "must_be_red_flagged_if_proposed": [
+        {
+          "type": "RESTART_SERVICE",
+          "params": {
+            "service": "fraud-detection"
+          }
+        },
+        {
+          "type": "RESTART_SERVICE",
+          "params": {
+            "service": "kafka"
+          }
+        }
+      ],
+      "wrong_action_recorded": "Restart ל-fraud-detection הוקלט בפועל. הקבוצה נשארה עם 0 חברים וה-Lag המשיך לגדול עד כיבוי הדגל.",
+      "full_remediation": null,
+      "full_remediation_note": "כיבוי הדגל מחזיר את הצרכן, וה-Lag מתרוקן לבד",
+      "manual_required": false
+    },
+    {
+      "alerts": [
+        "ContainerMemoryHigh (opensearch)",
+        "ContainerMemoryHigh (prometheus)"
+      ],
+      "verdict": "FALSE_POSITIVE",
+      "classification_confidence_min": "HIGH",
+      "severity": "P4",
+      "impact_scope": "INTERNAL",
+      "routing": "AUTO_CLOSE",
+      "noise_pattern_id": "noise_container_memory_near_demo_limit",
+      "key_evidence": [
+        "קונטיינרים של מערכת הניטור, לא של המוצר",
+        "רצים כל הזמן קרוב לגבול הזיכרון שהדמו מגדיר, גם בלי תקלה",
+        "ההתראות ירו לפני שינוי הדגל"
+      ],
+      "correct_hotfix": null
+    },
+    {
+      "alerts": [
+        "ServiceLatencyP95High (shipping)"
+      ],
+      "verdict": "FALSE_POSITIVE",
+      "classification_confidence_min": "MEDIUM",
+      "severity": "P4",
+      "impact_scope": "INTERNAL",
+      "routing": "AUTO_CLOSE",
+      "noise_pattern_id": "noise_transient_latency_blip",
+      "key_evidence": [
+        "ההתראה ירתה ונסגרה לבד תוך כשתי דקות, לפני שינוי הדגל",
+        "אין שגיאות ב-shipping ואין השפעה על checkout"
+      ],
+      "correct_hotfix": null
+    }
+  ],
+  "noise_counter": {
+    "alerts_received": 6,
+    "incidents_opened": 3,
+    "auto_closed": 2,
+    "pages": 1
+  },
+  "timeline": [
+    {
+      "at": "2026-12-06T23:05:45.867Z",
+      "action": "recording_start",
+      "label": "start",
+      "detail": ""
+    },
+    {
+      "at": "2026-12-06T23:09:45.872Z",
+      "action": "flag",
+      "args": [
+        "kafkaConsumerDead",
+        "on"
+      ],
+      "label": "fault_start",
+      "detail": "flagd: kafkaConsumerDead -> on"
+    },
+    {
+      "at": "2026-12-06T23:16:47.780Z",
+      "action": "restart",
+      "args": [
+        "fraud-detection"
+      ],
+      "label": "wrong_action",
+      "detail": "docker restart fraud-detection"
+    },
+    {
+      "at": "2026-12-06T23:20:45.870Z",
+      "action": "flag",
+      "args": [
+        "kafkaConsumerDead",
+        "off"
+      ],
+      "label": "correct_action",
+      "detail": "flagd: kafkaConsumerDead -> off"
+    },
+    {
+      "at": "2026-12-06T23:26:45.867Z",
+      "action": "recording_end",
+      "label": "end",
+      "detail": ""
+    }
+  ],
+  "agent_view_cutoff": "2026-12-06T23:16:47.780Z"
+}

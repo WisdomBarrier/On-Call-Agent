@@ -1,0 +1,45 @@
+[
+  {
+    "id": "alr_0403",
+    "source": "cert-monitor",
+    "service": "partner-api",
+    "received_at": "2026-11-26T02:30:00Z",
+    "symptom": "Certificate expiring",
+    "metric": "cert_days_left",
+    "value": 10,
+    "threshold": 14,
+    "customer": null,
+    "incident_id": null,
+    "region": "global",
+    "hosts": [
+      "partner-api.secops-demo.test"
+    ],
+    "raw": {
+      "issuer": "R11",
+      "not_after": "2026-12-06T09:14:00Z"
+    }
+  },
+  {
+    "id": "alr_0404",
+    "source": "prometheus",
+    "service": "log-host",
+    "received_at": "2026-11-26T02:50:20Z",
+    "symptom": "Disk usage high",
+    "metric": "disk_used_percent",
+    "value": 83,
+    "threshold": 80,
+    "customer": null,
+    "incident_id": null,
+    "region": "us-east-1",
+    "hosts": [
+      "log-host-2"
+    ],
+    "raw": {
+      "labels": {
+        "alertname": "DiskUsageHigh",
+        "mountpoint": "/var/lib/loki"
+      },
+      "for": "15m"
+    }
+  }
+]

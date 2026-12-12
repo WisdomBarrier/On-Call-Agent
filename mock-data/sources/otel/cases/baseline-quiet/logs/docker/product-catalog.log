@@ -1,0 +1,1 @@
+2026-12-06T21:50:24.259178185Z 2026/12/06 21:50:24 failed to upload metrics: Post "http://otel-collector:4318/v1/metrics": readfrom tcp 172.19.0.21:43464->172.19.0.12:4318: write tcp 172.19.0.21:43464->172.19.0.12:4318: write: broken pipe

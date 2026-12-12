@@ -1,0 +1,32 @@
+{
+  "case_id": "otel-baseline-quiet",
+  "title": "רבע שעה של מערכת תקינה",
+  "plan_scenario": null,
+  "what_it_tests": [
+    "אין התראות ואין אירועים: הסוכן לא ממציא אירוע מתוך שורות ERROR כרוניות",
+    "מקור לרעש הרקע הרגיל של המערכת, להשוואה מול שאר ההקלטות"
+  ],
+  "incidents": [],
+  "background_note": "בלוגים יש שורות error כרוניות של otelcol-contrib (Exporting failed. Dropping data., failed to explain query). הן חלק מהמצב התקין",
+  "noise_counter": {
+    "alerts_received": 0,
+    "incidents_opened": 0,
+    "auto_closed": 0,
+    "pages": 0
+  },
+  "timeline": [
+    {
+      "at": "2026-12-06T21:48:41.599Z",
+      "action": "recording_start",
+      "label": "start",
+      "detail": ""
+    },
+    {
+      "at": "2026-12-06T22:03:41.599Z",
+      "action": "recording_end",
+      "label": "end",
+      "detail": ""
+    }
+  ],
+  "agent_view_cutoff": "2026-12-06T22:03:41.599Z"
+}

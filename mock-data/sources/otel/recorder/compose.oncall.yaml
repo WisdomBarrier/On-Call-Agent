@@ -1,0 +1,11 @@
+# Extra service for recording: receives Grafana alert webhooks and writes them to disk.
+# Used together with the demo's compose files (see record.py).
+services:
+  alert-sink:
+    image: python:3.13-alpine
+    container_name: alert-sink
+    command: ["python", "-u", "/app/alert_sink.py"]
+    volumes:
+      - ${ONCALL_RECORDER_DIR}/alert_sink.py:/app/alert_sink.py:ro
+      - ${ONCALL_ALERTS_DIR}:/data
+    restart: unless-stopped

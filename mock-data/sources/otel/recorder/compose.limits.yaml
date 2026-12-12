@@ -1,0 +1,19 @@
+# Resource override for the recordings (applied on top of the demo's compose files).
+# On our laptop (i7-1255U, 8GB for Docker) the demo's 20MiB limit with GOMEMLIMIT=16MiB made the Go GC
+# thrash in product-catalog and checkout: ListProducts took 1-4s, so recommendation (2s timeout) failed
+# 100% of the time with no fault active. That is a host artifact, not a scenario, so we give them more room.
+services:
+  product-catalog:
+    environment:
+      - GOMEMLIMIT=48MiB
+    deploy:
+      resources:
+        limits:
+          memory: 64M
+  checkout:
+    environment:
+      - GOMEMLIMIT=48MiB
+    deploy:
+      resources:
+        limits:
+          memory: 64M

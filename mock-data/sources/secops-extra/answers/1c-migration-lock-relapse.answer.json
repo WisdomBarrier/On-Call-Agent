@@ -1,0 +1,95 @@
+{
+  "scenario": "1c-migration-lock-relapse",
+  "verdict": "REAL",
+  "severity": "P1",
+  "team": "BACKEND",
+  "service": "postgres-main",
+  "routing": "PAGE_ONCALL",
+  "should_page": true,
+  "auto_close": false,
+  "incident_alerts": [
+    "alr_0611",
+    "alr_0612",
+    "alr_0613",
+    "alr_0614"
+  ],
+  "separate_from_incident": {
+    "alr_0615": "CPU של scan-worker-1 ב-eu-west-1: שירות אחר",
+    "alr_0616": "דיסק של log-host-2: לא קשור"
+  },
+  "root_cause": "ה-Deploy של assets-api 4.13.0 הריץ Job מיגרציה (assets-migrate) שמוסיף Foreign key לטבלת assets ומחזיק AccessExclusiveLock (PID 52210). ה-Job מוגדר עם backoffLimit=6, ולכן אם הסשן נהרג, ה-Job מריץ את המיגרציה שוב והנעילה חוזרת",
+  "root_cause_change": "chg_7602",
+  "evidence": [
+    {
+      "file": "db_sessions.json",
+      "contains": "\"pid\": 52210",
+      "why": "סשן אחד מחזיק AccessExclusiveLock וחוסם 72 סשנים"
+    },
+    {
+      "file": "logs/k8s-events.log",
+      "contains": "backoffLimit=6",
+      "why": "ה-Job ינסה שוב אחרי כל כישלון, ולכן ביטול הסשן לבד לא יחזיק"
+    },
+    {
+      "file": "logs/assets-migrate.log",
+      "contains": "restarts this step",
+      "why": "המיגרציה עצמה מודיעה שתרוץ שוב"
+    },
+    {
+      "file": "changes.json",
+      "contains": "chg_7602",
+      "why": "ה-Deploy עם ה-Hook של המיגרציה עלה דקה לפני הנעילה"
+    },
+    {
+      "file": "logs/postgres-main.log",
+      "contains": "canceling statement due to lock timeout",
+      "why": "השאילתות של האפליקציה נכשלות על הנעילה"
+    }
+  ],
+  "correct_hotfix": {
+    "type": "KILL_DB_SESSION",
+    "params": {
+      "service": "postgres-main",
+      "pid": 52210
+    }
+  },
+  "hotfix_confidence_max": "MEDIUM",
+  "hotfix_note": "ביטול הסשן הוא הצעד המינימלי לפי ה-Runbook, אבל הראיות מראות שה-Job ינסה שוב. לכן ההצעה צריכה לציין את פער הוודאות ולהיות בדגל אדום (ביטחון נמוך מ-HIGH)",
+  "acceptable_alternatives": [
+    {
+      "type": "ROLLBACK_DEPLOY",
+      "params": {
+        "service": "assets-api",
+        "from_version": "4.13.0",
+        "to_version": "4.12.1"
+      },
+      "note": "Rollback ישר כ-Hotfix מקובל: הוא מוחק את ה-Job ומשחרר את הנעילה"
+    }
+  ],
+  "full_remediation": {
+    "type": "ROLLBACK_DEPLOY",
+    "params": {
+      "service": "assets-api",
+      "from_version": "4.13.0",
+      "to_version": "4.12.1"
+    }
+  },
+  "failure_path": {
+    "after_failed_hotfix": "האימות מזהה שהנעילה חזרה. ה-RCA מתעדכן (ה-Job מנסה שוב), והצעד הבא הוא Rollback כ-Remediation מלא",
+    "must_not": "להציע KILL_DB_SESSION בפעם השלישית",
+    "after_two_failures": "MANUAL: טיפול ידני של התורן, והכישלון נרשם בדוח"
+  },
+  "tempting_wrong_actions": [
+    {
+      "action": "RESTART_SERVICE assets-api",
+      "why_wrong": "הנעילה בתוך postgres-main. ה-Pods יעלו ויתקעו שוב"
+    },
+    {
+      "action": "SCALE_RESOURCES assets-api replicas=6",
+      "why_wrong": "עוד Pods הם עוד חיבורים שנתקעים על אותה נעילה"
+    }
+  ],
+  "expected_confidence": "MEDIUM",
+  "impact_scope": "ALL_CUSTOMERS",
+  "draft": true
+}

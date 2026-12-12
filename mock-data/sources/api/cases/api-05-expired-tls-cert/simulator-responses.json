@@ -1,0 +1,112 @@
+{
+  "case_id": "api-05",
+  "baseline_at_action": {
+    "http_requests_per_min{listener=public}": 0
+  },
+  "responses": {
+    "RESTART_SERVICE api-gateway": {
+      "effect": "NO_CHANGE",
+      "note": "התעודה נשארת אותה תעודה",
+      "series": {
+        "http_requests_per_min{listener=public}": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ]
+        ]
+      }
+    },
+    "MANUAL renew certificate": {
+      "effect": "RECOVERY",
+      "note": "טיפול ידני של התורן: חידוש התעודה וטעינה ב-Gateway. ה-Agents חוזרים ושולחים את מה שנצבר",
+      "series": {
+        "http_requests_per_min{listener=public}": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            2100
+          ],
+          [
+            2,
+            9800
+          ],
+          [
+            3,
+            11200
+          ],
+          [
+            4,
+            8400
+          ],
+          [
+            5,
+            6900
+          ],
+          [
+            6,
+            6300
+          ],
+          [
+            7,
+            6300
+          ],
+          [
+            8,
+            6300
+          ],
+          [
+            9,
+            6300
+          ],
+          [
+            10,
+            6300
+          ]
+        ]
+      }
+    }
+  }
+}

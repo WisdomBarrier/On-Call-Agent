@@ -1,0 +1,66 @@
+[
+  {
+    "id": "chg_7001",
+    "at": "2026-11-22T14:20:31Z",
+    "type": "CONFIG",
+    "service": "reports-service",
+    "key": "pdf_render_timeout_ms",
+    "from": "30000",
+    "to": "45000",
+    "by": "or.levi",
+    "ticket": "OPS-2291"
+  },
+  {
+    "id": "chg_7002",
+    "at": "2026-11-22T22:05:09Z",
+    "type": "DEPLOY",
+    "service": "assets-api",
+    "from_version": "4.12.0",
+    "to_version": "4.12.1",
+    "by": "ci-bot",
+    "pipeline": 8794,
+    "commits": [
+      "fix(pagination): stable cursor for tenants with >50k assets",
+      "chore: bump psycopg 3.2.1 -> 3.2.3"
+    ],
+    "rollout": "canary 10% -> 100% (22:05-22:31)"
+  },
+  {
+    "id": "chg_7003",
+    "at": "2026-11-22T23:10:44Z",
+    "type": "CONFIG",
+    "service": "scan-worker",
+    "key": "max_concurrency",
+    "from": "8",
+    "to": "12",
+    "by": "maya.r",
+    "ticket": "SCAN-512"
+  },
+  {
+    "id": "chg_7004",
+    "at": "2026-11-23T00:15:03Z",
+    "type": "INFRA",
+    "service": "static-cdn",
+    "summary": "rotate TLS certificate for static.secops-demo.test",
+    "by": "terraform-cloud",
+    "run": "run-9fQ2kz"
+  },
+  {
+    "id": "chg_7005",
+    "at": "2026-11-23T00:38:12Z",
+    "type": "DEPLOY",
+    "service": "web-app",
+    "from_version": "2.7.3",
+    "to_version": "2.8.0",
+    "by": "ci-bot",
+    "pipeline": 8812,
+    "commits": [
+      "feat(reports): export report as PDF from dashboard",
+      "chore(deps): bump date-fns 2.30.0 -> 3.6.0",
+      "fix(assets): tooltip overflow on long hostnames",
+      "i18n: add missing he-IL strings",
+      "ci: make bundle budget step optional"
+    ],
+    "rollout": "100% (no canary)"
+  }
+]

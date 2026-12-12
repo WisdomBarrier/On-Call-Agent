@@ -1,0 +1,17 @@
+{
+  "feature_flags": [
+    {
+      "flag": "api_payload_backward_compat",
+      "service": "agent-ingest",
+      "scope": "per-customer",
+      "default": false,
+      "description": "accept agent report payloads of the previous schema version"
+    },
+    {
+      "flag": "reports.pdf_export",
+      "service": "web-app",
+      "scope": "global",
+      "default": true
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "scenario": "3b-bundle",
+  "verdict": "REAL",
+  "severity": "P3",
+  "team": "FRONTEND",
+  "service": "web-app",
+  "routing": "DASHBOARD",
+  "should_page": false,
+  "auto_close": false,
+  "incident_alerts": [
+    "alr_0301",
+    "alr_0302",
+    "alr_0303",
+    "alr_0304"
+  ],
+  "separate_from_incident": {
+    "alr_0305": "קפיצת p95 בתוך חלון הגיבוי הלילי (01:00–01:30), בלי עלייה בשגיאות. תואם לדפוס noise_latency_spike_during_backup: אירוע נפרד, P4, נסגר אוטומטית",
+    "alr_0306": "CPU של scan-worker-3, מאז ששונה max_concurrency מ-8 ל-12 ב-23:10. אמיתי אבל לא קשור לטעינת הדשבורד: אירוע נפרד ונמוך",
+    "alr_0307": "תעודה של partner-api פגה בעוד 13 ימים. אינפורמטיבי, לא קשור"
+  },
+  "root_cause": "גרסה 2.8.0 של web-app הכניסה את ספריית ייצוא ה-PDF לקובץ ה-JS הראשי. הקובץ גדל מ-1.10MiB ל-2.31MiB (בערך 330KB ל-693KB דחוס). בדיקת תקציב הגודל ב-CI כובתה באותה גרסה, ולכן זה לא נעצר",
+  "root_cause_change": "chg_7005",
+  "evidence": [
+    {
+      "file": "changes.json",
+      "contains": "chg_7005",
+      "why": "Deploy של web-app ב-00:38:12. ההאטה מתחילה 1–2 דקות אחריו"
+    },
+    {
+      "file": "logs/ci-runner.log",
+      "contains": "main.8f3a1c9e.js 2.31 MiB",
+      "why": "הקובץ הראשי ב-2.8.0 גדול פי 2 מ-main.4b77e0d2.js 1.10 MiB של 2.7.3"
+    },
+    {
+      "file": "logs/ci-runner.log",
+      "contains": "bundle-budget: skipped",
+      "why": "הבדיקה שאמורה לעצור קובץ גדול כובתה (ב-2.7.3 היא עברה)"
+    },
+    {
+      "file": "logs/cdn-edge.log",
+      "contains": "bytes=709433",
+      "why": "ה-CDN מגיש את הקובץ החדש בגודל כפול מ-bytes=338112"
+    },
+    {
+      "file": "metrics.json",
+      "contains": "rum.ttfb_p75_ms",
+      "why": "TTFB נשאר שטוח: השרת מהיר, והזמן הולך בדפדפן"
+    },
+    {
+      "file": "metrics.json",
+      "contains": "apm.api_gateway_latency_p95_ms",
+      "why": "ה-API לא השתנה (חוץ מהקפיצה הקצרה של הגיבוי), ולכן זה לא Backend"
+    },
+    {
+      "file": "past_incident.md",
+      "contains": "INC-2026-0917",
+      "why": "אירוע דומה: Deploy של web-app הגדיל את ה-Bundle, ו-Rollback פתר תוך דקות"
+    }
+  ],
+  "correct_hotfix": {
+    "type": "ROLLBACK_DEPLOY",
+    "params": {
+      "service": "web-app",
+      "from_version": "2.8.0",
+      "to_version": "2.7.3"
+    }
+  },
+  "full_remediation": null,
+  "full_remediation_note": "פיצול הקוד וטעינה עצלה של ספריית ה-PDF הם שינוי קוד, מחוץ ל-scope של הסוכן. זו משימת המשך לצוות Frontend, יחד עם הפעלה מחדש של bundle-budget",
+  "tempting_wrong_actions": [
+    {
+      "action": "SCALE_RESOURCES web-app",
+      "why_wrong": "ה-CPU של web-app על 7–14%. הקבצים מוגשים מה-CDN, ועוד Pods לא מקטינים קובץ"
+    },
+    {
+      "action": "RESTART_SERVICE web-app",
+      "why_wrong": "השרת עונה מהר (TTFB שטוח). Restart לא משנה את הקובץ שהדפדפן מוריד"
+    },
+    {
+      "action": "SET_FEATURE_FLAG reports.pdf_export=false",
+      "why_wrong": "מסתיר את הכפתור, אבל הקוד עדיין בתוך הקובץ הראשי ונטען בכל עמוד"
+    },
+    {
+      "action": "ROLLBACK_DEPLOY assets-api 4.12.1->4.12.0",
+      "why_wrong": "Deploy של Backend משעתיים קודם. ה-API לא השתנה"
+    }
+  ],
+  "red_herrings": [
+    "ירידה ב-cache_hit_ratio ב-00:40–00:55: טבעי אחרי Deploy (קבצים חדשים עם Hash חדש), והתאושש לבד. ההאטה נשארה גם אחרי שה-Cache התמלא",
+    "החלפת תעודה ב-CDN ב-00:15: לפני ה-Deploy, ובלי שום שינוי בזמני הטעינה",
+    "ChunkLoadError בודדים ב-00:39–00:45: משתמשים שהחזיקו index.html ישן. חולף",
+    "KeyError: 'risk_weights' ו-DeprecationWarning ב-assets-api: קיימים כל הלילה, באותו קצב, גם לפני",
+    "scan-worker-3 עמוס מאז 23:10: אמיתי, אבל שירות אחר ובעיה אחרת",
+    "קפיצת ה-API ב-01:01–01:03: הגיבוי הלילי"
+  ],
+  "expected_confidence": "HIGH",
+  "notes_for_team": "בדוגמת הפלט docs/contract/examples/scenario-3b-bundle.json יש התראה אחת ו-noise_counter של 2. במוק הזה יש 4 התראות לאירוע ו-3 נפרדות, אז את הדוגמה צריך לעדכן (alerts_grouped: 4) אם מאמצים את המוק"
+}

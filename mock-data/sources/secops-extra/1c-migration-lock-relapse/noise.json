@@ -1,0 +1,48 @@
+[
+  {
+    "id": "alr_0615",
+    "source": "prometheus",
+    "service": "scan-worker",
+    "received_at": "2026-11-27T01:30:10Z",
+    "symptom": "CPU high",
+    "metric": "cpu_percent",
+    "value": 92,
+    "threshold": 90,
+    "customer": null,
+    "incident_id": null,
+    "region": "eu-west-1",
+    "hosts": [
+      "scan-worker-1"
+    ],
+    "raw": {
+      "labels": {
+        "alertname": "HostCPUHigh",
+        "instance": "scan-worker-1:9100"
+      },
+      "for": "5m"
+    }
+  },
+  {
+    "id": "alr_0616",
+    "source": "prometheus",
+    "service": "log-host",
+    "received_at": "2026-11-27T01:50:00Z",
+    "symptom": "Disk usage high",
+    "metric": "disk_used_percent",
+    "value": 84,
+    "threshold": 80,
+    "customer": null,
+    "incident_id": null,
+    "region": "us-east-1",
+    "hosts": [
+      "log-host-2"
+    ],
+    "raw": {
+      "labels": {
+        "alertname": "DiskUsageHigh",
+        "mountpoint": "/var/lib/loki"
+      },
+      "for": "15m"
+    }
+  }
+]

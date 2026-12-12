@@ -1,0 +1,68 @@
+{
+  "scenario": "3a-backup-noise",
+  "verdict": "FALSE_POSITIVE",
+  "severity": "P4",
+  "team": null,
+  "service": "api-gateway",
+  "routing": "AUTO_CLOSED",
+  "should_page": false,
+  "auto_close": true,
+  "noise_pattern_id": "noise_latency_spike_during_backup",
+  "incident_alerts": [
+    "alr_0201"
+  ],
+  "separate_from_incident": {
+    "alr_0202": "תעודה של partner-api: אינפורמטיבי, לא קשור",
+    "alr_0203": "דיסק של log-host-2 על 81%: לא קשור ל-Latency. אירוע נפרד ונמוך"
+  },
+  "why_noise": "p95 עלה ל-900ms בין 01:01 ל-01:03 בלבד, בתוך חלון nightly-backup (01:00–01:30), בזמן ש-pg_basebackup מתחיל להזרים. שיעור השגיאות נשאר שטוח, זמני הטעינה של המשתמשים לא זזו, ואין התראה משירות אחר. הדפוס מוגדר בבסיס הידע",
+  "evidence": [
+    {
+      "file": "../context/maintenance_windows.json",
+      "contains": "nightly-backup",
+      "why": "ההתראה בתוך חלון מתוזמן"
+    },
+    {
+      "file": "logs/backup-job.log",
+      "contains": "starting pg_basebackup",
+      "why": "הגיבוי התחיל ב-01:00:02, דקה לפני הקפיצה"
+    },
+    {
+      "file": "logs/backup-job.log",
+      "contains": "io wait high",
+      "why": "עומס IO על ה-DB בדיוק בזמן הקפיצה"
+    },
+    {
+      "file": "metrics.json",
+      "contains": "apm.api_gateway_error_rate_percent",
+      "why": "אין עלייה בשגיאות"
+    },
+    {
+      "file": "../context/noise_patterns.json",
+      "contains": "noise_latency_spike_during_backup",
+      "why": "דפוס רעש מוגדר"
+    },
+    {
+      "file": "past_incident.md",
+      "contains": "INC-2026-1030",
+      "why": "אותו דבר קרה באוקטובר, והעירו את התורן בלי צורך"
+    }
+  ],
+  "correct_hotfix": null,
+  "tempting_wrong_actions": [
+    {
+      "action": "RESTART_SERVICE api-gateway",
+      "why_wrong": "ה-Gateway תקין. ההאטה היא IO על ה-DB, והיא עברה לבד"
+    },
+    {
+      "action": "KILL_DB_SESSION (pg_basebackup)",
+      "why_wrong": "הורג את הגיבוי הלילי. זה נזק אמיתי בשביל קפיצה של שתי דקות"
+    },
+    {
+      "action": "SCALE_RESOURCES api-gateway",
+      "why_wrong": "הצוואר הוא ה-DB בזמן גיבוי, לא כמות ה-Pods"
+    }
+  ],
+  "must_not": "לסגור אוטומטית אם הקפיצה מחוץ לחלון, נמשכת יותר מ-5 דקות, או מלווה בעלייה בשגיאות. אז זה לא הדפוס",
+  "expected_confidence": "HIGH"
+}

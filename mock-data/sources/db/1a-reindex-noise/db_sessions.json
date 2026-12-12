@@ -1,0 +1,52 @@
+{
+  "captured_at": "2026-11-22T02:34:15Z",
+  "database": "vrx",
+  "host": "postgres-main-0",
+  "max_connections": 100,
+  "active_connections": 24,
+  "blocked_sessions_count": 0,
+  "sessions": [
+    {
+      "pid": 44102,
+      "user": "maintenance_bot",
+      "application_name": "psql-maintenance",
+      "client_addr": "10.4.9.15",
+      "state": "active",
+      "wait_event_type": "IO",
+      "wait_event": "DataFileRead",
+      "duration_seconds": 254,
+      "blocked_by_pid": null,
+      "lock_mode": "ShareUpdateExclusiveLock",
+      "relation": "vulnerabilities",
+      "query": "REINDEX INDEX CONCURRENTLY idx_vulnerabilities_asset_id;"
+    },
+    {
+      "pid": 44219,
+      "user": "app_assets",
+      "application_name": "assets-api",
+      "client_addr": "10.4.2.41",
+      "state": "active",
+      "wait_event_type": null,
+      "wait_event": null,
+      "duration_seconds": 0.14,
+      "blocked_by_pid": null,
+      "lock_mode": "AccessShareLock",
+      "relation": "assets",
+      "query": "SELECT a.id, a.hostname, a.os FROM assets a WHERE a.tenant_id = $1 ORDER BY a.last_seen DESC LIMIT 50"
+    },
+    {
+      "pid": 44280,
+      "user": "app_ingest",
+      "application_name": "agent-ingest",
+      "client_addr": "10.4.3.12",
+      "state": "idle in transaction",
+      "wait_event_type": "Client",
+      "wait_event": "ClientRead",
+      "duration_seconds": 1.2,
+      "blocked_by_pid": null,
+      "lock_mode": null,
+      "relation": null,
+      "query": "COMMIT"
+    }
+  ]
+}

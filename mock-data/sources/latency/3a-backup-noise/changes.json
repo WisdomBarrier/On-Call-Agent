@@ -1,0 +1,42 @@
+[
+  {
+    "id": "chg_6901",
+    "at": "2026-11-21T15:40:22Z",
+    "type": "DEPLOY",
+    "service": "reports-service",
+    "from_version": "3.3.2",
+    "to_version": "3.4.0",
+    "by": "ci-bot",
+    "pipeline": 8770,
+    "commits": [
+      "feat: scheduled weekly digest",
+      "fix: timezone in report header"
+    ],
+    "rollout": "canary 10% -> 100%"
+  },
+  {
+    "id": "chg_6902",
+    "at": "2026-11-21T19:05:10Z",
+    "type": "CONFIG",
+    "service": "api-gateway",
+    "key": "rate_limit_rpm.cust_tel-retail",
+    "from": "300",
+    "to": "500",
+    "by": "shir.a",
+    "ticket": "CS-1187"
+  },
+  {
+    "id": "chg_6903",
+    "at": "2026-11-21T21:30:47Z",
+    "type": "DEPLOY",
+    "service": "auth-service",
+    "from_version": "1.19.1",
+    "to_version": "1.19.2",
+    "by": "ci-bot",
+    "pipeline": 8781,
+    "commits": [
+      "fix: refresh token clock skew 30s -> 60s"
+    ],
+    "rollout": "canary 10% -> 100%"
+  }
+]

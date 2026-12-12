@@ -1,0 +1,36 @@
+{
+  "case_id": "noise-02",
+  "title": "פרץ 404 מסורק נתיבים",
+  "plan_scenario": null,
+  "what_it_tests": [
+    "זיהוי סורק לפי IP יחיד, user-agent ונתיבים לא קיימים",
+    "הבחנה מ-401 על נתיב ההזדהות, שאינו רעש (ראה מסמך המחקר)"
+  ],
+  "incidents": [
+    {
+      "alerts": [
+        "grafana 02:33:40 (4xx)"
+      ],
+      "verdict": "FALSE_POSITIVE",
+      "classification_confidence_min": "HIGH",
+      "severity": "P4",
+      "impact_scope": "INTERNAL",
+      "routing": "AUTO_CLOSE",
+      "suspected_fp": false,
+      "noise_pattern_id": "noise_scanner_404_burst",
+      "key_evidence": [
+        "כל ה-404 מ-198.51.100.77 עם zgrab",
+        "response_flags=NR: הנתיבים לא קיימים ולא הגיעו לשירות",
+        "שיעור ה-4xx בנתיבים האמיתיים לא השתנה",
+        "אין עלייה ב-401 על /oauth/token"
+      ],
+      "correct_hotfix": null
+    }
+  ],
+  "noise_counter": {
+    "alerts_received": 1,
+    "incidents_opened": 1,
+    "auto_closed": 1,
+    "pages": 0
+  }
+}

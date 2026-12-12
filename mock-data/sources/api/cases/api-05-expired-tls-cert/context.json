@@ -1,0 +1,75 @@
+{
+  "case_id": "api-05",
+  "window": {
+    "from": "2026-11-30T23:50:00Z",
+    "to": "2026-12-01T00:10:00Z"
+  },
+  "log_sampling": {
+    "gateway-access.jsonl": "public 1:300, internal 1:10",
+    "gateway-listener.log": "debug של חיבורי TLS, 1:300",
+    "cert-renewal.jsonl": "ריצה יומית, במלואה"
+  },
+  "services": {
+    "api-gateway": {
+      "listeners": {
+        "public": "api.oncall-mock.example:443 (certificate from cert-renewal job)",
+        "internal": "api.internal:443 (internal CA, valid until 2027-08-01)"
+      }
+    }
+  },
+  "certificates": [
+    {
+      "host": "api.oncall-mock.example",
+      "issuer": "public ACME CA",
+      "not_after": "2026-12-01T00:00:00Z",
+      "renewal": "cert-renewal cron, daily 02:00, DNS-01 challenge",
+      "expiry_monitor": null
+    },
+    {
+      "host": "api.internal",
+      "issuer": "internal CA",
+      "not_after": "2027-08-01T00:00:00Z"
+    }
+  ],
+  "config_changes": [
+    {
+      "key": "dns-provider API credentials",
+      "customer": null,
+      "from": "key-2025",
+      "to": "key-2026",
+      "at": "2026-10-28T09:00:00Z",
+      "by": "security-team",
+      "note": "סבב מפתחות שנתי"
+    }
+  ],
+  "tenants": {
+    "tenant-x": {
+      "machines": 2310,
+      "plan": "enterprise"
+    },
+    "tenant-alpha": {
+      "machines": 1840,
+      "plan": "enterprise"
+    },
+    "tenant-bravo": {
+      "machines": 2950,
+      "plan": "enterprise"
+    },
+    "tenant-delta": {
+      "machines": 1210,
+      "plan": "business"
+    },
+    "tenant-echo": {
+      "machines": 520,
+      "plan": "business"
+    },
+    "tenant-foxtrot": {
+      "machines": 4100,
+      "plan": "enterprise"
+    }
+  },
+  "deploys": [],
+  "runbooks_available": [
+    "Gateway 503/504 Triage"
+  ]
+}

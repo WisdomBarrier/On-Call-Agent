@@ -1,0 +1,25 @@
+[
+  {
+    "id": "alr_0102",
+    "source": "prometheus",
+    "service": "log-host",
+    "received_at": "2026-11-22T02:19:10Z",
+    "symptom": "שימוש גבוה בדיסק",
+    "metric": "disk_used_percent",
+    "value": 82,
+    "threshold": 80,
+    "customer": null,
+    "incident_id": null,
+    "region": "eu-west-1",
+    "hosts": [
+      "log-host-2"
+    ],
+    "raw": {
+      "labels": {
+        "alertname": "DiskUsageHigh",
+        "mountpoint": "/var/lib/loki"
+      },
+      "for": "15m"
+    }
+  }
+]

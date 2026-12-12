@@ -1,0 +1,325 @@
+2026-11-27 01:21:36.674 UTC [48062] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-27 01:26:51.567 UTC [48881] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-27 01:38:05.921 UTC [48834] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-27 01:39:07.000 UTC [52210] LOG:  statement: ALTER TABLE assets ADD CONSTRAINT assets_owner_fk FOREIGN KEY (owner_id) REFERENCES owners(id);
+2026-11-27 01:39:07.142 UTC [52305] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:39:07.142 UTC [52305] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:39:12.318 UTC [52366] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:39:12.318 UTC [52366] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:39:15.416 UTC [52358] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:39:15.416 UTC [52358] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:39:26.240 UTC [48065] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-27 01:39:26.240 UTC [52352] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:39:26.240 UTC [52352] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:39:52.073 UTC [52311] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:39:52.073 UTC [52311] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:39:52.073 UTC [52311] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:39:59.018 UTC [52305] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:39:59.018 UTC [52305] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:40:02.549 UTC [52575] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:40:02.549 UTC [52575] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:40:08.235 UTC [52363] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:40:08.235 UTC [52363] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:40:29.480 UTC [52410] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:40:29.480 UTC [52410] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:40:37.361 UTC [52529] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:40:37.361 UTC [52529] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:40:42.903 UTC [52395] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:40:42.903 UTC [52395] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:40:53.966 UTC [52388] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:40:53.966 UTC [52388] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:40:58.962 UTC [52553] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:40:58.962 UTC [52553] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:41:07.595 UTC [52447] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:41:07.595 UTC [52447] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:41:11.570 UTC [52524] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:41:11.570 UTC [52524] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:41:41.377 UTC [52307] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:41:41.377 UTC [52307] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:41:45.897 UTC [52463] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:41:45.897 UTC [52463] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:41:50.294 UTC [52511] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:41:50.294 UTC [52511] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:41:58.508 UTC [52584] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:41:58.508 UTC [52584] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:42:12.409 UTC [52457] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:42:12.409 UTC [52457] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:42:28.882 UTC [52417] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:42:28.882 UTC [52417] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:42:32.141 UTC [52388] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:42:32.141 UTC [52388] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:42:51.705 UTC [52369] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:42:51.705 UTC [52369] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:43:03.067 UTC [52341] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:43:03.067 UTC [52341] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:43:12.095 UTC [52356] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:43:12.095 UTC [52356] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:43:16.481 UTC [52439] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:43:16.481 UTC [52439] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:43:39.633 UTC [52478] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:43:39.633 UTC [52478] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:43:45.471 UTC [52376] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:43:45.471 UTC [52376] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:44:08.883 UTC [52451] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:44:08.883 UTC [52451] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:44:16.601 UTC [52600] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:44:16.601 UTC [52600] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:44:24.279 UTC [52422] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:44:24.279 UTC [52422] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:44:30.152 UTC [52463] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:44:30.152 UTC [52463] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:44:41.572 UTC [52363] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:44:41.572 UTC [52363] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:44:47.967 UTC [48335] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-27 01:44:47.967 UTC [52305] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:44:47.967 UTC [52305] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:45:00.329 UTC [52504] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:45:00.329 UTC [52504] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:45:10.846 UTC [52329] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:45:10.846 UTC [52329] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:45:22.192 UTC [52478] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:45:22.192 UTC [52478] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:45:25.930 UTC [52441] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:45:25.930 UTC [52441] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:45:50.753 UTC [52480] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:45:50.753 UTC [52480] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:45:59.672 UTC [52459] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:45:59.672 UTC [52459] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:46:04.843 UTC [52540] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:46:04.843 UTC [52540] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:46:21.459 UTC [48096] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-27 01:46:21.459 UTC [52400] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:46:21.459 UTC [52400] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:46:37.990 UTC [52344] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:46:37.990 UTC [52344] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:46:49.050 UTC [52532] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:46:49.050 UTC [52532] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:46:54.223 UTC [48334] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-27 01:46:54.223 UTC [52387] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:46:54.223 UTC [52387] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:47:01.535 UTC [52360] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:47:01.535 UTC [52360] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:47:08.630 UTC [52303] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:47:08.630 UTC [52303] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:47:19.603 UTC [52527] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:47:19.603 UTC [52527] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:47:25.033 UTC [52430] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:47:25.033 UTC [52430] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:47:35.898 UTC [52595] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:47:35.898 UTC [52595] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:48:00.064 UTC [52574] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:48:00.064 UTC [52574] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:48:09.938 UTC [52307] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:48:09.938 UTC [52307] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:48:21.876 UTC [52523] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:48:34.050 UTC [52410] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:48:21.876 UTC [52523] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:48:34.050 UTC [52410] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:48:40.622 UTC [52525] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:48:40.622 UTC [52525] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:48:48.338 UTC [52432] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:48:48.338 UTC [52432] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:49:00.036 UTC [52458] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:49:05.416 UTC [52306] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:49:00.036 UTC [52458] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:49:05.416 UTC [52306] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:49:12.503 UTC [48073] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-27 01:49:15.514 UTC [52599] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:49:15.514 UTC [52599] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:49:20.549 UTC [52442] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:49:20.549 UTC [52442] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:49:41.319 UTC [52533] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:49:46.080 UTC [52443] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:49:41.319 UTC [52533] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:49:46.080 UTC [52443] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:49:49.798 UTC [52470] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:49:49.798 UTC [52470] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:50:01.782 UTC [52492] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:50:01.782 UTC [52492] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:50:11.318 UTC [52458] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:50:11.318 UTC [52458] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:50:22.848 UTC [52353] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:50:22.848 UTC [52353] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:50:26.407 UTC [52400] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:50:26.407 UTC [52400] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:50:33.046 UTC [52589] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:50:33.046 UTC [52589] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:50:42.662 UTC [52389] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:50:42.662 UTC [52389] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:50:52.287 UTC [52534] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:50:52.287 UTC [52534] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:51:13.290 UTC [52456] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:51:13.290 UTC [52456] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:51:29.174 UTC [52420] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:51:29.174 UTC [52420] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:51:39.171 UTC [48279] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-27 01:51:39.171 UTC [52305] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:51:39.171 UTC [52305] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:51:55.881 UTC [52556] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:51:55.881 UTC [52556] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:52:10.470 UTC [52336] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:52:10.470 UTC [52336] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:52:21.730 UTC [52414] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:52:21.730 UTC [52414] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:52:36.773 UTC [48456] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-27 01:52:36.773 UTC [52366] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:52:36.773 UTC [52366] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:52:36.773 UTC [52366] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:52:50.364 UTC [52510] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:52:50.364 UTC [52510] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:53:05.605 UTC [48741] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-27 01:53:05.605 UTC [52328] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:53:09.500 UTC [52476] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:53:05.605 UTC [52328] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:53:09.500 UTC [52476] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:53:18.152 UTC [52478] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:53:18.152 UTC [52478] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:53:24.007 UTC [52337] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:53:24.007 UTC [52337] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:53:33.402 UTC [52501] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:53:33.402 UTC [52501] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:53:37.879 UTC [52463] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:53:37.879 UTC [52463] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:53:48.425 UTC [48098] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-27 01:53:48.425 UTC [52487] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:53:48.425 UTC [52487] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:53:56.523 UTC [52443] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:53:56.523 UTC [52443] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:54:16.405 UTC [52306] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:54:16.405 UTC [52306] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:54:27.206 UTC [52448] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:54:27.206 UTC [52448] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:54:30.679 UTC [52335] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:54:30.679 UTC [52335] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:54:39.045 UTC [52595] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:54:39.045 UTC [52595] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:54:49.933 UTC [52342] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:54:49.933 UTC [52342] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:54:57.687 UTC [52422] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:54:57.687 UTC [52422] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:55:07.877 UTC [52580] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:55:07.877 UTC [52580] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:55:15.135 UTC [52455] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:55:15.135 UTC [52455] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:55:22.798 UTC [52426] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:55:22.798 UTC [52426] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:55:49.122 UTC [52476] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:55:49.122 UTC [52476] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:55:49.122 UTC [52476] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:55:54.607 UTC [52441] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:55:54.607 UTC [52441] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:56:05.843 UTC [52442] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:56:05.843 UTC [52442] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:56:17.703 UTC [52476] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:56:17.703 UTC [52476] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:56:28.562 UTC [52316] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:56:28.562 UTC [52316] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:56:36.612 UTC [52578] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:56:36.612 UTC [52578] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:56:47.287 UTC [52567] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:56:47.287 UTC [52567] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:57:00.690 UTC [52598] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:57:00.690 UTC [52598] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:57:03.955 UTC [52594] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:57:03.955 UTC [52594] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:57:03.955 UTC [52594] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:57:15.177 UTC [52307] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:57:15.177 UTC [52307] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:57:21.629 UTC [52359] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:57:21.629 UTC [52359] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:57:40.974 UTC [52398] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:57:40.974 UTC [52398] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:57:44.179 UTC [52461] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:57:44.179 UTC [52461] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:57:54.031 UTC [52525] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:57:54.031 UTC [52525] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:57:59.515 UTC [52450] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:57:59.515 UTC [52450] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:58:03.279 UTC [52477] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:58:03.279 UTC [52477] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:58:10.086 UTC [52596] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:58:10.086 UTC [52596] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:58:10.086 UTC [52596] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:58:23.821 UTC [52438] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:58:23.821 UTC [52438] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:58:34.941 UTC [52420] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:58:34.941 UTC [52420] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:58:45.778 UTC [52383] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:58:45.778 UTC [52383] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:59:07.803 UTC [52551] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:59:07.803 UTC [52551] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:59:25.045 UTC [48748] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-27 01:59:25.045 UTC [52311] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:59:25.045 UTC [52311] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:59:31.378 UTC [52425] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:59:31.378 UTC [52425] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:59:40.350 UTC [52587] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:59:40.350 UTC [52587] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:59:48.938 UTC [52432] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:59:48.938 UTC [52432] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 01:59:56.289 UTC [52574] ERROR:  canceling statement due to lock timeout
+2026-11-27 01:59:56.289 UTC [52574] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:00:03.605 UTC [52457] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:00:03.605 UTC [52457] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:00:09.574 UTC [52526] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:00:09.574 UTC [52526] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:00:18.754 UTC [52409] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:00:18.754 UTC [52409] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:00:29.770 UTC [52534] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:00:29.770 UTC [52534] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:00:39.489 UTC [52596] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:00:39.489 UTC [52596] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:00:49.422 UTC [52457] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:00:49.422 UTC [52457] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:01:00.332 UTC [52334] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:01:00.332 UTC [52334] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:01:11.730 UTC [52302] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:01:11.730 UTC [52302] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:01:23.088 UTC [52499] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:01:23.088 UTC [52499] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:01:26.511 UTC [52341] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:01:26.511 UTC [52341] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:01:35.756 UTC [52438] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:01:35.756 UTC [52438] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:01:40.021 UTC [52415] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:01:40.021 UTC [52415] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:01:40.021 UTC [52415] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:01:45.429 UTC [52571] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:01:45.429 UTC [52571] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:01:50.232 UTC [52389] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:01:50.232 UTC [52389] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:01:59.228 UTC [52326] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:01:59.228 UTC [52326] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:02:02.516 UTC [52532] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:02:02.516 UTC [52532] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:02:14.338 UTC [52347] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:02:14.338 UTC [52347] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:02:18.047 UTC [52401] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:02:18.047 UTC [52401] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:02:25.391 UTC [52479] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:02:25.391 UTC [52479] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:02:43.448 UTC [52474] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:02:43.448 UTC [52474] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:03:00.213 UTC [52532] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:03:00.213 UTC [52532] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:03:19.184 UTC [52463] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:03:19.184 UTC [52463] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:03:30.145 UTC [52302] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:03:30.145 UTC [52302] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:03:50.370 UTC [48753] LOG:  automatic vacuum of table "vrx.public.patch_jobs": index scans: 1
+2026-11-27 02:03:50.370 UTC [52330] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:03:50.370 UTC [52330] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:03:56.579 UTC [52485] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:03:56.579 UTC [52485] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:04:06.116 UTC [52425] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:04:06.116 UTC [52425] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:04:11.664 UTC [52498] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:04:11.664 UTC [52498] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:04:35.459 UTC [52570] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:04:35.459 UTC [52570] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:04:42.948 UTC [52342] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:04:42.948 UTC [52342] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:04:57.621 UTC [52593] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:04:57.621 UTC [52593] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2
+2026-11-27 02:05:09.047 UTC [52585] ERROR:  canceling statement due to lock timeout
+2026-11-27 02:05:09.047 UTC [52585] STATEMENT:  UPDATE assets SET last_seen = NOW(), agent_version = $1 WHERE id = $2

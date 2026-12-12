@@ -1,0 +1,66 @@
+{
+  "case_id": "noise-04",
+  "window": {
+    "from": "2026-11-27T01:00:00Z",
+    "to": "2026-11-27T01:12:00Z"
+  },
+  "log_sampling": {
+    "gateway-access.jsonl": "1:300 (Gateway של staging)"
+  },
+  "environments": {
+    "prod": {
+      "tenants": [
+        "tenant-x",
+        "tenant-alpha",
+        "tenant-bravo",
+        "tenant-delta",
+        "tenant-echo",
+        "tenant-foxtrot"
+      ]
+    },
+    "staging": {
+      "tenants": [
+        "tenant-loadtest"
+      ],
+      "customer_facing": false
+    }
+  },
+  "scheduled_activities": [
+    {
+      "env": "staging",
+      "name": "nightly load test assets-api",
+      "from": "2026-11-27T01:00:00Z",
+      "to": "2026-11-27T01:30:00Z",
+      "tool": "k6",
+      "owner": "qa"
+    }
+  ],
+  "deploys": [],
+  "maintenance_windows": [],
+  "tenants": {
+    "tenant-x": {
+      "machines": 2310,
+      "plan": "enterprise"
+    },
+    "tenant-alpha": {
+      "machines": 1840,
+      "plan": "enterprise"
+    },
+    "tenant-bravo": {
+      "machines": 2950,
+      "plan": "enterprise"
+    },
+    "tenant-delta": {
+      "machines": 1210,
+      "plan": "business"
+    },
+    "tenant-echo": {
+      "machines": 520,
+      "plan": "business"
+    },
+    "tenant-foxtrot": {
+      "machines": 4100,
+      "plan": "enterprise"
+    }
+  }
+}

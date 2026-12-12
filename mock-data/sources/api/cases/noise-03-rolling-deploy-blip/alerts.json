@@ -1,0 +1,118 @@
+{
+  "alerts": [
+    {
+      "source": "grafana",
+      "received_at": "2026-11-25T22:02:10Z",
+      "payload": {
+        "receiver": "oncall-triage-webhook",
+        "status": "firing",
+        "orgId": 1,
+        "alerts": [
+          {
+            "status": "firing",
+            "labels": {
+              "alertname": "Service 5xx rate high",
+              "grafana_folder": "API",
+              "service": "ingest-api",
+              "env": "prod"
+            },
+            "annotations": {
+              "summary": "High 5xx rate on ingest-api",
+              "description": "5xx rate 7.4% (threshold 5%)"
+            },
+            "startsAt": "2026-11-25T22:01:10Z",
+            "endsAt": "0001-01-01T00:00:00Z",
+            "generatorURL": "https://grafana.oncall-mock.example/alerting/grafana/svc5xx/view?orgId=1",
+            "fingerprint": "e418cc3adf610b34",
+            "silenceURL": "https://grafana.oncall-mock.example/alerting/silence/new?alertmanager=grafana&matcher=alertname%3DService+5xx+rate+high",
+            "dashboardURL": "https://grafana.oncall-mock.example/d/api-overview?orgId=1",
+            "panelURL": "https://grafana.oncall-mock.example/d/api-overview?orgId=1&viewPanel=2",
+            "values": {
+              "A": 7.4,
+              "C": 1
+            },
+            "valueString": "[ var='A' labels={service=ingest-api, env=prod} value=7.4 ], [ var='C' labels={service=ingest-api, env=prod} value=1 ]"
+          }
+        ],
+        "groupLabels": {
+          "alertname": "Service 5xx rate high",
+          "grafana_folder": "API"
+        },
+        "commonLabels": {
+          "alertname": "Service 5xx rate high",
+          "grafana_folder": "API",
+          "service": "ingest-api",
+          "env": "prod"
+        },
+        "commonAnnotations": {
+          "summary": "High 5xx rate on ingest-api",
+          "description": "5xx rate 7.4% (threshold 5%)"
+        },
+        "externalURL": "https://grafana.oncall-mock.example/",
+        "version": "1",
+        "groupKey": "{}:{alertname=\"Service 5xx rate high\", grafana_folder=\"API\"}",
+        "truncatedAlerts": 0,
+        "title": "[FIRING:1] Service 5xx rate high API",
+        "state": "alerting",
+        "message": "**Firing**\n\nValue: [ var='A' labels={service=ingest-api, env=prod} value=7.4 ], [ var='C' labels={service=ingest-api, env=prod} value=1 ]\nLabels:\n - alertname = Service 5xx rate high\n - grafana_folder = API\n - service = ingest-api\n - env = prod\nAnnotations:\n - summary = High 5xx rate on ingest-api\n - description = 5xx rate 7.4% (threshold 5%)"
+      }
+    },
+    {
+      "source": "grafana",
+      "received_at": "2026-11-25T22:04:10Z",
+      "payload": {
+        "receiver": "oncall-triage-webhook",
+        "status": "resolved",
+        "orgId": 1,
+        "alerts": [
+          {
+            "status": "resolved",
+            "labels": {
+              "alertname": "Service 5xx rate high",
+              "grafana_folder": "API",
+              "service": "ingest-api",
+              "env": "prod"
+            },
+            "annotations": {
+              "summary": "High 5xx rate on ingest-api",
+              "description": "5xx rate 0.05% (threshold 5%)"
+            },
+            "startsAt": "2026-11-25T22:01:10Z",
+            "endsAt": "2026-11-25T22:04:10Z",
+            "generatorURL": "https://grafana.oncall-mock.example/alerting/grafana/svc5xx/view?orgId=1",
+            "fingerprint": "63308cb3b1010da8",
+            "silenceURL": "https://grafana.oncall-mock.example/alerting/silence/new?alertmanager=grafana&matcher=alertname%3DService+5xx+rate+high",
+            "dashboardURL": "https://grafana.oncall-mock.example/d/api-overview?orgId=1",
+            "panelURL": "https://grafana.oncall-mock.example/d/api-overview?orgId=1&viewPanel=2",
+            "values": {
+              "A": 0.05,
+              "C": 0
+            },
+            "valueString": "[ var='A' labels={service=ingest-api, env=prod} value=0.05 ], [ var='C' labels={service=ingest-api, env=prod} value=0 ]"
+          }
+        ],
+        "groupLabels": {
+          "alertname": "Service 5xx rate high",
+          "grafana_folder": "API"
+        },
+        "commonLabels": {
+          "alertname": "Service 5xx rate high",
+          "grafana_folder": "API",
+          "service": "ingest-api",
+          "env": "prod"
+        },
+        "commonAnnotations": {
+          "summary": "High 5xx rate on ingest-api",
+          "description": "5xx rate 0.05% (threshold 5%)"
+        },
+        "externalURL": "https://grafana.oncall-mock.example/",
+        "version": "1",
+        "groupKey": "{}:{alertname=\"Service 5xx rate high\", grafana_folder=\"API\"}",
+        "truncatedAlerts": 0,
+        "title": "[RESOLVED:1] Service 5xx rate high API",
+        "state": "ok",
+        "message": "**Resolved**\n\nValue: [ var='A' labels={service=ingest-api, env=prod} value=0.05 ], [ var='C' labels={service=ingest-api, env=prod} value=0 ]\nLabels:\n - alertname = Service 5xx rate high\n - grafana_folder = API\n - service = ingest-api\n - env = prod\nAnnotations:\n - summary = High 5xx rate on ingest-api\n - description = 5xx rate 0.05% (threshold 5%)"
+      }
+    }
+  ]
+}

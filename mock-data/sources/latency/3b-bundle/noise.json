@@ -1,0 +1,69 @@
+[
+  {
+    "id": "alr_0305",
+    "source": "grafana",
+    "service": "api-gateway",
+    "received_at": "2026-11-23T01:02:40Z",
+    "symptom": "זמן תגובה גבוה",
+    "metric": "latency_p95_ms",
+    "value": 870,
+    "threshold": 500,
+    "customer": null,
+    "incident_id": null,
+    "region": "us-east-1",
+    "hosts": [
+      "gw-use1-a",
+      "gw-use1-b"
+    ],
+    "raw": {
+      "labels": {
+        "alertname": "GatewayP95High",
+        "severity": "warning"
+      },
+      "for": "1m"
+    }
+  },
+  {
+    "id": "alr_0306",
+    "source": "prometheus",
+    "service": "scan-worker",
+    "received_at": "2026-11-23T00:52:15Z",
+    "symptom": "CPU גבוה",
+    "metric": "cpu_percent",
+    "value": 93,
+    "threshold": 90,
+    "customer": null,
+    "incident_id": null,
+    "region": "eu-west-1",
+    "hosts": [
+      "scan-worker-3"
+    ],
+    "raw": {
+      "labels": {
+        "alertname": "HostCPUHigh",
+        "instance": "scan-worker-3:9100"
+      },
+      "for": "5m"
+    }
+  },
+  {
+    "id": "alr_0307",
+    "source": "cert-monitor",
+    "service": "partner-api",
+    "received_at": "2026-11-23T01:30:00Z",
+    "symptom": "תעודה עומדת לפוג",
+    "metric": "cert_days_left",
+    "value": 13,
+    "threshold": 14,
+    "customer": null,
+    "incident_id": null,
+    "region": "global",
+    "hosts": [
+      "partner-api.secops-demo.test"
+    ],
+    "raw": {
+      "issuer": "R11",
+      "not_after": "2026-12-06T09:14:00Z"
+    }
+  }
+]

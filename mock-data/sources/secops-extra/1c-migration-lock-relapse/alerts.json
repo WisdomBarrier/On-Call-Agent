@@ -1,0 +1,93 @@
+[
+  {
+    "id": "alr_0611",
+    "source": "prometheus",
+    "service": "postgres-main",
+    "received_at": "2026-11-27T01:41:30Z",
+    "symptom": "DB connections exhausted",
+    "metric": "active_connections",
+    "value": 96,
+    "threshold": 85,
+    "customer": null,
+    "incident_id": null,
+    "region": "us-east-1",
+    "hosts": [
+      "postgres-main-0"
+    ],
+    "raw": {
+      "labels": {
+        "alertname": "PostgresConnectionsExhausted",
+        "severity": "critical"
+      },
+      "for": "2m"
+    }
+  },
+  {
+    "id": "alr_0612",
+    "source": "prometheus",
+    "service": "postgres-main",
+    "received_at": "2026-11-27T01:42:00Z",
+    "symptom": "Many sessions waiting on locks",
+    "metric": "lock_wait_sessions",
+    "value": 70,
+    "threshold": 10,
+    "customer": null,
+    "incident_id": null,
+    "region": "us-east-1",
+    "hosts": [
+      "postgres-main-0"
+    ],
+    "raw": {
+      "labels": {
+        "alertname": "PostgresHighLockWait",
+        "severity": "critical"
+      },
+      "for": "2m"
+    }
+  },
+  {
+    "id": "alr_0613",
+    "source": "datadog",
+    "service": "assets-api",
+    "received_at": "2026-11-27T01:43:10Z",
+    "symptom": "5xx rate high",
+    "metric": "error_rate_percent",
+    "value": 68.4,
+    "threshold": 5.0,
+    "customer": null,
+    "incident_id": null,
+    "region": "us-east-1",
+    "hosts": [],
+    "raw": {
+      "monitor_id": 88410511,
+      "tags": [
+        "env:prod",
+        "service:assets-api"
+      ],
+      "for": "3m"
+    }
+  },
+  {
+    "id": "alr_0614",
+    "source": "grafana",
+    "service": "api-gateway",
+    "received_at": "2026-11-27T01:43:40Z",
+    "symptom": "p95 latency high",
+    "metric": "latency_p95_ms",
+    "value": 5600,
+    "threshold": 500,
+    "customer": null,
+    "incident_id": null,
+    "region": "us-east-1",
+    "hosts": [
+      "gw-use1-a"
+    ],
+    "raw": {
+      "labels": {
+        "alertname": "GatewayP95High",
+        "severity": "critical"
+      },
+      "for": "3m"
+    }
+  }
+]

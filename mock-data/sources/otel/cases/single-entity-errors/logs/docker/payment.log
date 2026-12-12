@@ -1,0 +1,2436 @@
+2026-12-06T22:07:40.001046023Z {
+2026-12-06T22:07:40.001111248Z   resource: {
+2026-12-06T22:07:40.001130352Z     attributes: {
+2026-12-06T22:07:40.001142655Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:07:40.001154002Z       'process.pid': 1,
+2026-12-06T22:07:40.001164680Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:07:40.001176393Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:07:40.001187114Z       'process.command_args': [
+2026-12-06T22:07:40.001197002Z         '/nodejs/bin/node',
+2026-12-06T22:07:40.001206924Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:07:40.001217154Z       ],
+2026-12-06T22:07:40.001227116Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:07:40.001237233Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:07:40.001247506Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:07:40.001298371Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:07:40.001309348Z       'process.owner': 'nonroot',
+2026-12-06T22:07:40.001316574Z       'os.type': 'linux',
+2026-12-06T22:07:40.001323492Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:07:40.001330491Z       'host.name': '2facaf071c47',
+2026-12-06T22:07:40.001337543Z       'host.arch': 'amd64',
+2026-12-06T22:07:40.001344555Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:07:40.001351864Z       'service.version': '3.1.0',
+2026-12-06T22:07:40.001359085Z       'service.criticality': 'critical',
+2026-12-06T22:07:40.001366172Z       'service.name': 'payment'
+2026-12-06T22:07:40.001373213Z     }
+2026-12-06T22:07:40.001380409Z   },
+2026-12-06T22:07:40.001387711Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:07:40.001395255Z   timestamp: 1796594859979000,
+2026-12-06T22:07:40.001402384Z   traceId: '826f68095eb8fc278d8489862eaf2cc0',
+2026-12-06T22:07:40.001409296Z   spanId: '76993c5b8e88d236',
+2026-12-06T22:07:40.001416068Z   traceFlags: '01',
+2026-12-06T22:07:40.001423507Z   severityText: 'info',
+2026-12-06T22:07:40.001430754Z   severityNumber: 9,
+2026-12-06T22:07:40.001446824Z   eventName: undefined,
+2026-12-06T22:07:40.001454594Z   body: 'Charge request received.',
+2026-12-06T22:07:40.001461933Z   attributes: {}
+2026-12-06T22:07:40.001469225Z }
+2026-12-06T22:07:40.001476092Z {
+2026-12-06T22:07:40.001482540Z   resource: {
+2026-12-06T22:07:40.001489850Z     attributes: {
+2026-12-06T22:07:40.001496914Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:07:40.001503975Z       'process.pid': 1,
+2026-12-06T22:07:40.001510815Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:07:40.001518190Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:07:40.001525642Z       'process.command_args': [
+2026-12-06T22:07:40.001533396Z         '/nodejs/bin/node',
+2026-12-06T22:07:40.001540510Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:07:40.001548815Z       ],
+2026-12-06T22:07:40.001556413Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:07:40.001563915Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:07:40.001571284Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:07:40.001578562Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:07:40.001601696Z       'process.owner': 'nonroot',
+2026-12-06T22:07:40.001610866Z       'os.type': 'linux',
+2026-12-06T22:07:40.001617785Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:07:40.001625126Z       'host.name': '2facaf071c47',
+2026-12-06T22:07:40.001632611Z       'host.arch': 'amd64',
+2026-12-06T22:07:40.001643700Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:07:40.001652164Z       'service.version': '3.1.0',
+2026-12-06T22:07:40.001659795Z       'service.criticality': 'critical',
+2026-12-06T22:07:40.001667442Z       'service.name': 'payment'
+2026-12-06T22:07:40.001674829Z     }
+2026-12-06T22:07:40.001682715Z   },
+2026-12-06T22:07:40.001689542Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:07:40.001698012Z   timestamp: 1796594859983000,
+2026-12-06T22:07:40.001705634Z   traceId: '826f68095eb8fc278d8489862eaf2cc0',
+2026-12-06T22:07:40.001713236Z   spanId: '76993c5b8e88d236',
+2026-12-06T22:07:40.001720408Z   traceFlags: '01',
+2026-12-06T22:07:40.001727746Z   severityText: 'info',
+2026-12-06T22:07:40.001735315Z   severityNumber: 9,
+2026-12-06T22:07:40.001742451Z   eventName: undefined,
+2026-12-06T22:07:40.001749776Z   body: 'Transaction complete.',
+2026-12-06T22:07:40.001756819Z   attributes: {
+2026-12-06T22:07:40.001763596Z     transactionId: '52b757c0-a540-47f3-9b07-e07eef6624f8',
+2026-12-06T22:07:40.001771944Z     cardType: 'visa',
+2026-12-06T22:07:40.001778958Z     lastFourDigits: '1951',
+2026-12-06T22:07:40.001785891Z     amount: {
+2026-12-06T22:07:40.001793349Z       units: { low: 1412, high: 0, unsigned: false },
+2026-12-06T22:07:40.001800441Z       nanos: 579999992,
+2026-12-06T22:07:40.001807131Z       currencyCode: 'USD'
+2026-12-06T22:07:40.001814485Z     },
+2026-12-06T22:07:40.001821905Z     loyalty_level: 'silver'
+2026-12-06T22:07:40.001829432Z   }
+2026-12-06T22:07:40.001836922Z }
+2026-12-06T22:07:42.123218798Z {
+2026-12-06T22:07:42.123253928Z   resource: {
+2026-12-06T22:07:42.123257502Z     attributes: {
+2026-12-06T22:07:42.123260165Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:07:42.123262711Z       'process.pid': 1,
+2026-12-06T22:07:42.123265080Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:07:42.123267605Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:07:42.123269868Z       'process.command_args': [
+2026-12-06T22:07:42.123271967Z         '/nodejs/bin/node',
+2026-12-06T22:07:42.123294737Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:07:42.123297305Z       ],
+2026-12-06T22:07:42.123299369Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:07:42.123301493Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:07:42.123303542Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:07:42.123305732Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:07:42.123307902Z       'process.owner': 'nonroot',
+2026-12-06T22:07:42.123309965Z       'os.type': 'linux',
+2026-12-06T22:07:42.123311945Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:07:42.123314046Z       'host.name': '2facaf071c47',
+2026-12-06T22:07:42.123316161Z       'host.arch': 'amd64',
+2026-12-06T22:07:42.123318185Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:07:42.123320209Z       'service.version': '3.1.0',
+2026-12-06T22:07:42.123322208Z       'service.criticality': 'critical',
+2026-12-06T22:07:42.123325053Z       'service.name': 'payment'
+2026-12-06T22:07:42.123327211Z     }
+2026-12-06T22:07:42.123329356Z   },
+2026-12-06T22:07:42.123331467Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:07:42.123333806Z   timestamp: 1796594862119000,
+2026-12-06T22:07:42.123335858Z   traceId: '8d26636cbbdb8407d9460c9eeb5b17c6',
+2026-12-06T22:07:42.123337979Z   spanId: '71d5f11259091d19',
+2026-12-06T22:07:42.123340023Z   traceFlags: '01',
+2026-12-06T22:07:42.123341984Z   severityText: 'info',
+2026-12-06T22:07:42.123343930Z   severityNumber: 9,
+2026-12-06T22:07:42.123345932Z   eventName: undefined,
+2026-12-06T22:07:42.123347968Z   body: 'Charge request received.',
+2026-12-06T22:07:42.123350017Z   attributes: {}
+2026-12-06T22:07:42.123352068Z }
+2026-12-06T22:07:42.123353933Z {
+2026-12-06T22:07:42.123355806Z   resource: {
+2026-12-06T22:07:42.123357750Z     attributes: {
+2026-12-06T22:07:42.123359836Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:07:42.123362023Z       'process.pid': 1,
+2026-12-06T22:07:42.123363997Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:07:42.123366209Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:07:42.123368258Z       'process.command_args': [
+2026-12-06T22:07:42.123370327Z         '/nodejs/bin/node',
+2026-12-06T22:07:42.123372331Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:07:42.123374520Z       ],
+2026-12-06T22:07:42.123379175Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:07:42.123381405Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:07:42.123383540Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:07:42.123385661Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:07:42.123387869Z       'process.owner': 'nonroot',
+2026-12-06T22:07:42.123390221Z       'os.type': 'linux',
+2026-12-06T22:07:42.123392189Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:07:42.123394251Z       'host.name': '2facaf071c47',
+2026-12-06T22:07:42.123396289Z       'host.arch': 'amd64',
+2026-12-06T22:07:42.123399990Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:07:42.123402204Z       'service.version': '3.1.0',
+2026-12-06T22:07:42.123404199Z       'service.criticality': 'critical',
+2026-12-06T22:07:42.123406263Z       'service.name': 'payment'
+2026-12-06T22:07:42.123408279Z     }
+2026-12-06T22:07:42.123410200Z   },
+2026-12-06T22:07:42.123412315Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:07:42.123414564Z   timestamp: 1796594862120000,
+2026-12-06T22:07:42.123416617Z   traceId: '8d26636cbbdb8407d9460c9eeb5b17c6',
+2026-12-06T22:07:42.123418669Z   spanId: '71d5f11259091d19',
+2026-12-06T22:07:42.123420656Z   traceFlags: '01',
+2026-12-06T22:07:42.123422640Z   severityText: 'info',
+2026-12-06T22:07:42.123424675Z   severityNumber: 9,
+2026-12-06T22:07:42.123426625Z   eventName: undefined,
+2026-12-06T22:07:42.123428618Z   body: 'Transaction complete.',
+2026-12-06T22:07:42.123430636Z   attributes: {
+2026-12-06T22:07:42.123432680Z     transactionId: '3800cd82-d9e0-4b80-8609-e56627600ab6',
+2026-12-06T22:07:42.123434783Z     cardType: 'visa',
+2026-12-06T22:07:42.123436731Z     lastFourDigits: '3657',
+2026-12-06T22:07:42.123438809Z     amount: {
+2026-12-06T22:07:42.123440739Z       units: { low: 3574, high: 0, unsigned: false },
+2026-12-06T22:07:42.123442860Z       nanos: 959999984,
+2026-12-06T22:07:42.123444840Z       currencyCode: 'USD'
+2026-12-06T22:07:42.123446819Z     },
+2026-12-06T22:07:42.123448740Z     loyalty_level: 'platinum'
+2026-12-06T22:07:42.123450833Z   }
+2026-12-06T22:07:42.123452790Z }
+2026-12-06T22:08:08.630619458Z {
+2026-12-06T22:08:08.630653677Z   resource: {
+2026-12-06T22:08:08.630656757Z     attributes: {
+2026-12-06T22:08:08.630658495Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:08:08.630660424Z       'process.pid': 1,
+2026-12-06T22:08:08.630675589Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:08:08.630677292Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:08:08.630679079Z       'process.command_args': [
+2026-12-06T22:08:08.630680642Z         '/nodejs/bin/node',
+2026-12-06T22:08:08.630682382Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:08:08.630683912Z       ],
+2026-12-06T22:08:08.630685388Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:08:08.630686857Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:08:08.630688445Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:08:08.630690248Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:08:08.630692003Z       'process.owner': 'nonroot',
+2026-12-06T22:08:08.630693688Z       'os.type': 'linux',
+2026-12-06T22:08:08.630695189Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:08:08.630696815Z       'host.name': '2facaf071c47',
+2026-12-06T22:08:08.630698173Z       'host.arch': 'amd64',
+2026-12-06T22:08:08.630699830Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:08:08.630701562Z       'service.version': '3.1.0',
+2026-12-06T22:08:08.630703287Z       'service.criticality': 'critical',
+2026-12-06T22:08:08.630704623Z       'service.name': 'payment'
+2026-12-06T22:08:08.630705996Z     }
+2026-12-06T22:08:08.630707318Z   },
+2026-12-06T22:08:08.630708788Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:08:08.630710450Z   timestamp: 1796594888627000,
+2026-12-06T22:08:08.630711972Z   traceId: 'b2c8ca8b5145f18ee2d963c085fe116e',
+2026-12-06T22:08:08.630713854Z   spanId: '425754deb9ab6993',
+2026-12-06T22:08:08.630715298Z   traceFlags: '01',
+2026-12-06T22:08:08.630716936Z   severityText: 'info',
+2026-12-06T22:08:08.630718580Z   severityNumber: 9,
+2026-12-06T22:08:08.630720125Z   eventName: undefined,
+2026-12-06T22:08:08.630721850Z   body: 'Charge request received.',
+2026-12-06T22:08:08.630723787Z   attributes: {}
+2026-12-06T22:08:08.630725560Z }
+2026-12-06T22:08:08.630843118Z {
+2026-12-06T22:08:08.630850309Z   resource: {
+2026-12-06T22:08:08.630851816Z     attributes: {
+2026-12-06T22:08:08.630853082Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:08:08.630854375Z       'process.pid': 1,
+2026-12-06T22:08:08.630855509Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:08:08.630856728Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:08:08.630864274Z       'process.command_args': [
+2026-12-06T22:08:08.630865540Z         '/nodejs/bin/node',
+2026-12-06T22:08:08.630866743Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:08:08.630868000Z       ],
+2026-12-06T22:08:08.630869130Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:08:08.630870218Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:08:08.630871364Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:08:08.630872540Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:08:08.630873746Z       'process.owner': 'nonroot',
+2026-12-06T22:08:08.630874851Z       'os.type': 'linux',
+2026-12-06T22:08:08.630875915Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:08:08.630877055Z       'host.name': '2facaf071c47',
+2026-12-06T22:08:08.630878131Z       'host.arch': 'amd64',
+2026-12-06T22:08:08.630879186Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:08:08.630880276Z       'service.version': '3.1.0',
+2026-12-06T22:08:08.630881373Z       'service.criticality': 'critical',
+2026-12-06T22:08:08.630882461Z       'service.name': 'payment'
+2026-12-06T22:08:08.630883560Z     }
+2026-12-06T22:08:08.630884695Z   },
+2026-12-06T22:08:08.630885806Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:08:08.630887020Z   timestamp: 1796594888628000,
+2026-12-06T22:08:08.630888097Z   traceId: 'b2c8ca8b5145f18ee2d963c085fe116e',
+2026-12-06T22:08:08.630889251Z   spanId: '425754deb9ab6993',
+2026-12-06T22:08:08.630890321Z   traceFlags: '01',
+2026-12-06T22:08:08.630891335Z   severityText: 'info',
+2026-12-06T22:08:08.630892365Z   severityNumber: 9,
+2026-12-06T22:08:08.630893380Z   eventName: undefined,
+2026-12-06T22:08:08.630894516Z   body: 'Transaction complete.',
+2026-12-06T22:08:08.630895644Z   attributes: {
+2026-12-06T22:08:08.630896737Z     transactionId: '54b642e1-1122-4038-9d16-d158756ffb72',
+2026-12-06T22:08:08.630897882Z     cardType: 'visa',
+2026-12-06T22:08:08.630898898Z     lastFourDigits: '5647',
+2026-12-06T22:08:08.630900077Z     amount: {
+2026-12-06T22:08:08.630901138Z       units: { low: 15099, high: 0, unsigned: false },
+2026-12-06T22:08:08.630902628Z       nanos: 859999989,
+2026-12-06T22:08:08.630903685Z       currencyCode: 'USD'
+2026-12-06T22:08:08.630904723Z     },
+2026-12-06T22:08:08.630905776Z     loyalty_level: 'silver'
+2026-12-06T22:08:08.630906867Z   }
+2026-12-06T22:08:08.630909496Z }
+2026-12-06T22:08:36.623435820Z {
+2026-12-06T22:08:36.623461630Z   resource: {
+2026-12-06T22:08:36.623463941Z     attributes: {
+2026-12-06T22:08:36.623465872Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:08:36.623484947Z       'process.pid': 1,
+2026-12-06T22:08:36.623486606Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:08:36.623488194Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:08:36.623489709Z       'process.command_args': [
+2026-12-06T22:08:36.623491107Z         '/nodejs/bin/node',
+2026-12-06T22:08:36.623492515Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:08:36.623494050Z       ],
+2026-12-06T22:08:36.623495576Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:08:36.623497095Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:08:36.623498536Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:08:36.623499998Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:08:36.623501513Z       'process.owner': 'nonroot',
+2026-12-06T22:08:36.623502990Z       'os.type': 'linux',
+2026-12-06T22:08:36.623504388Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:08:36.623505842Z       'host.name': '2facaf071c47',
+2026-12-06T22:08:36.623507273Z       'host.arch': 'amd64',
+2026-12-06T22:08:36.623508688Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:08:36.623510253Z       'service.version': '3.1.0',
+2026-12-06T22:08:36.623511666Z       'service.criticality': 'critical',
+2026-12-06T22:08:36.623513071Z       'service.name': 'payment'
+2026-12-06T22:08:36.623514513Z     }
+2026-12-06T22:08:36.623515985Z   },
+2026-12-06T22:08:36.623517397Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:08:36.623518955Z   timestamp: 1796594916621000,
+2026-12-06T22:08:36.623520405Z   traceId: '95329a28515be85e3b49b5777b83e1fe',
+2026-12-06T22:08:36.623521883Z   spanId: '3ebfae8f8d376e96',
+2026-12-06T22:08:36.623523283Z   traceFlags: '01',
+2026-12-06T22:08:36.623524640Z   severityText: 'info',
+2026-12-06T22:08:36.623526039Z   severityNumber: 9,
+2026-12-06T22:08:36.623527431Z   eventName: undefined,
+2026-12-06T22:08:36.623528853Z   body: 'Charge request received.',
+2026-12-06T22:08:36.623530340Z   attributes: {}
+2026-12-06T22:08:36.623531824Z }
+2026-12-06T22:08:36.623706259Z {
+2026-12-06T22:08:36.623720936Z   resource: {
+2026-12-06T22:08:36.623723491Z     attributes: {
+2026-12-06T22:08:36.623737017Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:08:36.623738320Z       'process.pid': 1,
+2026-12-06T22:08:36.623739514Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:08:36.623740574Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:08:36.623741621Z       'process.command_args': [
+2026-12-06T22:08:36.623742662Z         '/nodejs/bin/node',
+2026-12-06T22:08:36.623743679Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:08:36.623744726Z       ],
+2026-12-06T22:08:36.623745731Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:08:36.623746839Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:08:36.623747829Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:08:36.623748872Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:08:36.623749972Z       'process.owner': 'nonroot',
+2026-12-06T22:08:36.623750994Z       'os.type': 'linux',
+2026-12-06T22:08:36.623751975Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:08:36.623753008Z       'host.name': '2facaf071c47',
+2026-12-06T22:08:36.623754030Z       'host.arch': 'amd64',
+2026-12-06T22:08:36.623755007Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:08:36.623756041Z       'service.version': '3.1.0',
+2026-12-06T22:08:36.623757022Z       'service.criticality': 'critical',
+2026-12-06T22:08:36.623758035Z       'service.name': 'payment'
+2026-12-06T22:08:36.623759094Z     }
+2026-12-06T22:08:36.623760107Z   },
+2026-12-06T22:08:36.623761104Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:08:36.623762248Z   timestamp: 1796594916622000,
+2026-12-06T22:08:36.623763263Z   traceId: '95329a28515be85e3b49b5777b83e1fe',
+2026-12-06T22:08:36.623764322Z   spanId: '3ebfae8f8d376e96',
+2026-12-06T22:08:36.623765309Z   traceFlags: '01',
+2026-12-06T22:08:36.623766263Z   severityText: 'info',
+2026-12-06T22:08:36.623767251Z   severityNumber: 9,
+2026-12-06T22:08:36.623768230Z   eventName: undefined,
+2026-12-06T22:08:36.623769275Z   body: 'Transaction complete.',
+2026-12-06T22:08:36.623770309Z   attributes: {
+2026-12-06T22:08:36.623771305Z     transactionId: '07f5155a-22ba-41a3-9ec8-f77bc3999422',
+2026-12-06T22:08:36.623772365Z     cardType: 'visa',
+2026-12-06T22:08:36.623773315Z     lastFourDigits: '8031',
+2026-12-06T22:08:36.623774300Z     amount: {
+2026-12-06T22:08:36.623775337Z       units: { low: 1921, high: 0, unsigned: false },
+2026-12-06T22:08:36.623778095Z       nanos: 289454222,
+2026-12-06T22:08:36.623779142Z       currencyCode: 'CAD'
+2026-12-06T22:08:36.623780219Z     },
+2026-12-06T22:08:36.623781259Z     loyalty_level: 'silver'
+2026-12-06T22:08:36.623782291Z   }
+2026-12-06T22:08:36.623783278Z }
+2026-12-06T22:09:10.818439916Z {
+2026-12-06T22:09:10.818463933Z   resource: {
+2026-12-06T22:09:10.818465992Z     attributes: {
+2026-12-06T22:09:10.818467344Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:09:10.818468689Z       'process.pid': 1,
+2026-12-06T22:09:10.818469966Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:09:10.818471109Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:09:10.818472202Z       'process.command_args': [
+2026-12-06T22:09:10.818473316Z         '/nodejs/bin/node',
+2026-12-06T22:09:10.818474403Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:09:10.818475533Z       ],
+2026-12-06T22:09:10.818476662Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:09:10.818477725Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:09:10.818478770Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:09:10.818479952Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:09:10.818481135Z       'process.owner': 'nonroot',
+2026-12-06T22:09:10.818482238Z       'os.type': 'linux',
+2026-12-06T22:09:10.818483308Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:09:10.818484377Z       'host.name': '2facaf071c47',
+2026-12-06T22:09:10.818485411Z       'host.arch': 'amd64',
+2026-12-06T22:09:10.818486450Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:09:10.818487555Z       'service.version': '3.1.0',
+2026-12-06T22:09:10.818488582Z       'service.criticality': 'critical',
+2026-12-06T22:09:10.818489653Z       'service.name': 'payment'
+2026-12-06T22:09:10.818490724Z     }
+2026-12-06T22:09:10.818491801Z   },
+2026-12-06T22:09:10.818492904Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:09:10.818494144Z   timestamp: 1796594950816000,
+2026-12-06T22:09:10.818495216Z   traceId: '9ff6c4ab3049cfb5926ce0629a7e4c33',
+2026-12-06T22:09:10.818496299Z   spanId: '5db6fcef2dd4e1f6',
+2026-12-06T22:09:10.818497648Z   traceFlags: '01',
+2026-12-06T22:09:10.818498722Z   severityText: 'info',
+2026-12-06T22:09:10.818499778Z   severityNumber: 9,
+2026-12-06T22:09:10.818500836Z   eventName: undefined,
+2026-12-06T22:09:10.818513562Z   body: 'Charge request received.',
+2026-12-06T22:09:10.818515274Z   attributes: {}
+2026-12-06T22:09:10.818516411Z }
+2026-12-06T22:09:10.834497087Z {
+2026-12-06T22:09:10.834502877Z   resource: {
+2026-12-06T22:09:10.834504290Z     attributes: {
+2026-12-06T22:09:10.834505580Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:09:10.834506897Z       'process.pid': 1,
+2026-12-06T22:09:10.834508080Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:09:10.834509204Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:09:10.834510334Z       'process.command_args': [
+2026-12-06T22:09:10.834511469Z         '/nodejs/bin/node',
+2026-12-06T22:09:10.834512518Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:09:10.834513695Z       ],
+2026-12-06T22:09:10.834514802Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:09:10.834515916Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:09:10.834516984Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:09:10.834518078Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:09:10.834519254Z       'process.owner': 'nonroot',
+2026-12-06T22:09:10.834520398Z       'os.type': 'linux',
+2026-12-06T22:09:10.834521498Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:09:10.834522616Z       'host.name': '2facaf071c47',
+2026-12-06T22:09:10.834523685Z       'host.arch': 'amd64',
+2026-12-06T22:09:10.834524725Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:09:10.834525832Z       'service.version': '3.1.0',
+2026-12-06T22:09:10.834526939Z       'service.criticality': 'critical',
+2026-12-06T22:09:10.834528013Z       'service.name': 'payment'
+2026-12-06T22:09:10.834529116Z     }
+2026-12-06T22:09:10.834530189Z   },
+2026-12-06T22:09:10.834531205Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:09:10.834532510Z   timestamp: 1796594950832000,
+2026-12-06T22:09:10.834533608Z   traceId: '9ff6c4ab3049cfb5926ce0629a7e4c33',
+2026-12-06T22:09:10.834534731Z   spanId: '5db6fcef2dd4e1f6',
+2026-12-06T22:09:10.834535797Z   traceFlags: '01',
+2026-12-06T22:09:10.834536832Z   severityText: 'info',
+2026-12-06T22:09:10.834537887Z   severityNumber: 9,
+2026-12-06T22:09:10.834538911Z   eventName: undefined,
+2026-12-06T22:09:10.834539959Z   body: 'Transaction complete.',
+2026-12-06T22:09:10.834541066Z   attributes: {
+2026-12-06T22:09:10.834552483Z     transactionId: 'e03a96ae-d4d0-41c3-b9ca-1d40c3e4c475',
+2026-12-06T22:09:10.834553744Z     cardType: 'visa',
+2026-12-06T22:09:10.834554807Z     lastFourDigits: '1278',
+2026-12-06T22:09:10.834555889Z     amount: {
+2026-12-06T22:09:10.834556942Z       units: { low: 332, high: 0, unsigned: false },
+2026-12-06T22:09:10.834558045Z       nanos: 849999996,
+2026-12-06T22:09:10.834559063Z       currencyCode: 'USD'
+2026-12-06T22:09:10.834560111Z     },
+2026-12-06T22:09:10.834561141Z     loyalty_level: 'bronze'
+2026-12-06T22:09:10.834562247Z   }
+2026-12-06T22:09:10.834563319Z }
+2026-12-06T22:09:31.322498772Z {
+2026-12-06T22:09:31.322556284Z   resource: {
+2026-12-06T22:09:31.322562419Z     attributes: {
+2026-12-06T22:09:31.322566846Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:09:31.322571256Z       'process.pid': 1,
+2026-12-06T22:09:31.322575225Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:09:31.322579120Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:09:31.322583077Z       'process.command_args': [
+2026-12-06T22:09:31.322587749Z         '/nodejs/bin/node',
+2026-12-06T22:09:31.322591810Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:09:31.322596050Z       ],
+2026-12-06T22:09:31.322599812Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:09:31.322603738Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:09:31.322607331Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:09:31.322611413Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:09:31.322615333Z       'process.owner': 'nonroot',
+2026-12-06T22:09:31.322619148Z       'os.type': 'linux',
+2026-12-06T22:09:31.322622869Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:09:31.322626744Z       'host.name': '2facaf071c47',
+2026-12-06T22:09:31.322630954Z       'host.arch': 'amd64',
+2026-12-06T22:09:31.322634978Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:09:31.322638710Z       'service.version': '3.1.0',
+2026-12-06T22:09:31.322642317Z       'service.criticality': 'critical',
+2026-12-06T22:09:31.322646130Z       'service.name': 'payment'
+2026-12-06T22:09:31.322649802Z     }
+2026-12-06T22:09:31.322653716Z   },
+2026-12-06T22:09:31.322657415Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:09:31.322661445Z   timestamp: 1796594971317000,
+2026-12-06T22:09:31.322665118Z   traceId: '15a202e8ee4da4c524d13d970bb78f9b',
+2026-12-06T22:09:31.322694019Z   spanId: '1bbf3fab985c54dd',
+2026-12-06T22:09:31.322697032Z   traceFlags: '01',
+2026-12-06T22:09:31.322699810Z   severityText: 'info',
+2026-12-06T22:09:31.322702532Z   severityNumber: 9,
+2026-12-06T22:09:31.322705198Z   eventName: undefined,
+2026-12-06T22:09:31.322707946Z   body: 'Charge request received.',
+2026-12-06T22:09:31.322710987Z   attributes: {}
+2026-12-06T22:09:31.322713766Z }
+2026-12-06T22:09:31.324247294Z {
+2026-12-06T22:09:31.324304866Z   resource: {
+2026-12-06T22:09:31.324312374Z     attributes: {
+2026-12-06T22:09:31.324317913Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:09:31.324322731Z       'process.pid': 1,
+2026-12-06T22:09:31.324327301Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:09:31.324331891Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:09:31.324336392Z       'process.command_args': [
+2026-12-06T22:09:31.324341300Z         '/nodejs/bin/node',
+2026-12-06T22:09:31.324345597Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:09:31.324349628Z       ],
+2026-12-06T22:09:31.324353601Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:09:31.324357350Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:09:31.324361380Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:09:31.324365536Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:09:31.324404882Z       'process.owner': 'nonroot',
+2026-12-06T22:09:31.324409132Z       'os.type': 'linux',
+2026-12-06T22:09:31.324413446Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:09:31.324417571Z       'host.name': '2facaf071c47',
+2026-12-06T22:09:31.324421928Z       'host.arch': 'amd64',
+2026-12-06T22:09:31.324426249Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:09:31.324430347Z       'service.version': '3.1.0',
+2026-12-06T22:09:31.324434610Z       'service.criticality': 'critical',
+2026-12-06T22:09:31.324438883Z       'service.name': 'payment'
+2026-12-06T22:09:31.324443731Z     }
+2026-12-06T22:09:31.324447646Z   },
+2026-12-06T22:09:31.324451173Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:09:31.324455416Z   timestamp: 1796594971318000,
+2026-12-06T22:09:31.324460218Z   traceId: '15a202e8ee4da4c524d13d970bb78f9b',
+2026-12-06T22:09:31.324464295Z   spanId: '1bbf3fab985c54dd',
+2026-12-06T22:09:31.324469190Z   traceFlags: '01',
+2026-12-06T22:09:31.324505285Z   severityText: 'info',
+2026-12-06T22:09:31.324509926Z   severityNumber: 9,
+2026-12-06T22:09:31.324514813Z   eventName: undefined,
+2026-12-06T22:09:31.324519957Z   body: 'Transaction complete.',
+2026-12-06T22:09:31.324524156Z   attributes: {
+2026-12-06T22:09:31.324528193Z     transactionId: '1eafeb8c-6520-4a88-8361-b4a1c6fb2ee1',
+2026-12-06T22:09:31.324532731Z     cardType: 'visa',
+2026-12-06T22:09:31.324536505Z     lastFourDigits: '8031',
+2026-12-06T22:09:31.324540512Z     amount: {
+2026-12-06T22:09:31.324544213Z       units: { low: 6148, high: 0, unsigned: false },
+2026-12-06T22:09:31.324548402Z       nanos: 511646170,
+2026-12-06T22:09:31.324552134Z       currencyCode: 'CAD'
+2026-12-06T22:09:31.324555845Z     },
+2026-12-06T22:09:31.324559659Z     loyalty_level: 'silver'
+2026-12-06T22:09:31.324563751Z   }
+2026-12-06T22:09:31.324567498Z }
+2026-12-06T22:09:38.148236112Z {
+2026-12-06T22:09:38.148295769Z   resource: {
+2026-12-06T22:09:38.148303425Z     attributes: {
+2026-12-06T22:09:38.148308841Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:09:38.148314828Z       'process.pid': 1,
+2026-12-06T22:09:38.148319968Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:09:38.148324795Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:09:38.148329269Z       'process.command_args': [
+2026-12-06T22:09:38.148333374Z         '/nodejs/bin/node',
+2026-12-06T22:09:38.148337441Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:09:38.148343207Z       ],
+2026-12-06T22:09:38.148347332Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:09:38.148352039Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:09:38.148356675Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:09:38.148360676Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:09:38.148365277Z       'process.owner': 'nonroot',
+2026-12-06T22:09:38.148369476Z       'os.type': 'linux',
+2026-12-06T22:09:38.148373658Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:09:38.148378500Z       'host.name': '2facaf071c47',
+2026-12-06T22:09:38.148382628Z       'host.arch': 'amd64',
+2026-12-06T22:09:38.148387077Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:09:38.148391351Z       'service.version': '3.1.0',
+2026-12-06T22:09:38.148396027Z       'service.criticality': 'critical',
+2026-12-06T22:09:38.148400594Z       'service.name': 'payment'
+2026-12-06T22:09:38.148434009Z     }
+2026-12-06T22:09:38.148438742Z   },
+2026-12-06T22:09:38.148443254Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:09:38.148448508Z   timestamp: 1796594978136000,
+2026-12-06T22:09:38.148453564Z   traceId: '2bac2687437d5e2ecce044b815478047',
+2026-12-06T22:09:38.148458304Z   spanId: '60ba93aa0b92b3cf',
+2026-12-06T22:09:38.148463284Z   traceFlags: '01',
+2026-12-06T22:09:38.148467549Z   severityText: 'info',
+2026-12-06T22:09:38.148473054Z   severityNumber: 9,
+2026-12-06T22:09:38.148477869Z   eventName: undefined,
+2026-12-06T22:09:38.148482934Z   body: 'Charge request received.',
+2026-12-06T22:09:38.148488108Z   attributes: {}
+2026-12-06T22:09:38.148492662Z }
+2026-12-06T22:09:38.158505455Z {
+2026-12-06T22:09:38.158773153Z   resource: {
+2026-12-06T22:09:38.158795184Z     attributes: {
+2026-12-06T22:09:38.158806966Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:09:38.158817211Z       'process.pid': 1,
+2026-12-06T22:09:38.158826359Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:09:38.158834843Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:09:38.158842865Z       'process.command_args': [
+2026-12-06T22:09:38.158851329Z         '/nodejs/bin/node',
+2026-12-06T22:09:38.158860511Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:09:38.158869809Z       ],
+2026-12-06T22:09:38.158878181Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:09:38.158887210Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:09:38.158896110Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:09:38.158905168Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:09:38.158914019Z       'process.owner': 'nonroot',
+2026-12-06T22:09:38.158923040Z       'os.type': 'linux',
+2026-12-06T22:09:38.158931182Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:09:38.158939491Z       'host.name': '2facaf071c47',
+2026-12-06T22:09:38.158947846Z       'host.arch': 'amd64',
+2026-12-06T22:09:38.158956273Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:09:38.158965119Z       'service.version': '3.1.0',
+2026-12-06T22:09:38.158973349Z       'service.criticality': 'critical',
+2026-12-06T22:09:38.158982049Z       'service.name': 'payment'
+2026-12-06T22:09:38.158990373Z     }
+2026-12-06T22:09:38.158998756Z   },
+2026-12-06T22:09:38.159007295Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:09:38.159061514Z   timestamp: 1796594978140000,
+2026-12-06T22:09:38.159073677Z   traceId: '2bac2687437d5e2ecce044b815478047',
+2026-12-06T22:09:38.159082226Z   spanId: '60ba93aa0b92b3cf',
+2026-12-06T22:09:38.159090968Z   traceFlags: '01',
+2026-12-06T22:09:38.159099055Z   severityText: 'info',
+2026-12-06T22:09:38.159107349Z   severityNumber: 9,
+2026-12-06T22:09:38.159115423Z   eventName: undefined,
+2026-12-06T22:09:38.159123377Z   body: 'Transaction complete.',
+2026-12-06T22:09:38.159131624Z   attributes: {
+2026-12-06T22:09:38.159140175Z     transactionId: '720fd94c-d865-45eb-8f24-7cc68ff5af90',
+2026-12-06T22:09:38.159150046Z     cardType: 'visa',
+2026-12-06T22:09:38.159158945Z     lastFourDigits: '3547',
+2026-12-06T22:09:38.159167260Z     amount: {
+2026-12-06T22:09:38.159175900Z       units: { low: 183, high: 0, unsigned: false },
+2026-12-06T22:09:38.159185421Z       nanos: 990000000,
+2026-12-06T22:09:38.159193943Z       currencyCode: 'USD'
+2026-12-06T22:09:38.159201866Z     },
+2026-12-06T22:09:38.159209683Z     loyalty_level: 'silver'
+2026-12-06T22:09:38.159217883Z   }
+2026-12-06T22:09:38.159225515Z }
+2026-12-06T22:09:55.101501674Z {
+2026-12-06T22:09:55.101564039Z   resource: {
+2026-12-06T22:09:55.101571370Z     attributes: {
+2026-12-06T22:09:55.101577009Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:09:55.101582032Z       'process.pid': 1,
+2026-12-06T22:09:55.101587130Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:09:55.101591662Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:09:55.101596539Z       'process.command_args': [
+2026-12-06T22:09:55.101601621Z         '/nodejs/bin/node',
+2026-12-06T22:09:55.101606088Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:09:55.101611014Z       ],
+2026-12-06T22:09:55.101615457Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:09:55.101619887Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:09:55.101624506Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:09:55.101629476Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:09:55.101634672Z       'process.owner': 'nonroot',
+2026-12-06T22:09:55.101640408Z       'os.type': 'linux',
+2026-12-06T22:09:55.101645919Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:09:55.101649287Z       'host.name': '2facaf071c47',
+2026-12-06T22:09:55.101652522Z       'host.arch': 'amd64',
+2026-12-06T22:09:55.101784944Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:09:55.101789433Z       'service.version': '3.1.0',
+2026-12-06T22:09:55.101792521Z       'service.criticality': 'critical',
+2026-12-06T22:09:55.101795760Z       'service.name': 'payment'
+2026-12-06T22:09:55.101799142Z     }
+2026-12-06T22:09:55.101802193Z   },
+2026-12-06T22:09:55.101805223Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:09:55.101808574Z   timestamp: 1796594995093000,
+2026-12-06T22:09:55.101811627Z   traceId: '57f413c821371bc628fa5b4b8dd48850',
+2026-12-06T22:09:55.101814825Z   spanId: '8ba7afac3270ec0d',
+2026-12-06T22:09:55.101817852Z   traceFlags: '01',
+2026-12-06T22:09:55.101822282Z   severityText: 'info',
+2026-12-06T22:09:55.101825365Z   severityNumber: 9,
+2026-12-06T22:09:55.101828207Z   eventName: undefined,
+2026-12-06T22:09:55.101831162Z   body: 'Charge request received.',
+2026-12-06T22:09:55.101834458Z   attributes: {}
+2026-12-06T22:09:55.101837510Z }
+2026-12-06T22:09:55.105219098Z {
+2026-12-06T22:09:55.105273402Z   resource: {
+2026-12-06T22:09:55.105281719Z     attributes: {
+2026-12-06T22:09:55.105289244Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:09:55.105295136Z       'process.pid': 1,
+2026-12-06T22:09:55.105301067Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:09:55.105306721Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:09:55.105312112Z       'process.command_args': [
+2026-12-06T22:09:55.105317372Z         '/nodejs/bin/node',
+2026-12-06T22:09:55.105322662Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:09:55.105327744Z       ],
+2026-12-06T22:09:55.105332895Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:09:55.105338266Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:09:55.105343475Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:09:55.105348597Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:09:55.105353916Z       'process.owner': 'nonroot',
+2026-12-06T22:09:55.105359024Z       'os.type': 'linux',
+2026-12-06T22:09:55.105364271Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:09:55.105369476Z       'host.name': '2facaf071c47',
+2026-12-06T22:09:55.105374552Z       'host.arch': 'amd64',
+2026-12-06T22:09:55.105379929Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:09:55.105385455Z       'service.version': '3.1.0',
+2026-12-06T22:09:55.105427896Z       'service.criticality': 'critical',
+2026-12-06T22:09:55.105433643Z       'service.name': 'payment'
+2026-12-06T22:09:55.105438703Z     }
+2026-12-06T22:09:55.105443673Z   },
+2026-12-06T22:09:55.105448683Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:09:55.105456262Z   timestamp: 1796594995094000,
+2026-12-06T22:09:55.105461898Z   traceId: '57f413c821371bc628fa5b4b8dd48850',
+2026-12-06T22:09:55.105467267Z   spanId: '8ba7afac3270ec0d',
+2026-12-06T22:09:55.105472623Z   traceFlags: '01',
+2026-12-06T22:09:55.105477694Z   severityText: 'info',
+2026-12-06T22:09:55.105483020Z   severityNumber: 9,
+2026-12-06T22:09:55.105488694Z   eventName: undefined,
+2026-12-06T22:09:55.105494453Z   body: 'Transaction complete.',
+2026-12-06T22:09:55.105500000Z   attributes: {
+2026-12-06T22:09:55.105505674Z     transactionId: 'a3f614c3-f03c-48e7-b802-84b3fc5c0646',
+2026-12-06T22:09:55.105511326Z     cardType: 'visa',
+2026-12-06T22:09:55.105516177Z     lastFourDigits: '7083',
+2026-12-06T22:09:55.105520414Z     amount: {
+2026-12-06T22:09:55.105524739Z       units: { low: 656, high: 0, unsigned: false },
+2026-12-06T22:09:55.105530164Z       nanos: 819999996,
+2026-12-06T22:09:55.105535637Z       currencyCode: 'USD'
+2026-12-06T22:09:55.105540410Z     },
+2026-12-06T22:09:55.105544524Z     loyalty_level: 'bronze'
+2026-12-06T22:09:55.105549677Z   }
+2026-12-06T22:09:55.105554179Z }
+2026-12-06T22:09:57.730764004Z {
+2026-12-06T22:09:57.730841552Z   resource: {
+2026-12-06T22:09:57.730848391Z     attributes: {
+2026-12-06T22:09:57.730852596Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:09:57.730856404Z       'process.pid': 1,
+2026-12-06T22:09:57.730860399Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:09:57.730864678Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:09:57.730869248Z       'process.command_args': [
+2026-12-06T22:09:57.730873527Z         '/nodejs/bin/node',
+2026-12-06T22:09:57.730877647Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:09:57.730881234Z       ],
+2026-12-06T22:09:57.730884986Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:09:57.730889501Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:09:57.730893876Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:09:57.730897567Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:09:57.730979985Z       'process.owner': 'nonroot',
+2026-12-06T22:09:57.730984935Z       'os.type': 'linux',
+2026-12-06T22:09:57.730988658Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:09:57.730992858Z       'host.name': '2facaf071c47',
+2026-12-06T22:09:57.730996976Z       'host.arch': 'amd64',
+2026-12-06T22:09:57.731001100Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:09:57.731005422Z       'service.version': '3.1.0',
+2026-12-06T22:09:57.731009356Z       'service.criticality': 'critical',
+2026-12-06T22:09:57.731013816Z       'service.name': 'payment'
+2026-12-06T22:09:57.731017720Z     }
+2026-12-06T22:09:57.731021764Z   },
+2026-12-06T22:09:57.731025637Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:09:57.731030122Z   timestamp: 1796594997723000,
+2026-12-06T22:09:57.731034070Z   traceId: 'e2373ab400e6cc30f312a06594232dd5',
+2026-12-06T22:09:57.731038410Z   spanId: 'b64ad1ca14a8c8e4',
+2026-12-06T22:09:57.731043068Z   traceFlags: '01',
+2026-12-06T22:09:57.731045989Z   severityText: 'info',
+2026-12-06T22:09:57.731235210Z   severityNumber: 9,
+2026-12-06T22:09:57.731242029Z   eventName: undefined,
+2026-12-06T22:09:57.731246048Z   body: 'Charge request received.',
+2026-12-06T22:09:57.731250140Z   attributes: {}
+2026-12-06T22:09:57.731254898Z }
+2026-12-06T22:09:57.734047917Z {
+2026-12-06T22:09:57.734097428Z   resource: {
+2026-12-06T22:09:57.734108981Z     attributes: {
+2026-12-06T22:09:57.734116791Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:09:57.734124333Z       'process.pid': 1,
+2026-12-06T22:09:57.734131038Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:09:57.734137658Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:09:57.734145396Z       'process.command_args': [
+2026-12-06T22:09:57.734152091Z         '/nodejs/bin/node',
+2026-12-06T22:09:57.734158855Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:09:57.734165524Z       ],
+2026-12-06T22:09:57.734171698Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:09:57.734177963Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:09:57.734204173Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:09:57.734213076Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:09:57.734220223Z       'process.owner': 'nonroot',
+2026-12-06T22:09:57.734226541Z       'os.type': 'linux',
+2026-12-06T22:09:57.734233049Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:09:57.734304080Z       'host.name': '2facaf071c47',
+2026-12-06T22:09:57.734318896Z       'host.arch': 'amd64',
+2026-12-06T22:09:57.734324786Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:09:57.734330882Z       'service.version': '3.1.0',
+2026-12-06T22:09:57.734351966Z       'service.criticality': 'critical',
+2026-12-06T22:09:57.734362852Z       'service.name': 'payment'
+2026-12-06T22:09:57.734675655Z     }
+2026-12-06T22:09:57.734715864Z   },
+2026-12-06T22:09:57.734827818Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:09:57.734848162Z   timestamp: 1796594997725000,
+2026-12-06T22:09:57.734857188Z   traceId: 'e2373ab400e6cc30f312a06594232dd5',
+2026-12-06T22:09:57.734864243Z   spanId: 'b64ad1ca14a8c8e4',
+2026-12-06T22:09:57.734870584Z   traceFlags: '01',
+2026-12-06T22:09:57.734876703Z   severityText: 'info',
+2026-12-06T22:09:57.734882708Z   severityNumber: 9,
+2026-12-06T22:09:57.734888803Z   eventName: undefined,
+2026-12-06T22:09:57.734894905Z   body: 'Transaction complete.',
+2026-12-06T22:09:57.734900914Z   attributes: {
+2026-12-06T22:09:57.734906986Z     transactionId: '1db5be9c-3b56-413f-aaf4-a22aa524dde1',
+2026-12-06T22:09:57.734913170Z     cardType: 'visa',
+2026-12-06T22:09:57.734919171Z     lastFourDigits: '1278',
+2026-12-06T22:09:57.734925468Z     amount: {
+2026-12-06T22:09:57.734931494Z       units: { low: 236, high: 0, unsigned: false },
+2026-12-06T22:09:57.734937846Z       nanos: 819999999,
+2026-12-06T22:09:57.734944008Z       currencyCode: 'USD'
+2026-12-06T22:09:57.734949808Z     },
+2026-12-06T22:09:57.734955472Z     loyalty_level: 'bronze'
+2026-12-06T22:09:57.734961476Z   }
+2026-12-06T22:09:57.734967258Z }
+2026-12-06T22:10:58.983222770Z {
+2026-12-06T22:10:58.983310071Z   resource: {
+2026-12-06T22:10:58.983320739Z     attributes: {
+2026-12-06T22:10:58.983324924Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:10:58.983328619Z       'process.pid': 1,
+2026-12-06T22:10:58.983331737Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:10:58.983334945Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:10:58.983338801Z       'process.command_args': [
+2026-12-06T22:10:58.983341804Z         '/nodejs/bin/node',
+2026-12-06T22:10:58.983344693Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:10:58.983347802Z       ],
+2026-12-06T22:10:58.983442805Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:10:58.983453262Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:10:58.983456401Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:10:58.983458762Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:10:58.983461067Z       'process.owner': 'nonroot',
+2026-12-06T22:10:58.983463137Z       'os.type': 'linux',
+2026-12-06T22:10:58.983465162Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:10:58.983467412Z       'host.name': '2facaf071c47',
+2026-12-06T22:10:58.983469462Z       'host.arch': 'amd64',
+2026-12-06T22:10:58.983471421Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:10:58.983473440Z       'service.version': '3.1.0',
+2026-12-06T22:10:58.983475621Z       'service.criticality': 'critical',
+2026-12-06T22:10:58.983477673Z       'service.name': 'payment'
+2026-12-06T22:10:58.983479641Z     }
+2026-12-06T22:10:58.983481678Z   },
+2026-12-06T22:10:58.983483738Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:10:58.983485842Z   timestamp: 1796595058975000,
+2026-12-06T22:10:58.983487798Z   traceId: '4a0ac8c12fdb5dcf800dac597105d63e',
+2026-12-06T22:10:58.983489819Z   spanId: '5ccdb2ceede2489a',
+2026-12-06T22:10:58.983491790Z   traceFlags: '01',
+2026-12-06T22:10:58.983493791Z   severityText: 'info',
+2026-12-06T22:10:58.983495893Z   severityNumber: 9,
+2026-12-06T22:10:58.983497878Z   eventName: undefined,
+2026-12-06T22:10:58.983499957Z   body: 'Charge request received.',
+2026-12-06T22:10:58.983552326Z   attributes: {}
+2026-12-06T22:10:58.983561574Z }
+2026-12-06T22:10:58.985421660Z {
+2026-12-06T22:10:58.985441609Z   resource: {
+2026-12-06T22:10:58.985443951Z     attributes: {
+2026-12-06T22:10:58.985445834Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:10:58.985447783Z       'process.pid': 1,
+2026-12-06T22:10:58.985450008Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:10:58.985451632Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:10:58.985453452Z       'process.command_args': [
+2026-12-06T22:10:58.985455426Z         '/nodejs/bin/node',
+2026-12-06T22:10:58.985457060Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:10:58.985459574Z       ],
+2026-12-06T22:10:58.985476682Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:10:58.985478947Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:10:58.985480754Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:10:58.985496248Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:10:58.985499540Z       'process.owner': 'nonroot',
+2026-12-06T22:10:58.985501136Z       'os.type': 'linux',
+2026-12-06T22:10:58.985502468Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:10:58.985504124Z       'host.name': '2facaf071c47',
+2026-12-06T22:10:58.985505353Z       'host.arch': 'amd64',
+2026-12-06T22:10:58.985506821Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:10:58.985508646Z       'service.version': '3.1.0',
+2026-12-06T22:10:58.985510042Z       'service.criticality': 'critical',
+2026-12-06T22:10:58.985511702Z       'service.name': 'payment'
+2026-12-06T22:10:58.985513513Z     }
+2026-12-06T22:10:58.985514886Z   },
+2026-12-06T22:10:58.985516794Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:10:58.985518974Z   timestamp: 1796595058976000,
+2026-12-06T22:10:58.985520210Z   traceId: '4a0ac8c12fdb5dcf800dac597105d63e',
+2026-12-06T22:10:58.985521574Z   spanId: '5ccdb2ceede2489a',
+2026-12-06T22:10:58.985522898Z   traceFlags: '01',
+2026-12-06T22:10:58.985524707Z   severityText: 'info',
+2026-12-06T22:10:58.985526754Z   severityNumber: 9,
+2026-12-06T22:10:58.985528242Z   eventName: undefined,
+2026-12-06T22:10:58.985529706Z   body: 'Transaction complete.',
+2026-12-06T22:10:58.985531050Z   attributes: {
+2026-12-06T22:10:58.985532880Z     transactionId: 'ec8dbf4b-699c-4520-98c4-c441c5d33260',
+2026-12-06T22:10:58.985534537Z     cardType: 'visa',
+2026-12-06T22:10:58.985535898Z     lastFourDigits: '3657',
+2026-12-06T22:10:58.985537475Z     amount: {
+2026-12-06T22:10:58.985538793Z       units: { low: 1094, high: 0, unsigned: false },
+2026-12-06T22:10:58.985551281Z       nanos: 699999995,
+2026-12-06T22:10:58.985553048Z       currencyCode: 'USD'
+2026-12-06T22:10:58.985554400Z     },
+2026-12-06T22:10:58.985555847Z     loyalty_level: 'platinum'
+2026-12-06T22:10:58.985557852Z   }
+2026-12-06T22:10:58.985559817Z }
+2026-12-06T22:10:59.518708214Z {
+2026-12-06T22:10:59.518740627Z   resource: {
+2026-12-06T22:10:59.518745196Z     attributes: {
+2026-12-06T22:10:59.518747812Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:10:59.518750261Z       'process.pid': 1,
+2026-12-06T22:10:59.518752376Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:10:59.518754537Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:10:59.518772589Z       'process.command_args': [
+2026-12-06T22:10:59.518775396Z         '/nodejs/bin/node',
+2026-12-06T22:10:59.518777486Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:10:59.518779543Z       ],
+2026-12-06T22:10:59.518781545Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:10:59.518783554Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:10:59.518785516Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:10:59.518787554Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:10:59.518789595Z       'process.owner': 'nonroot',
+2026-12-06T22:10:59.518791555Z       'os.type': 'linux',
+2026-12-06T22:10:59.518793444Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:10:59.518795349Z       'host.name': '2facaf071c47',
+2026-12-06T22:10:59.518797279Z       'host.arch': 'amd64',
+2026-12-06T22:10:59.518799159Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:10:59.518801091Z       'service.version': '3.1.0',
+2026-12-06T22:10:59.518803004Z       'service.criticality': 'critical',
+2026-12-06T22:10:59.518804946Z       'service.name': 'payment'
+2026-12-06T22:10:59.518806847Z     }
+2026-12-06T22:10:59.518808834Z   },
+2026-12-06T22:10:59.518810763Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:10:59.518812894Z   timestamp: 1796595059517000,
+2026-12-06T22:10:59.518815448Z   traceId: '35f8eb0e91422469e7b12c1a263776e4',
+2026-12-06T22:10:59.518817436Z   spanId: '4b45814ff081f343',
+2026-12-06T22:10:59.518819370Z   traceFlags: '01',
+2026-12-06T22:10:59.518821420Z   severityText: 'info',
+2026-12-06T22:10:59.518823316Z   severityNumber: 9,
+2026-12-06T22:10:59.518825177Z   eventName: undefined,
+2026-12-06T22:10:59.518827105Z   body: 'Charge request received.',
+2026-12-06T22:10:59.518829048Z   attributes: {}
+2026-12-06T22:10:59.518831016Z }
+2026-12-06T22:10:59.519047657Z {
+2026-12-06T22:10:59.519059733Z   resource: {
+2026-12-06T22:10:59.519061545Z     attributes: {
+2026-12-06T22:10:59.519062864Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:10:59.519064121Z       'process.pid': 1,
+2026-12-06T22:10:59.519065286Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:10:59.519066377Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:10:59.519067438Z       'process.command_args': [
+2026-12-06T22:10:59.519068515Z         '/nodejs/bin/node',
+2026-12-06T22:10:59.519080280Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:10:59.519081618Z       ],
+2026-12-06T22:10:59.519082740Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:10:59.519083884Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:10:59.519084957Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:10:59.519086235Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:10:59.519087416Z       'process.owner': 'nonroot',
+2026-12-06T22:10:59.519088482Z       'os.type': 'linux',
+2026-12-06T22:10:59.519089520Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:10:59.519090597Z       'host.name': '2facaf071c47',
+2026-12-06T22:10:59.519091674Z       'host.arch': 'amd64',
+2026-12-06T22:10:59.519092693Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:10:59.519093761Z       'service.version': '3.1.0',
+2026-12-06T22:10:59.519094768Z       'service.criticality': 'critical',
+2026-12-06T22:10:59.519095841Z       'service.name': 'payment'
+2026-12-06T22:10:59.519096917Z     }
+2026-12-06T22:10:59.519097951Z   },
+2026-12-06T22:10:59.519098996Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:10:59.519100193Z   timestamp: 1796595059517000,
+2026-12-06T22:10:59.519101341Z   traceId: '35f8eb0e91422469e7b12c1a263776e4',
+2026-12-06T22:10:59.519102407Z   spanId: '4b45814ff081f343',
+2026-12-06T22:10:59.519103451Z   traceFlags: '01',
+2026-12-06T22:10:59.519104471Z   severityText: 'info',
+2026-12-06T22:10:59.519105501Z   severityNumber: 9,
+2026-12-06T22:10:59.519106539Z   eventName: undefined,
+2026-12-06T22:10:59.519107552Z   body: 'Transaction complete.',
+2026-12-06T22:10:59.519108637Z   attributes: {
+2026-12-06T22:10:59.519109697Z     transactionId: '4df79404-eef9-444b-8372-09f635c03dba',
+2026-12-06T22:10:59.519110785Z     cardType: 'visa',
+2026-12-06T22:10:59.519111816Z     lastFourDigits: '1951',
+2026-12-06T22:10:59.519112857Z     amount: {
+2026-12-06T22:10:59.519113869Z       units: { low: 49, high: 0, unsigned: false },
+2026-12-06T22:10:59.519114953Z       nanos: 900000000,
+2026-12-06T22:10:59.519115971Z       currencyCode: 'USD'
+2026-12-06T22:10:59.519116997Z     },
+2026-12-06T22:10:59.519118026Z     loyalty_level: 'gold'
+2026-12-06T22:10:59.519119084Z   }
+2026-12-06T22:10:59.519120111Z }
+2026-12-06T22:11:10.288895386Z {
+2026-12-06T22:11:10.288923671Z   resource: {
+2026-12-06T22:11:10.288927874Z     attributes: {
+2026-12-06T22:11:10.288946670Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:11:10.288950379Z       'process.pid': 1,
+2026-12-06T22:11:10.288952763Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:11:10.288955032Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:11:10.288957104Z       'process.command_args': [
+2026-12-06T22:11:10.288959128Z         '/nodejs/bin/node',
+2026-12-06T22:11:10.288961208Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:11:10.288963408Z       ],
+2026-12-06T22:11:10.288965461Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:11:10.288967515Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:11:10.288969590Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:11:10.288971768Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:11:10.288974024Z       'process.owner': 'nonroot',
+2026-12-06T22:11:10.288976047Z       'os.type': 'linux',
+2026-12-06T22:11:10.288978094Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:11:10.288980212Z       'host.name': '2facaf071c47',
+2026-12-06T22:11:10.288982314Z       'host.arch': 'amd64',
+2026-12-06T22:11:10.288984297Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:11:10.288986605Z       'service.version': '3.1.0',
+2026-12-06T22:11:10.288989626Z       'service.criticality': 'critical',
+2026-12-06T22:11:10.288991667Z       'service.name': 'payment'
+2026-12-06T22:11:10.288993700Z     }
+2026-12-06T22:11:10.288995825Z   },
+2026-12-06T22:11:10.288997831Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:11:10.289000068Z   timestamp: 1796595070286000,
+2026-12-06T22:11:10.289002088Z   traceId: '4b6546cd07f8acd51254caa07a1ab8ce',
+2026-12-06T22:11:10.289004247Z   spanId: 'fdb8856891885a55',
+2026-12-06T22:11:10.289006416Z   traceFlags: '01',
+2026-12-06T22:11:10.289008397Z   severityText: 'info',
+2026-12-06T22:11:10.289010335Z   severityNumber: 9,
+2026-12-06T22:11:10.289012567Z   eventName: undefined,
+2026-12-06T22:11:10.289052813Z   body: 'Charge request received.',
+2026-12-06T22:11:10.289060587Z   attributes: {}
+2026-12-06T22:11:10.289062227Z }
+2026-12-06T22:11:10.289101482Z {
+2026-12-06T22:11:10.289114724Z   resource: {
+2026-12-06T22:11:10.289118404Z     attributes: {
+2026-12-06T22:11:10.289121070Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:11:10.289123672Z       'process.pid': 1,
+2026-12-06T22:11:10.289184170Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:11:10.289193649Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:11:10.289197254Z       'process.command_args': [
+2026-12-06T22:11:10.289199565Z         '/nodejs/bin/node',
+2026-12-06T22:11:10.289201693Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:11:10.289203793Z       ],
+2026-12-06T22:11:10.289205850Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:11:10.289207947Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:11:10.289209930Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:11:10.289212017Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:11:10.289214100Z       'process.owner': 'nonroot',
+2026-12-06T22:11:10.289216135Z       'os.type': 'linux',
+2026-12-06T22:11:10.289218059Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:11:10.289220024Z       'host.name': '2facaf071c47',
+2026-12-06T22:11:10.289221930Z       'host.arch': 'amd64',
+2026-12-06T22:11:10.289223883Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:11:10.289225861Z       'service.version': '3.1.0',
+2026-12-06T22:11:10.289227788Z       'service.criticality': 'critical',
+2026-12-06T22:11:10.289229946Z       'service.name': 'payment'
+2026-12-06T22:11:10.289231942Z     }
+2026-12-06T22:11:10.289233889Z   },
+2026-12-06T22:11:10.289235827Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:11:10.289237864Z   timestamp: 1796595070286000,
+2026-12-06T22:11:10.289239787Z   traceId: '4b6546cd07f8acd51254caa07a1ab8ce',
+2026-12-06T22:11:10.289241845Z   spanId: 'fdb8856891885a55',
+2026-12-06T22:11:10.289243760Z   traceFlags: '01',
+2026-12-06T22:11:10.289245705Z   severityText: 'info',
+2026-12-06T22:11:10.289248167Z   severityNumber: 9,
+2026-12-06T22:11:10.289250267Z   eventName: undefined,
+2026-12-06T22:11:10.289252163Z   body: 'Transaction complete.',
+2026-12-06T22:11:10.289254155Z   attributes: {
+2026-12-06T22:11:10.289256125Z     transactionId: '1923ab78-a976-480b-8f73-9346326cc951',
+2026-12-06T22:11:10.289258165Z     cardType: 'visa',
+2026-12-06T22:11:10.289260127Z     lastFourDigits: '7968',
+2026-12-06T22:11:10.289262098Z     amount: {
+2026-12-06T22:11:10.289264455Z       units: { low: 367, high: 0, unsigned: false },
+2026-12-06T22:11:10.289266422Z       nanos: 980000000,
+2026-12-06T22:11:10.289268300Z       currencyCode: 'USD'
+2026-12-06T22:11:10.289270235Z     },
+2026-12-06T22:11:10.289279548Z     loyalty_level: 'bronze'
+2026-12-06T22:11:10.289282011Z   }
+2026-12-06T22:11:10.289284138Z }
+2026-12-06T22:11:21.308459011Z {
+2026-12-06T22:11:21.308504826Z   resource: {
+2026-12-06T22:11:21.308508069Z     attributes: {
+2026-12-06T22:11:21.308510074Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:11:21.308512003Z       'process.pid': 1,
+2026-12-06T22:11:21.308513702Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:11:21.308515443Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:11:21.308517090Z       'process.command_args': [
+2026-12-06T22:11:21.308518858Z         '/nodejs/bin/node',
+2026-12-06T22:11:21.308523646Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:11:21.308525554Z       ],
+2026-12-06T22:11:21.308527190Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:11:21.308528919Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:11:21.308530534Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:11:21.308532203Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:11:21.308533930Z       'process.owner': 'nonroot',
+2026-12-06T22:11:21.308535616Z       'os.type': 'linux',
+2026-12-06T22:11:21.308537180Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:11:21.308538868Z       'host.name': '2facaf071c47',
+2026-12-06T22:11:21.308540518Z       'host.arch': 'amd64',
+2026-12-06T22:11:21.308542047Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:11:21.308543701Z       'service.version': '3.1.0',
+2026-12-06T22:11:21.308545308Z       'service.criticality': 'critical',
+2026-12-06T22:11:21.308546945Z       'service.name': 'payment'
+2026-12-06T22:11:21.308549302Z     }
+2026-12-06T22:11:21.308550303Z   },
+2026-12-06T22:11:21.308551322Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:11:21.308552452Z   timestamp: 1796595081306000,
+2026-12-06T22:11:21.308553483Z   traceId: '10196726e09d1b01fd9f6938cf3168c3',
+2026-12-06T22:11:21.308554514Z   spanId: 'af22a6c233d7e2a1',
+2026-12-06T22:11:21.308555513Z   traceFlags: '01',
+2026-12-06T22:11:21.308556486Z   severityText: 'info',
+2026-12-06T22:11:21.308557463Z   severityNumber: 9,
+2026-12-06T22:11:21.308558449Z   eventName: undefined,
+2026-12-06T22:11:21.308559449Z   body: 'Charge request received.',
+2026-12-06T22:11:21.308560526Z   attributes: {}
+2026-12-06T22:11:21.308572438Z }
+2026-12-06T22:11:21.308918157Z {
+2026-12-06T22:11:21.308929611Z   resource: {
+2026-12-06T22:11:21.308931698Z     attributes: {
+2026-12-06T22:11:21.308933583Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:11:21.308935331Z       'process.pid': 1,
+2026-12-06T22:11:21.308936953Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:11:21.308938714Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:11:21.308940401Z       'process.command_args': [
+2026-12-06T22:11:21.308942021Z         '/nodejs/bin/node',
+2026-12-06T22:11:21.308943646Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:11:21.308945347Z       ],
+2026-12-06T22:11:21.308946932Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:11:21.308948610Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:11:21.308950314Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:11:21.308952013Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:11:21.308953705Z       'process.owner': 'nonroot',
+2026-12-06T22:11:21.308955353Z       'os.type': 'linux',
+2026-12-06T22:11:21.308956927Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:11:21.308958557Z       'host.name': '2facaf071c47',
+2026-12-06T22:11:21.308960152Z       'host.arch': 'amd64',
+2026-12-06T22:11:21.308961734Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:11:21.308963334Z       'service.version': '3.1.0',
+2026-12-06T22:11:21.308965003Z       'service.criticality': 'critical',
+2026-12-06T22:11:21.308966686Z       'service.name': 'payment'
+2026-12-06T22:11:21.308968321Z     }
+2026-12-06T22:11:21.308969872Z   },
+2026-12-06T22:11:21.308971518Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:11:21.308973445Z   timestamp: 1796595081306000,
+2026-12-06T22:11:21.308975630Z   traceId: '10196726e09d1b01fd9f6938cf3168c3',
+2026-12-06T22:11:21.308977369Z   spanId: 'af22a6c233d7e2a1',
+2026-12-06T22:11:21.308979037Z   traceFlags: '01',
+2026-12-06T22:11:21.308980663Z   severityText: 'info',
+2026-12-06T22:11:21.308982216Z   severityNumber: 9,
+2026-12-06T22:11:21.308983748Z   eventName: undefined,
+2026-12-06T22:11:21.308985322Z   body: 'Transaction complete.',
+2026-12-06T22:11:21.308986948Z   attributes: {
+2026-12-06T22:11:21.308988642Z     transactionId: '1cb29bf2-0f62-4f55-8331-f4edbc467845',
+2026-12-06T22:11:21.308990489Z     cardType: 'visa',
+2026-12-06T22:11:21.308992041Z     lastFourDigits: '5647',
+2026-12-06T22:11:21.309002059Z     amount: {
+2026-12-06T22:11:21.309003797Z       units: { low: 468, high: 0, unsigned: false },
+2026-12-06T22:11:21.309005545Z       nanos: 819999996,
+2026-12-06T22:11:21.309007118Z       currencyCode: 'USD'
+2026-12-06T22:11:21.309008691Z     },
+2026-12-06T22:11:21.309010308Z     loyalty_level: 'platinum'
+2026-12-06T22:11:21.309011966Z   }
+2026-12-06T22:11:21.309013547Z }
+2026-12-06T22:11:34.897056928Z {
+2026-12-06T22:11:34.897111575Z   resource: {
+2026-12-06T22:11:34.897113530Z     attributes: {
+2026-12-06T22:11:34.897114946Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:11:34.897116299Z       'process.pid': 1,
+2026-12-06T22:11:34.897117470Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:11:34.897118593Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:11:34.897119687Z       'process.command_args': [
+2026-12-06T22:11:34.897120780Z         '/nodejs/bin/node',
+2026-12-06T22:11:34.897125011Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:11:34.897126225Z       ],
+2026-12-06T22:11:34.897127306Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:11:34.897128381Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:11:34.897129420Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:11:34.897130616Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:11:34.897131746Z       'process.owner': 'nonroot',
+2026-12-06T22:11:34.897132849Z       'os.type': 'linux',
+2026-12-06T22:11:34.897133916Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:11:34.897135141Z       'host.name': '2facaf071c47',
+2026-12-06T22:11:34.897136331Z       'host.arch': 'amd64',
+2026-12-06T22:11:34.897137400Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:11:34.897138567Z       'service.version': '3.1.0',
+2026-12-06T22:11:34.897139609Z       'service.criticality': 'critical',
+2026-12-06T22:11:34.897140709Z       'service.name': 'payment'
+2026-12-06T22:11:34.897141831Z     }
+2026-12-06T22:11:34.897142912Z   },
+2026-12-06T22:11:34.897143956Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:11:34.897145207Z   timestamp: 1796595094894000,
+2026-12-06T22:11:34.897146704Z   traceId: '22e02ac6f81a00d05d1ff71f3553ad0b',
+2026-12-06T22:11:34.897147953Z   spanId: '4fe514bf75f1a05f',
+2026-12-06T22:11:34.897149074Z   traceFlags: '01',
+2026-12-06T22:11:34.897161820Z   severityText: 'info',
+2026-12-06T22:11:34.897162976Z   severityNumber: 9,
+2026-12-06T22:11:34.897164857Z   eventName: undefined,
+2026-12-06T22:11:34.897165986Z   body: 'Charge request received.',
+2026-12-06T22:11:34.897167152Z   attributes: {}
+2026-12-06T22:11:34.897168242Z }
+2026-12-06T22:11:34.897607260Z {
+2026-12-06T22:11:34.897625132Z   resource: {
+2026-12-06T22:11:34.897627229Z     attributes: {
+2026-12-06T22:11:34.897628833Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:11:34.897630285Z       'process.pid': 1,
+2026-12-06T22:11:34.897631554Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:11:34.897632750Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:11:34.897634017Z       'process.command_args': [
+2026-12-06T22:11:34.897635258Z         '/nodejs/bin/node',
+2026-12-06T22:11:34.897636375Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:11:34.897637667Z       ],
+2026-12-06T22:11:34.897638809Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:11:34.897639941Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:11:34.897641065Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:11:34.897642218Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:11:34.897643462Z       'process.owner': 'nonroot',
+2026-12-06T22:11:34.897644612Z       'os.type': 'linux',
+2026-12-06T22:11:34.897645752Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:11:34.897646911Z       'host.name': '2facaf071c47',
+2026-12-06T22:11:34.897648043Z       'host.arch': 'amd64',
+2026-12-06T22:11:34.897649185Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:11:34.897650354Z       'service.version': '3.1.0',
+2026-12-06T22:11:34.897651496Z       'service.criticality': 'critical',
+2026-12-06T22:11:34.897652639Z       'service.name': 'payment'
+2026-12-06T22:11:34.897653804Z     }
+2026-12-06T22:11:34.897655014Z   },
+2026-12-06T22:11:34.897656139Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:11:34.897657488Z   timestamp: 1796595094895000,
+2026-12-06T22:11:34.897658599Z   traceId: '22e02ac6f81a00d05d1ff71f3553ad0b',
+2026-12-06T22:11:34.897659770Z   spanId: '4fe514bf75f1a05f',
+2026-12-06T22:11:34.897661326Z   traceFlags: '01',
+2026-12-06T22:11:34.897662430Z   severityText: 'info',
+2026-12-06T22:11:34.897663602Z   severityNumber: 9,
+2026-12-06T22:11:34.897664689Z   eventName: undefined,
+2026-12-06T22:11:34.897676637Z   body: 'Transaction complete.',
+2026-12-06T22:11:34.897678007Z   attributes: {
+2026-12-06T22:11:34.897679155Z     transactionId: 'c43643fc-ae20-420d-9347-926bfe286ef2',
+2026-12-06T22:11:34.897699622Z     cardType: 'visa',
+2026-12-06T22:11:34.897700908Z     lastFourDigits: '3547',
+2026-12-06T22:11:34.897702088Z     amount: {
+2026-12-06T22:11:34.897703246Z       units: { low: 8691, high: 0, unsigned: false },
+2026-12-06T22:11:34.897704495Z       nanos: 659999996,
+2026-12-06T22:11:34.897705596Z       currencyCode: 'USD'
+2026-12-06T22:11:34.897706711Z     },
+2026-12-06T22:11:34.897707838Z     loyalty_level: 'bronze'
+2026-12-06T22:11:34.897708992Z   }
+2026-12-06T22:11:34.897710100Z }
+2026-12-06T22:11:49.299336153Z {
+2026-12-06T22:11:49.299376479Z   resource: {
+2026-12-06T22:11:49.299383793Z     attributes: {
+2026-12-06T22:11:49.299388366Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:11:49.299392708Z       'process.pid': 1,
+2026-12-06T22:11:49.299396520Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:11:49.299400672Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:11:49.299404548Z       'process.command_args': [
+2026-12-06T22:11:49.299408299Z         '/nodejs/bin/node',
+2026-12-06T22:11:49.299411968Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:11:49.299415864Z       ],
+2026-12-06T22:11:49.299419669Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:11:49.299423663Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:11:49.299427464Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:11:49.299431314Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:11:49.299435397Z       'process.owner': 'nonroot',
+2026-12-06T22:11:49.299439135Z       'os.type': 'linux',
+2026-12-06T22:11:49.299442914Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:11:49.299446743Z       'host.name': '2facaf071c47',
+2026-12-06T22:11:49.299450509Z       'host.arch': 'amd64',
+2026-12-06T22:11:49.299454290Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:11:49.299458293Z       'service.version': '3.1.0',
+2026-12-06T22:11:49.299461863Z       'service.criticality': 'critical',
+2026-12-06T22:11:49.299465686Z       'service.name': 'payment'
+2026-12-06T22:11:49.299469599Z     }
+2026-12-06T22:11:49.299473539Z   },
+2026-12-06T22:11:49.299477317Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:11:49.299498857Z   timestamp: 1796595109296000,
+2026-12-06T22:11:49.299502573Z   traceId: '780f8369e5a28520b16b36d6dfd5eed5',
+2026-12-06T22:11:49.299505522Z   spanId: 'cba7408738091201',
+2026-12-06T22:11:49.299508399Z   traceFlags: '01',
+2026-12-06T22:11:49.299511091Z   severityText: 'info',
+2026-12-06T22:11:49.299513785Z   severityNumber: 9,
+2026-12-06T22:11:49.299516657Z   eventName: undefined,
+2026-12-06T22:11:49.299519306Z   body: 'Charge request received.',
+2026-12-06T22:11:49.299522018Z   attributes: {}
+2026-12-06T22:11:49.299524752Z }
+2026-12-06T22:11:49.300095561Z {
+2026-12-06T22:11:49.300115102Z   resource: {
+2026-12-06T22:11:49.300119774Z     attributes: {
+2026-12-06T22:11:49.300123101Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:11:49.300126321Z       'process.pid': 1,
+2026-12-06T22:11:49.300129400Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:11:49.300132404Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:11:49.300135174Z       'process.command_args': [
+2026-12-06T22:11:49.300138043Z         '/nodejs/bin/node',
+2026-12-06T22:11:49.300140744Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:11:49.300143596Z       ],
+2026-12-06T22:11:49.300146238Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:11:49.300148828Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:11:49.300151495Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:11:49.300154143Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:11:49.300156905Z       'process.owner': 'nonroot',
+2026-12-06T22:11:49.300159573Z       'os.type': 'linux',
+2026-12-06T22:11:49.300162159Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:11:49.300165004Z       'host.name': '2facaf071c47',
+2026-12-06T22:11:49.300167614Z       'host.arch': 'amd64',
+2026-12-06T22:11:49.300170335Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:11:49.300173097Z       'service.version': '3.1.0',
+2026-12-06T22:11:49.300175788Z       'service.criticality': 'critical',
+2026-12-06T22:11:49.300178582Z       'service.name': 'payment'
+2026-12-06T22:11:49.300181204Z     }
+2026-12-06T22:11:49.300183940Z   },
+2026-12-06T22:11:49.300186809Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:11:49.300189604Z   timestamp: 1796595109297000,
+2026-12-06T22:11:49.300192213Z   traceId: '780f8369e5a28520b16b36d6dfd5eed5',
+2026-12-06T22:11:49.300212239Z   spanId: 'cba7408738091201',
+2026-12-06T22:11:49.300216271Z   traceFlags: '01',
+2026-12-06T22:11:49.300219006Z   severityText: 'info',
+2026-12-06T22:11:49.300221667Z   severityNumber: 9,
+2026-12-06T22:11:49.300224282Z   eventName: undefined,
+2026-12-06T22:11:49.300227008Z   body: 'Transaction complete.',
+2026-12-06T22:11:49.300229788Z   attributes: {
+2026-12-06T22:11:49.300232421Z     transactionId: 'dc307abc-59ac-42ba-a2c2-1fdef38e58e4',
+2026-12-06T22:11:49.300235088Z     cardType: 'visa',
+2026-12-06T22:11:49.300237638Z     lastFourDigits: '1951',
+2026-12-06T22:11:49.300240412Z     amount: {
+2026-12-06T22:11:49.300243031Z       units: { low: 315, high: 0, unsigned: false },
+2026-12-06T22:11:49.300245773Z       nanos: 760000000,
+2026-12-06T22:11:49.300248994Z       currencyCode: 'USD'
+2026-12-06T22:11:49.300251656Z     },
+2026-12-06T22:11:49.300254362Z     loyalty_level: 'gold'
+2026-12-06T22:11:49.300257094Z   }
+2026-12-06T22:11:49.300259633Z }
+2026-12-06T22:11:58.353023452Z {
+2026-12-06T22:11:58.353105223Z   resource: {
+2026-12-06T22:11:58.353118975Z     attributes: {
+2026-12-06T22:11:58.353127689Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:11:58.353136265Z       'process.pid': 1,
+2026-12-06T22:11:58.353143908Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:11:58.353152632Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:11:58.353159703Z       'process.command_args': [
+2026-12-06T22:11:58.353166517Z         '/nodejs/bin/node',
+2026-12-06T22:11:58.353173360Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:11:58.353180777Z       ],
+2026-12-06T22:11:58.353187492Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:11:58.353194779Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:11:58.353201722Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:11:58.353208676Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:11:58.353215740Z       'process.owner': 'nonroot',
+2026-12-06T22:11:58.353222574Z       'os.type': 'linux',
+2026-12-06T22:11:58.353228902Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:11:58.353235657Z       'host.name': '2facaf071c47',
+2026-12-06T22:11:58.353242269Z       'host.arch': 'amd64',
+2026-12-06T22:11:58.353249008Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:11:58.353255876Z       'service.version': '3.1.0',
+2026-12-06T22:11:58.353297840Z       'service.criticality': 'critical',
+2026-12-06T22:11:58.353307157Z       'service.name': 'payment'
+2026-12-06T22:11:58.353314210Z     }
+2026-12-06T22:11:58.353321098Z   },
+2026-12-06T22:11:58.353328090Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:11:58.353335246Z   timestamp: 1796595118347000,
+2026-12-06T22:11:58.353342154Z   traceId: '83c9dd575aef873f3c08d538029bbf99',
+2026-12-06T22:11:58.353348922Z   spanId: 'f980ba554e5e17cc',
+2026-12-06T22:11:58.353355580Z   traceFlags: '01',
+2026-12-06T22:11:58.353362335Z   severityText: 'info',
+2026-12-06T22:11:58.353369299Z   severityNumber: 9,
+2026-12-06T22:11:58.353376109Z   eventName: undefined,
+2026-12-06T22:11:58.353382996Z   body: 'Charge request received.',
+2026-12-06T22:11:58.353390045Z   attributes: {}
+2026-12-06T22:11:58.353396599Z }
+2026-12-06T22:11:58.355425653Z {
+2026-12-06T22:11:58.355494554Z   resource: {
+2026-12-06T22:11:58.355506311Z     attributes: {
+2026-12-06T22:11:58.355514147Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:11:58.355531960Z       'process.pid': 1,
+2026-12-06T22:11:58.355539907Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:11:58.355547599Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:11:58.355554925Z       'process.command_args': [
+2026-12-06T22:11:58.355562685Z         '/nodejs/bin/node',
+2026-12-06T22:11:58.355570245Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:11:58.355577557Z       ],
+2026-12-06T22:11:58.355584585Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:11:58.355591463Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:11:58.355598327Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:11:58.355605195Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:11:58.355612804Z       'process.owner': 'nonroot',
+2026-12-06T22:11:58.355620145Z       'os.type': 'linux',
+2026-12-06T22:11:58.355627352Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:11:58.355634684Z       'host.name': '2facaf071c47',
+2026-12-06T22:11:58.355641507Z       'host.arch': 'amd64',
+2026-12-06T22:11:58.355648052Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:11:58.355655236Z       'service.version': '3.1.0',
+2026-12-06T22:11:58.355661919Z       'service.criticality': 'critical',
+2026-12-06T22:11:58.355668850Z       'service.name': 'payment'
+2026-12-06T22:11:58.355711221Z     }
+2026-12-06T22:11:58.355720577Z   },
+2026-12-06T22:11:58.355727230Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:11:58.355734498Z   timestamp: 1796595118348000,
+2026-12-06T22:11:58.355741197Z   traceId: '83c9dd575aef873f3c08d538029bbf99',
+2026-12-06T22:11:58.355748098Z   spanId: 'f980ba554e5e17cc',
+2026-12-06T22:11:58.355754948Z   traceFlags: '01',
+2026-12-06T22:11:58.355761396Z   severityText: 'info',
+2026-12-06T22:11:58.355767895Z   severityNumber: 9,
+2026-12-06T22:11:58.355774507Z   eventName: undefined,
+2026-12-06T22:11:58.355780856Z   body: 'Transaction complete.',
+2026-12-06T22:11:58.355787359Z   attributes: {
+2026-12-06T22:11:58.355794586Z     transactionId: '7a10fc04-8afa-4424-a18e-0200fa87ad88',
+2026-12-06T22:11:58.355801717Z     cardType: 'visa',
+2026-12-06T22:11:58.355808614Z     lastFourDigits: '7968',
+2026-12-06T22:11:58.355815359Z     amount: {
+2026-12-06T22:11:58.355822014Z       units: { low: 154, high: 0, unsigned: false },
+2026-12-06T22:11:58.355828876Z       nanos: 699999995,
+2026-12-06T22:11:58.355835281Z       currencyCode: 'USD'
+2026-12-06T22:11:58.355842103Z     },
+2026-12-06T22:11:58.355849736Z     loyalty_level: 'silver'
+2026-12-06T22:11:58.355856467Z   }
+2026-12-06T22:11:58.355984724Z }
+2026-12-06T22:12:09.548231311Z {
+2026-12-06T22:12:09.548282139Z   resource: {
+2026-12-06T22:12:09.548287834Z     attributes: {
+2026-12-06T22:12:09.548292373Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:12:09.548296770Z       'process.pid': 1,
+2026-12-06T22:12:09.548301010Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:12:09.548305187Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:12:09.548309392Z       'process.command_args': [
+2026-12-06T22:12:09.548313471Z         '/nodejs/bin/node',
+2026-12-06T22:12:09.548317596Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:12:09.548322089Z       ],
+2026-12-06T22:12:09.548325917Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:12:09.548330097Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:12:09.548334037Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:12:09.548338119Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:12:09.548342527Z       'process.owner': 'nonroot',
+2026-12-06T22:12:09.548346623Z       'os.type': 'linux',
+2026-12-06T22:12:09.548351236Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:12:09.548378345Z       'host.name': '2facaf071c47',
+2026-12-06T22:12:09.548383360Z       'host.arch': 'amd64',
+2026-12-06T22:12:09.548387464Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:12:09.548391487Z       'service.version': '3.1.0',
+2026-12-06T22:12:09.548395353Z       'service.criticality': 'critical',
+2026-12-06T22:12:09.548399010Z       'service.name': 'payment'
+2026-12-06T22:12:09.548404659Z     }
+2026-12-06T22:12:09.548408328Z   },
+2026-12-06T22:12:09.548412165Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:12:09.548418051Z   timestamp: 1796595129540000,
+2026-12-06T22:12:09.548422006Z   traceId: 'eed5a97a4e75badcd01c9dde001dbf87',
+2026-12-06T22:12:09.548426049Z   spanId: 'fcf2c68be18b6d75',
+2026-12-06T22:12:09.548429992Z   traceFlags: '01',
+2026-12-06T22:12:09.548433474Z   severityText: 'info',
+2026-12-06T22:12:09.548437824Z   severityNumber: 9,
+2026-12-06T22:12:09.548441053Z   eventName: undefined,
+2026-12-06T22:12:09.548444761Z   body: 'Charge request received.',
+2026-12-06T22:12:09.548448161Z   attributes: {}
+2026-12-06T22:12:09.548452224Z }
+2026-12-06T22:12:09.548456812Z {
+2026-12-06T22:12:09.548459830Z   resource: {
+2026-12-06T22:12:09.548463150Z     attributes: {
+2026-12-06T22:12:09.548467296Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:12:09.548470885Z       'process.pid': 1,
+2026-12-06T22:12:09.548474348Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:12:09.548477966Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:12:09.548481772Z       'process.command_args': [
+2026-12-06T22:12:09.548485572Z         '/nodejs/bin/node',
+2026-12-06T22:12:09.548490126Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:12:09.548494854Z       ],
+2026-12-06T22:12:09.548498669Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:12:09.548502965Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:12:09.548506945Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:12:09.548510987Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:12:09.548515161Z       'process.owner': 'nonroot',
+2026-12-06T22:12:09.548519341Z       'os.type': 'linux',
+2026-12-06T22:12:09.548523494Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:12:09.548527462Z       'host.name': '2facaf071c47',
+2026-12-06T22:12:09.548531351Z       'host.arch': 'amd64',
+2026-12-06T22:12:09.548543633Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:12:09.548547964Z       'service.version': '3.1.0',
+2026-12-06T22:12:09.548551959Z       'service.criticality': 'critical',
+2026-12-06T22:12:09.548555946Z       'service.name': 'payment'
+2026-12-06T22:12:09.548559914Z     }
+2026-12-06T22:12:09.548563871Z   },
+2026-12-06T22:12:09.548567755Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:12:09.548572063Z   timestamp: 1796595129541000,
+2026-12-06T22:12:09.548576085Z   traceId: 'eed5a97a4e75badcd01c9dde001dbf87',
+2026-12-06T22:12:09.548580042Z   spanId: 'fcf2c68be18b6d75',
+2026-12-06T22:12:09.548584158Z   traceFlags: '01',
+2026-12-06T22:12:09.548587979Z   severityText: 'info',
+2026-12-06T22:12:09.548592723Z   severityNumber: 9,
+2026-12-06T22:12:09.548596689Z   eventName: undefined,
+2026-12-06T22:12:09.548600614Z   body: 'Transaction complete.',
+2026-12-06T22:12:09.548604617Z   attributes: {
+2026-12-06T22:12:09.548608628Z     transactionId: '33467a54-4753-4078-bd46-4a21a398f25b',
+2026-12-06T22:12:09.548613143Z     cardType: 'visa',
+2026-12-06T22:12:09.548617134Z     lastFourDigits: '7968',
+2026-12-06T22:12:09.548621012Z     amount: {
+2026-12-06T22:12:09.548624836Z       units: { low: 783, high: 0, unsigned: false },
+2026-12-06T22:12:09.548628793Z       nanos: 729999995,
+2026-12-06T22:12:09.548632638Z       currencyCode: 'USD'
+2026-12-06T22:12:09.548636666Z     },
+2026-12-06T22:12:09.548640616Z     loyalty_level: 'silver'
+2026-12-06T22:12:09.548644795Z   }
+2026-12-06T22:12:09.548648607Z }
+2026-12-06T22:12:11.224627090Z {
+2026-12-06T22:12:11.224684332Z   resource: {
+2026-12-06T22:12:11.224694539Z     attributes: {
+2026-12-06T22:12:11.224701009Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:12:11.224707493Z       'process.pid': 1,
+2026-12-06T22:12:11.224929167Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:12:11.224951060Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:12:11.224958841Z       'process.command_args': [
+2026-12-06T22:12:11.224964195Z         '/nodejs/bin/node',
+2026-12-06T22:12:11.224969317Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:12:11.224974494Z       ],
+2026-12-06T22:12:11.224979241Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:12:11.224984300Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:12:11.224989479Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:12:11.225025616Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:12:11.225032359Z       'process.owner': 'nonroot',
+2026-12-06T22:12:11.225037428Z       'os.type': 'linux',
+2026-12-06T22:12:11.225042256Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:12:11.225047233Z       'host.name': '2facaf071c47',
+2026-12-06T22:12:11.225052277Z       'host.arch': 'amd64',
+2026-12-06T22:12:11.225057175Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:12:11.225062232Z       'service.version': '3.1.0',
+2026-12-06T22:12:11.225067198Z       'service.criticality': 'critical',
+2026-12-06T22:12:11.225072080Z       'service.name': 'payment'
+2026-12-06T22:12:11.225077228Z     }
+2026-12-06T22:12:11.225082262Z   },
+2026-12-06T22:12:11.225087235Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:12:11.225092446Z   timestamp: 1796595131218000,
+2026-12-06T22:12:11.225097239Z   traceId: '089771ce0e8453cc882dc76508d6ea2f',
+2026-12-06T22:12:11.225102056Z   spanId: 'a85a5e652c13be45',
+2026-12-06T22:12:11.225106980Z   traceFlags: '01',
+2026-12-06T22:12:11.225112094Z   severityText: 'info',
+2026-12-06T22:12:11.225116822Z   severityNumber: 9,
+2026-12-06T22:12:11.225121740Z   eventName: undefined,
+2026-12-06T22:12:11.225126506Z   body: 'Charge request received.',
+2026-12-06T22:12:11.225131434Z   attributes: {}
+2026-12-06T22:12:11.225136447Z }
+2026-12-06T22:12:11.225160788Z {
+2026-12-06T22:12:11.225167902Z   resource: {
+2026-12-06T22:12:11.225173059Z     attributes: {
+2026-12-06T22:12:11.225178002Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:12:11.225183044Z       'process.pid': 1,
+2026-12-06T22:12:11.225187745Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:12:11.225192707Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:12:11.225197394Z       'process.command_args': [
+2026-12-06T22:12:11.225202187Z         '/nodejs/bin/node',
+2026-12-06T22:12:11.225208403Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:12:11.225213527Z       ],
+2026-12-06T22:12:11.225218253Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:12:11.225223028Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:12:11.225227963Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:12:11.225232708Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:12:11.225247765Z       'process.owner': 'nonroot',
+2026-12-06T22:12:11.225253465Z       'os.type': 'linux',
+2026-12-06T22:12:11.225258251Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:12:11.225263258Z       'host.name': '2facaf071c47',
+2026-12-06T22:12:11.225268311Z       'host.arch': 'amd64',
+2026-12-06T22:12:11.225273364Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:12:11.225278308Z       'service.version': '3.1.0',
+2026-12-06T22:12:11.225283349Z       'service.criticality': 'critical',
+2026-12-06T22:12:11.225288555Z       'service.name': 'payment'
+2026-12-06T22:12:11.225293551Z     }
+2026-12-06T22:12:11.225298232Z   },
+2026-12-06T22:12:11.225302908Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:12:11.225308025Z   timestamp: 1796595131219000,
+2026-12-06T22:12:11.225312873Z   traceId: '089771ce0e8453cc882dc76508d6ea2f',
+2026-12-06T22:12:11.225317843Z   spanId: 'a85a5e652c13be45',
+2026-12-06T22:12:11.225322957Z   traceFlags: '01',
+2026-12-06T22:12:11.225327787Z   severityText: 'info',
+2026-12-06T22:12:11.225332519Z   severityNumber: 9,
+2026-12-06T22:12:11.225337069Z   eventName: undefined,
+2026-12-06T22:12:11.225341712Z   body: 'Transaction complete.',
+2026-12-06T22:12:11.225346504Z   attributes: {
+2026-12-06T22:12:11.225351155Z     transactionId: 'e726ab4e-28d0-4a45-b8a1-a68159bad38a',
+2026-12-06T22:12:11.225356069Z     cardType: 'visa',
+2026-12-06T22:12:11.225360550Z     lastFourDigits: '0454',
+2026-12-06T22:12:11.225365297Z     amount: {
+2026-12-06T22:12:11.225369863Z       units: { low: 157, high: 0, unsigned: false },
+2026-12-06T22:12:11.225374756Z       nanos: 880000000,
+2026-12-06T22:12:11.225379385Z       currencyCode: 'USD'
+2026-12-06T22:12:11.225384226Z     },
+2026-12-06T22:12:11.225389057Z     loyalty_level: 'silver'
+2026-12-06T22:12:11.225393954Z   }
+2026-12-06T22:12:11.225398877Z }
+2026-12-06T22:13:10.437837396Z {
+2026-12-06T22:13:10.437884158Z   resource: {
+2026-12-06T22:13:10.437888818Z     attributes: {
+2026-12-06T22:13:10.437892413Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:13:10.437895764Z       'process.pid': 1,
+2026-12-06T22:13:10.437899061Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:13:10.437902257Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:13:10.437905210Z       'process.command_args': [
+2026-12-06T22:13:10.437908282Z         '/nodejs/bin/node',
+2026-12-06T22:13:10.437931590Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:13:10.437934204Z       ],
+2026-12-06T22:13:10.437936478Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:13:10.437939062Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:13:10.437941276Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:13:10.437943487Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:13:10.437945896Z       'process.owner': 'nonroot',
+2026-12-06T22:13:10.437948159Z       'os.type': 'linux',
+2026-12-06T22:13:10.437950328Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:13:10.437952876Z       'host.name': '2facaf071c47',
+2026-12-06T22:13:10.437955114Z       'host.arch': 'amd64',
+2026-12-06T22:13:10.437957217Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:13:10.437959410Z       'service.version': '3.1.0',
+2026-12-06T22:13:10.437962672Z       'service.criticality': 'critical',
+2026-12-06T22:13:10.437966350Z       'service.name': 'payment'
+2026-12-06T22:13:10.437970016Z     }
+2026-12-06T22:13:10.437973717Z   },
+2026-12-06T22:13:10.437976969Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:13:10.437980826Z   timestamp: 1796595190435000,
+2026-12-06T22:13:10.437984102Z   traceId: '419048e97f56493e3d18c33baa1070e2',
+2026-12-06T22:13:10.437988012Z   spanId: '44592b94fc536447',
+2026-12-06T22:13:10.437991080Z   traceFlags: '01',
+2026-12-06T22:13:10.437995495Z   severityText: 'info',
+2026-12-06T22:13:10.437998975Z   severityNumber: 9,
+2026-12-06T22:13:10.438002005Z   eventName: undefined,
+2026-12-06T22:13:10.438005287Z   body: 'Charge request received.',
+2026-12-06T22:13:10.438008859Z   attributes: {}
+2026-12-06T22:13:10.438012320Z }
+2026-12-06T22:13:10.438677162Z {
+2026-12-06T22:13:10.438701157Z   resource: {
+2026-12-06T22:13:10.438705326Z     attributes: {
+2026-12-06T22:13:10.438708535Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:13:10.438711572Z       'process.pid': 1,
+2026-12-06T22:13:10.438714434Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:13:10.438717158Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:13:10.438719693Z       'process.command_args': [
+2026-12-06T22:13:10.438722970Z         '/nodejs/bin/node',
+2026-12-06T22:13:10.438725725Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:13:10.438728622Z       ],
+2026-12-06T22:13:10.438747800Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:13:10.438750819Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:13:10.438753342Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:13:10.438755943Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:13:10.438758594Z       'process.owner': 'nonroot',
+2026-12-06T22:13:10.438761151Z       'os.type': 'linux',
+2026-12-06T22:13:10.438763563Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:13:10.438766106Z       'host.name': '2facaf071c47',
+2026-12-06T22:13:10.438768573Z       'host.arch': 'amd64',
+2026-12-06T22:13:10.438770967Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:13:10.438773481Z       'service.version': '3.1.0',
+2026-12-06T22:13:10.438775943Z       'service.criticality': 'critical',
+2026-12-06T22:13:10.438778412Z       'service.name': 'payment'
+2026-12-06T22:13:10.438780906Z     }
+2026-12-06T22:13:10.438783425Z   },
+2026-12-06T22:13:10.438785955Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:13:10.438788779Z   timestamp: 1796595190435000,
+2026-12-06T22:13:10.438791292Z   traceId: '419048e97f56493e3d18c33baa1070e2',
+2026-12-06T22:13:10.438793846Z   spanId: '44592b94fc536447',
+2026-12-06T22:13:10.438796365Z   traceFlags: '01',
+2026-12-06T22:13:10.438798916Z   severityText: 'info',
+2026-12-06T22:13:10.438801514Z   severityNumber: 9,
+2026-12-06T22:13:10.438803867Z   eventName: undefined,
+2026-12-06T22:13:10.438806305Z   body: 'Transaction complete.',
+2026-12-06T22:13:10.438808784Z   attributes: {
+2026-12-06T22:13:10.438811452Z     transactionId: '351a354e-10fd-4208-ab8c-d85208601d33',
+2026-12-06T22:13:10.438814021Z     cardType: 'visa',
+2026-12-06T22:13:10.438816452Z     lastFourDigits: '7968',
+2026-12-06T22:13:10.438818911Z     amount: {
+2026-12-06T22:13:10.438821300Z       units: { low: 437, high: 0, unsigned: false },
+2026-12-06T22:13:10.438823950Z       nanos: 879999998,
+2026-12-06T22:13:10.438826384Z       currencyCode: 'USD'
+2026-12-06T22:13:10.438828763Z     },
+2026-12-06T22:13:10.438831175Z     loyalty_level: 'silver'
+2026-12-06T22:13:10.438833717Z   }
+2026-12-06T22:13:10.438836161Z }
+2026-12-06T22:13:21.805512721Z {
+2026-12-06T22:13:21.805542916Z   resource: {
+2026-12-06T22:13:21.805546709Z     attributes: {
+2026-12-06T22:13:21.805549203Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:13:21.805551417Z       'process.pid': 1,
+2026-12-06T22:13:21.805569721Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:13:21.805572670Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:13:21.805574918Z       'process.command_args': [
+2026-12-06T22:13:21.805577211Z         '/nodejs/bin/node',
+2026-12-06T22:13:21.805579237Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:13:21.805581294Z       ],
+2026-12-06T22:13:21.805583277Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:13:21.805588598Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:13:21.805590611Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:13:21.805592621Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:13:21.805594741Z       'process.owner': 'nonroot',
+2026-12-06T22:13:21.805596720Z       'os.type': 'linux',
+2026-12-06T22:13:21.805598760Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:13:21.805600770Z       'host.name': '2facaf071c47',
+2026-12-06T22:13:21.805602723Z       'host.arch': 'amd64',
+2026-12-06T22:13:21.805604680Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:13:21.805606584Z       'service.version': '3.1.0',
+2026-12-06T22:13:21.805608543Z       'service.criticality': 'critical',
+2026-12-06T22:13:21.805610523Z       'service.name': 'payment'
+2026-12-06T22:13:21.805612513Z     }
+2026-12-06T22:13:21.805639714Z   },
+2026-12-06T22:13:21.805665046Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:13:21.805671172Z   timestamp: 1796595201803000,
+2026-12-06T22:13:21.805674092Z   traceId: '551e0c8c4731dd59e3dac327eb754a15',
+2026-12-06T22:13:21.805676232Z   spanId: 'b7f7a3d58a1cd538',
+2026-12-06T22:13:21.805678254Z   traceFlags: '01',
+2026-12-06T22:13:21.805680248Z   severityText: 'info',
+2026-12-06T22:13:21.805682224Z   severityNumber: 9,
+2026-12-06T22:13:21.805684192Z   eventName: undefined,
+2026-12-06T22:13:21.805686205Z   body: 'Charge request received.',
+2026-12-06T22:13:21.805688283Z   attributes: {}
+2026-12-06T22:13:21.805690325Z }
+2026-12-06T22:13:21.805699368Z {
+2026-12-06T22:13:21.805701957Z   resource: {
+2026-12-06T22:13:21.805703896Z     attributes: {
+2026-12-06T22:13:21.805705943Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:13:21.805708064Z       'process.pid': 1,
+2026-12-06T22:13:21.805710085Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:13:21.805712155Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:13:21.805725012Z       'process.command_args': [
+2026-12-06T22:13:21.805727790Z         '/nodejs/bin/node',
+2026-12-06T22:13:21.805729787Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:13:21.805731776Z       ],
+2026-12-06T22:13:21.805733793Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:13:21.805735715Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:13:21.805737653Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:13:21.805739602Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:13:21.805741605Z       'process.owner': 'nonroot',
+2026-12-06T22:13:21.805743495Z       'os.type': 'linux',
+2026-12-06T22:13:21.805745377Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:13:21.805747377Z       'host.name': '2facaf071c47',
+2026-12-06T22:13:21.805749355Z       'host.arch': 'amd64',
+2026-12-06T22:13:21.805751218Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:13:21.805753197Z       'service.version': '3.1.0',
+2026-12-06T22:13:21.805755103Z       'service.criticality': 'critical',
+2026-12-06T22:13:21.805757057Z       'service.name': 'payment'
+2026-12-06T22:13:21.805759058Z     }
+2026-12-06T22:13:21.805799339Z   },
+2026-12-06T22:13:21.805802487Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:13:21.805803937Z   timestamp: 1796595201804000,
+2026-12-06T22:13:21.805805153Z   traceId: '551e0c8c4731dd59e3dac327eb754a15',
+2026-12-06T22:13:21.805806267Z   spanId: 'b7f7a3d58a1cd538',
+2026-12-06T22:13:21.805807345Z   traceFlags: '01',
+2026-12-06T22:13:21.805808395Z   severityText: 'info',
+2026-12-06T22:13:21.805809436Z   severityNumber: 9,
+2026-12-06T22:13:21.805810497Z   eventName: undefined,
+2026-12-06T22:13:21.805811519Z   body: 'Transaction complete.',
+2026-12-06T22:13:21.805812550Z   attributes: {
+2026-12-06T22:13:21.805813659Z     transactionId: 'e03cf2a9-11ed-41e2-b70b-ea30b045923a',
+2026-12-06T22:13:21.805814767Z     cardType: 'visa',
+2026-12-06T22:13:21.805815882Z     lastFourDigits: '8031',
+2026-12-06T22:13:21.805816936Z     amount: {
+2026-12-06T22:13:21.805817940Z       units: { low: 1859, high: 0, unsigned: false },
+2026-12-06T22:13:21.805819050Z       nanos: 251941616,
+2026-12-06T22:13:21.805820053Z       currencyCode: 'CAD'
+2026-12-06T22:13:21.805821076Z     },
+2026-12-06T22:13:21.805822086Z     loyalty_level: 'bronze'
+2026-12-06T22:13:21.805823135Z   }
+2026-12-06T22:13:21.805831745Z }
+2026-12-06T22:13:41.222947182Z {
+2026-12-06T22:13:41.222994626Z   resource: {
+2026-12-06T22:13:41.223000901Z     attributes: {
+2026-12-06T22:13:41.223004850Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:13:41.223008720Z       'process.pid': 1,
+2026-12-06T22:13:41.223012464Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:13:41.223015809Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:13:41.223019255Z       'process.command_args': [
+2026-12-06T22:13:41.223022647Z         '/nodejs/bin/node',
+2026-12-06T22:13:41.223025798Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:13:41.223029153Z       ],
+2026-12-06T22:13:41.223032364Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:13:41.223035677Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:13:41.223038878Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:13:41.223042279Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:13:41.223045832Z       'process.owner': 'nonroot',
+2026-12-06T22:13:41.223121188Z       'os.type': 'linux',
+2026-12-06T22:13:41.223139761Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:13:41.223143519Z       'host.name': '2facaf071c47',
+2026-12-06T22:13:41.223146031Z       'host.arch': 'amd64',
+2026-12-06T22:13:41.223148481Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:13:41.223150869Z       'service.version': '3.1.0',
+2026-12-06T22:13:41.223153249Z       'service.criticality': 'critical',
+2026-12-06T22:13:41.223155663Z       'service.name': 'payment'
+2026-12-06T22:13:41.223158067Z     }
+2026-12-06T22:13:41.223160432Z   },
+2026-12-06T22:13:41.223162846Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:13:41.223165575Z   timestamp: 1796595221220000,
+2026-12-06T22:13:41.223168059Z   traceId: '13b407f278250907139d85338e2f2ba2',
+2026-12-06T22:13:41.223170511Z   spanId: '6499f4210cc33d72',
+2026-12-06T22:13:41.223172808Z   traceFlags: '01',
+2026-12-06T22:13:41.223175066Z   severityText: 'info',
+2026-12-06T22:13:41.223177347Z   severityNumber: 9,
+2026-12-06T22:13:41.223179652Z   eventName: undefined,
+2026-12-06T22:13:41.223181996Z   body: 'Charge request received.',
+2026-12-06T22:13:41.223184467Z   attributes: {}
+2026-12-06T22:13:41.223186821Z }
+2026-12-06T22:13:41.223967506Z {
+2026-12-06T22:13:41.223992594Z   resource: {
+2026-12-06T22:13:41.223998361Z     attributes: {
+2026-12-06T22:13:41.224117680Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:13:41.224127969Z       'process.pid': 1,
+2026-12-06T22:13:41.224132697Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:13:41.224136751Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:13:41.224140657Z       'process.command_args': [
+2026-12-06T22:13:41.224144383Z         '/nodejs/bin/node',
+2026-12-06T22:13:41.224148011Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:13:41.224151760Z       ],
+2026-12-06T22:13:41.224155338Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:13:41.224158946Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:13:41.224162634Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:13:41.224166369Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:13:41.224170192Z       'process.owner': 'nonroot',
+2026-12-06T22:13:41.224173808Z       'os.type': 'linux',
+2026-12-06T22:13:41.224177285Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:13:41.224181132Z       'host.name': '2facaf071c47',
+2026-12-06T22:13:41.224186495Z       'host.arch': 'amd64',
+2026-12-06T22:13:41.224190137Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:13:41.224193476Z       'service.version': '3.1.0',
+2026-12-06T22:13:41.224196897Z       'service.criticality': 'critical',
+2026-12-06T22:13:41.224200272Z       'service.name': 'payment'
+2026-12-06T22:13:41.224203563Z     }
+2026-12-06T22:13:41.224206917Z   },
+2026-12-06T22:13:41.224210234Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:13:41.224213960Z   timestamp: 1796595221221000,
+2026-12-06T22:13:41.224217394Z   traceId: '13b407f278250907139d85338e2f2ba2',
+2026-12-06T22:13:41.224220839Z   spanId: '6499f4210cc33d72',
+2026-12-06T22:13:41.224224115Z   traceFlags: '01',
+2026-12-06T22:13:41.224227438Z   severityText: 'info',
+2026-12-06T22:13:41.224231679Z   severityNumber: 9,
+2026-12-06T22:13:41.224234962Z   eventName: undefined,
+2026-12-06T22:13:41.224238328Z   body: 'Transaction complete.',
+2026-12-06T22:13:41.224241788Z   attributes: {
+2026-12-06T22:13:41.224245059Z     transactionId: '71ed8387-6d87-42b2-bedd-68c71bb9c4e8',
+2026-12-06T22:13:41.224248362Z     cardType: 'visa',
+2026-12-06T22:13:41.224251643Z     lastFourDigits: '3657',
+2026-12-06T22:13:41.224254974Z     amount: {
+2026-12-06T22:13:41.224258652Z       units: { low: 154, high: 0, unsigned: false },
+2026-12-06T22:13:41.224272405Z       nanos: 699999995,
+2026-12-06T22:13:41.224277614Z       currencyCode: 'USD'
+2026-12-06T22:13:41.224281298Z     },
+2026-12-06T22:13:41.224284769Z     loyalty_level: 'silver'
+2026-12-06T22:13:41.224288598Z   }
+2026-12-06T22:13:41.224292225Z }
+2026-12-06T22:14:11.542623471Z {
+2026-12-06T22:14:11.542672797Z   resource: {
+2026-12-06T22:14:11.542678332Z     attributes: {
+2026-12-06T22:14:11.542682456Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:14:11.542686566Z       'process.pid': 1,
+2026-12-06T22:14:11.542690243Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:14:11.542693851Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:14:11.542697396Z       'process.command_args': [
+2026-12-06T22:14:11.542700898Z         '/nodejs/bin/node',
+2026-12-06T22:14:11.542704341Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:14:11.542707886Z       ],
+2026-12-06T22:14:11.542711359Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:14:11.542714820Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:14:11.542718550Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:14:11.542722338Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:14:11.542726223Z       'process.owner': 'nonroot',
+2026-12-06T22:14:11.542729728Z       'os.type': 'linux',
+2026-12-06T22:14:11.542733190Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:14:11.542736808Z       'host.name': '2facaf071c47',
+2026-12-06T22:14:11.542740414Z       'host.arch': 'amd64',
+2026-12-06T22:14:11.542743817Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:14:11.542747271Z       'service.version': '3.1.0',
+2026-12-06T22:14:11.542750600Z       'service.criticality': 'critical',
+2026-12-06T22:14:11.542754244Z       'service.name': 'payment'
+2026-12-06T22:14:11.542757626Z     }
+2026-12-06T22:14:11.542761040Z   },
+2026-12-06T22:14:11.542764534Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:14:11.542768430Z   timestamp: 1796595251538000,
+2026-12-06T22:14:11.542800509Z   traceId: '0e1721d9638211f7c0e5f0b56a154b75',
+2026-12-06T22:14:11.542804056Z   spanId: '0477cbe2645e3bbe',
+2026-12-06T22:14:11.542807483Z   traceFlags: '01',
+2026-12-06T22:14:11.542810996Z   severityText: 'info',
+2026-12-06T22:14:11.542814325Z   severityNumber: 9,
+2026-12-06T22:14:11.542817689Z   eventName: undefined,
+2026-12-06T22:14:11.542840164Z   body: 'Charge request received.',
+2026-12-06T22:14:11.542843230Z   attributes: {}
+2026-12-06T22:14:11.542852267Z }
+2026-12-06T22:14:11.543726114Z {
+2026-12-06T22:14:11.543786076Z   resource: {
+2026-12-06T22:14:11.543799221Z     attributes: {
+2026-12-06T22:14:11.543807045Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:14:11.543814457Z       'process.pid': 1,
+2026-12-06T22:14:11.543821127Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:14:11.543827522Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:14:11.543833923Z       'process.command_args': [
+2026-12-06T22:14:11.543840441Z         '/nodejs/bin/node',
+2026-12-06T22:14:11.543846611Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:14:11.543852791Z       ],
+2026-12-06T22:14:11.543858844Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:14:11.543864871Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:14:11.543871153Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:14:11.543877644Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:14:11.543884435Z       'process.owner': 'nonroot',
+2026-12-06T22:14:11.543890467Z       'os.type': 'linux',
+2026-12-06T22:14:11.543896501Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:14:11.543902617Z       'host.name': '2facaf071c47',
+2026-12-06T22:14:11.543908719Z       'host.arch': 'amd64',
+2026-12-06T22:14:11.543914710Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:14:11.544125474Z       'service.version': '3.1.0',
+2026-12-06T22:14:11.544157608Z       'service.criticality': 'critical',
+2026-12-06T22:14:11.544167380Z       'service.name': 'payment'
+2026-12-06T22:14:11.544174381Z     }
+2026-12-06T22:14:11.544180692Z   },
+2026-12-06T22:14:11.544187024Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:14:11.544193696Z   timestamp: 1796595251539000,
+2026-12-06T22:14:11.544199905Z   traceId: '0e1721d9638211f7c0e5f0b56a154b75',
+2026-12-06T22:14:11.544205791Z   spanId: '0477cbe2645e3bbe',
+2026-12-06T22:14:11.544211860Z   traceFlags: '01',
+2026-12-06T22:14:11.544218579Z   severityText: 'info',
+2026-12-06T22:14:11.544224635Z   severityNumber: 9,
+2026-12-06T22:14:11.544230492Z   eventName: undefined,
+2026-12-06T22:14:11.544236599Z   body: 'Transaction complete.',
+2026-12-06T22:14:11.544242664Z   attributes: {
+2026-12-06T22:14:11.544286633Z     transactionId: 'b608aad6-d746-4f3c-b202-b2466aa4b894',
+2026-12-06T22:14:11.544296038Z     cardType: 'visa',
+2026-12-06T22:14:11.544302070Z     lastFourDigits: '1278',
+2026-12-06T22:14:11.544308357Z     amount: {
+2026-12-06T22:14:11.544314274Z       units: { low: 15146, high: 0, unsigned: false },
+2026-12-06T22:14:11.544320557Z       nanos: 619999995,
+2026-12-06T22:14:11.544326303Z       currencyCode: 'USD'
+2026-12-06T22:14:11.544332314Z     },
+2026-12-06T22:14:11.544338380Z     loyalty_level: 'silver'
+2026-12-06T22:14:11.544344262Z   }
+2026-12-06T22:14:11.544350311Z }
+2026-12-06T22:14:12.728081081Z {
+2026-12-06T22:14:12.728119445Z   resource: {
+2026-12-06T22:14:12.728125344Z     attributes: {
+2026-12-06T22:14:12.728129058Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:14:12.728132541Z       'process.pid': 1,
+2026-12-06T22:14:12.728135829Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:14:12.728139220Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:14:12.728142627Z       'process.command_args': [
+2026-12-06T22:14:12.728145907Z         '/nodejs/bin/node',
+2026-12-06T22:14:12.728149008Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:14:12.728152300Z       ],
+2026-12-06T22:14:12.728155482Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:14:12.728158741Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:14:12.728161957Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:14:12.728165385Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:14:12.728168705Z       'process.owner': 'nonroot',
+2026-12-06T22:14:12.728172909Z       'os.type': 'linux',
+2026-12-06T22:14:12.728176280Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:14:12.728179741Z       'host.name': '2facaf071c47',
+2026-12-06T22:14:12.728183208Z       'host.arch': 'amd64',
+2026-12-06T22:14:12.728186901Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:14:12.728190177Z       'service.version': '3.1.0',
+2026-12-06T22:14:12.728193579Z       'service.criticality': 'critical',
+2026-12-06T22:14:12.728197541Z       'service.name': 'payment'
+2026-12-06T22:14:12.728202016Z     }
+2026-12-06T22:14:12.728207264Z   },
+2026-12-06T22:14:12.728212819Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:14:12.728216802Z   timestamp: 1796595252725000,
+2026-12-06T22:14:12.728220319Z   traceId: 'd9bd70f8ad0b2d27f217ca720f611c25',
+2026-12-06T22:14:12.728246584Z   spanId: 'd6e1354b9d7ff3d8',
+2026-12-06T22:14:12.728251407Z   traceFlags: '01',
+2026-12-06T22:14:12.728254665Z   severityText: 'info',
+2026-12-06T22:14:12.728257749Z   severityNumber: 9,
+2026-12-06T22:14:12.728261042Z   eventName: undefined,
+2026-12-06T22:14:12.728264244Z   body: 'Charge request received.',
+2026-12-06T22:14:12.728267419Z   attributes: {}
+2026-12-06T22:14:12.728270577Z }
+2026-12-06T22:14:12.728538957Z {
+2026-12-06T22:14:12.728552498Z   resource: {
+2026-12-06T22:14:12.728554972Z     attributes: {
+2026-12-06T22:14:12.728556879Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:14:12.728558745Z       'process.pid': 1,
+2026-12-06T22:14:12.728560400Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:14:12.728562177Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:14:12.728563796Z       'process.command_args': [
+2026-12-06T22:14:12.728565373Z         '/nodejs/bin/node',
+2026-12-06T22:14:12.728566993Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:14:12.728568686Z       ],
+2026-12-06T22:14:12.728570265Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:14:12.728571851Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:14:12.728573428Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:14:12.728575024Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:14:12.728576797Z       'process.owner': 'nonroot',
+2026-12-06T22:14:12.728578472Z       'os.type': 'linux',
+2026-12-06T22:14:12.728580064Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:14:12.728581640Z       'host.name': '2facaf071c47',
+2026-12-06T22:14:12.728583228Z       'host.arch': 'amd64',
+2026-12-06T22:14:12.728585140Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:14:12.728586765Z       'service.version': '3.1.0',
+2026-12-06T22:14:12.728588355Z       'service.criticality': 'critical',
+2026-12-06T22:14:12.728589916Z       'service.name': 'payment'
+2026-12-06T22:14:12.728591491Z     }
+2026-12-06T22:14:12.728593067Z   },
+2026-12-06T22:14:12.728594614Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:14:12.728596483Z   timestamp: 1796595252726000,
+2026-12-06T22:14:12.728598054Z   traceId: 'd9bd70f8ad0b2d27f217ca720f611c25',
+2026-12-06T22:14:12.728599655Z   spanId: 'd6e1354b9d7ff3d8',
+2026-12-06T22:14:12.728601185Z   traceFlags: '01',
+2026-12-06T22:14:12.728616096Z   severityText: 'info',
+2026-12-06T22:14:12.728617878Z   severityNumber: 9,
+2026-12-06T22:14:12.728619378Z   eventName: undefined,
+2026-12-06T22:14:12.728620943Z   body: 'Transaction complete.',
+2026-12-06T22:14:12.728622504Z   attributes: {
+2026-12-06T22:14:12.728624149Z     transactionId: 'e735d912-d55c-48dd-8d0f-da924bde5c32',
+2026-12-06T22:14:12.728625760Z     cardType: 'visa',
+2026-12-06T22:14:12.728627292Z     lastFourDigits: '1951',
+2026-12-06T22:14:12.728628818Z     amount: {
+2026-12-06T22:14:12.728630333Z       units: { low: 36079, high: 0, unsigned: false },
+2026-12-06T22:14:12.728631917Z       nanos: 900000000,
+2026-12-06T22:14:12.728633374Z       currencyCode: 'USD'
+2026-12-06T22:14:12.728634867Z     },
+2026-12-06T22:14:12.728636403Z     loyalty_level: 'gold'
+2026-12-06T22:14:12.728638011Z   }
+2026-12-06T22:14:12.728639510Z }
+2026-12-06T22:14:47.851478955Z {
+2026-12-06T22:14:47.851548205Z   resource: {
+2026-12-06T22:14:47.851561292Z     attributes: {
+2026-12-06T22:14:47.851569807Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:14:47.851577706Z       'process.pid': 1,
+2026-12-06T22:14:47.851584833Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:14:47.851592031Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:14:47.851599044Z       'process.command_args': [
+2026-12-06T22:14:47.851605998Z         '/nodejs/bin/node',
+2026-12-06T22:14:47.851613131Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:14:47.851619936Z       ],
+2026-12-06T22:14:47.851626756Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:14:47.851633460Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:14:47.851640501Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:14:47.851647778Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:14:47.851654971Z       'process.owner': 'nonroot',
+2026-12-06T22:14:47.851663044Z       'os.type': 'linux',
+2026-12-06T22:14:47.851671593Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:14:47.851682166Z       'host.name': '2facaf071c47',
+2026-12-06T22:14:47.851691787Z       'host.arch': 'amd64',
+2026-12-06T22:14:47.851702222Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:14:47.851710163Z       'service.version': '3.1.0',
+2026-12-06T22:14:47.851718845Z       'service.criticality': 'critical',
+2026-12-06T22:14:47.851726245Z       'service.name': 'payment'
+2026-12-06T22:14:47.851759077Z     }
+2026-12-06T22:14:47.851765662Z   },
+2026-12-06T22:14:47.851770515Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:14:47.851775657Z   timestamp: 1796595287845000,
+2026-12-06T22:14:47.851780406Z   traceId: 'ddfb6a9b09c14fb4928a9a5fbec89e24',
+2026-12-06T22:14:47.851785137Z   spanId: '391e0424123eac98',
+2026-12-06T22:14:47.851789858Z   traceFlags: '01',
+2026-12-06T22:14:47.851794555Z   severityText: 'info',
+2026-12-06T22:14:47.851799139Z   severityNumber: 9,
+2026-12-06T22:14:47.851803853Z   eventName: undefined,
+2026-12-06T22:14:47.851808589Z   body: 'Charge request received.',
+2026-12-06T22:14:47.851813359Z   attributes: {}
+2026-12-06T22:14:47.851818097Z }
+2026-12-06T22:14:47.852038469Z {
+2026-12-06T22:14:47.852116640Z   resource: {
+2026-12-06T22:14:47.852124659Z     attributes: {
+2026-12-06T22:14:47.852128583Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:14:47.852132126Z       'process.pid': 1,
+2026-12-06T22:14:47.852135737Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:14:47.852139048Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:14:47.852142434Z       'process.command_args': [
+2026-12-06T22:14:47.852145586Z         '/nodejs/bin/node',
+2026-12-06T22:14:47.852149073Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:14:47.852152132Z       ],
+2026-12-06T22:14:47.852155315Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:14:47.852159022Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:14:47.852162456Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:14:47.852166071Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:14:47.852169648Z       'process.owner': 'nonroot',
+2026-12-06T22:14:47.852173154Z       'os.type': 'linux',
+2026-12-06T22:14:47.852176742Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:14:47.852180302Z       'host.name': '2facaf071c47',
+2026-12-06T22:14:47.852184017Z       'host.arch': 'amd64',
+2026-12-06T22:14:47.852187448Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:14:47.852190776Z       'service.version': '3.1.0',
+2026-12-06T22:14:47.852194614Z       'service.criticality': 'critical',
+2026-12-06T22:14:47.852198086Z       'service.name': 'payment'
+2026-12-06T22:14:47.852201801Z     }
+2026-12-06T22:14:47.852205286Z   },
+2026-12-06T22:14:47.852208325Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:14:47.852231904Z   timestamp: 1796595287847000,
+2026-12-06T22:14:47.852235787Z   traceId: 'ddfb6a9b09c14fb4928a9a5fbec89e24',
+2026-12-06T22:14:47.852238515Z   spanId: '391e0424123eac98',
+2026-12-06T22:14:47.852241062Z   traceFlags: '01',
+2026-12-06T22:14:47.852243791Z   severityText: 'info',
+2026-12-06T22:14:47.852246497Z   severityNumber: 9,
+2026-12-06T22:14:47.852249763Z   eventName: undefined,
+2026-12-06T22:14:47.852252878Z   body: 'Transaction complete.',
+2026-12-06T22:14:47.852256022Z   attributes: {
+2026-12-06T22:14:47.852259733Z     transactionId: 'e10ac78c-9742-462a-8de4-e186cac32d00',
+2026-12-06T22:14:47.852263162Z     cardType: 'visa',
+2026-12-06T22:14:47.852266780Z     lastFourDigits: '0454',
+2026-12-06T22:14:47.852270583Z     amount: {
+2026-12-06T22:14:47.852274002Z       units: { low: 4978, high: 0, unsigned: false },
+2026-12-06T22:14:47.852277242Z       nanos: 799999980,
+2026-12-06T22:14:47.852280188Z       currencyCode: 'USD'
+2026-12-06T22:14:47.852283248Z     },
+2026-12-06T22:14:47.852291087Z     loyalty_level: 'platinum'
+2026-12-06T22:14:47.852294607Z   }
+2026-12-06T22:14:47.852297590Z }
+2026-12-06T22:16:18.429158896Z {
+2026-12-06T22:16:18.429231395Z   resource: {
+2026-12-06T22:16:18.429245984Z     attributes: {
+2026-12-06T22:16:18.429255513Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:16:18.429264008Z       'process.pid': 1,
+2026-12-06T22:16:18.429271762Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:16:18.429279512Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:16:18.429286952Z       'process.command_args': [
+2026-12-06T22:16:18.429294547Z         '/nodejs/bin/node',
+2026-12-06T22:16:18.429301976Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:16:18.429309587Z       ],
+2026-12-06T22:16:18.429317404Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:16:18.429325078Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:16:18.429332506Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:16:18.429340062Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:16:18.429347808Z       'process.owner': 'nonroot',
+2026-12-06T22:16:18.429355203Z       'os.type': 'linux',
+2026-12-06T22:16:18.429362313Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:16:18.429369949Z       'host.name': '2facaf071c47',
+2026-12-06T22:16:18.429377353Z       'host.arch': 'amd64',
+2026-12-06T22:16:18.429474374Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:16:18.429498570Z       'service.version': '3.1.0',
+2026-12-06T22:16:18.429507871Z       'service.criticality': 'critical',
+2026-12-06T22:16:18.429513914Z       'service.name': 'payment'
+2026-12-06T22:16:18.429519542Z     }
+2026-12-06T22:16:18.429525176Z   },
+2026-12-06T22:16:18.429530601Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:16:18.429536624Z   timestamp: 1796595378423000,
+2026-12-06T22:16:18.429542210Z   traceId: '044c86dd1bf6b788f6f807938e48f9a2',
+2026-12-06T22:16:18.429547734Z   spanId: '0d420f6a39270638',
+2026-12-06T22:16:18.429553508Z   traceFlags: '01',
+2026-12-06T22:16:18.429558768Z   severityText: 'info',
+2026-12-06T22:16:18.429564212Z   severityNumber: 9,
+2026-12-06T22:16:18.429569598Z   eventName: undefined,
+2026-12-06T22:16:18.429575067Z   body: 'Charge request received.',
+2026-12-06T22:16:18.429580489Z   attributes: {}
+2026-12-06T22:16:18.429586583Z }
+2026-12-06T22:16:18.429677444Z {
+2026-12-06T22:16:18.429703003Z   resource: {
+2026-12-06T22:16:18.429706832Z     attributes: {
+2026-12-06T22:16:18.429709835Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:16:18.429712693Z       'process.pid': 1,
+2026-12-06T22:16:18.429715140Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:16:18.429717810Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:16:18.429720370Z       'process.command_args': [
+2026-12-06T22:16:18.429722855Z         '/nodejs/bin/node',
+2026-12-06T22:16:18.429725117Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:16:18.429727863Z       ],
+2026-12-06T22:16:18.429730297Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:16:18.429732733Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:16:18.429735055Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:16:18.429737542Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:16:18.429740013Z       'process.owner': 'nonroot',
+2026-12-06T22:16:18.429742414Z       'os.type': 'linux',
+2026-12-06T22:16:18.429744807Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:16:18.429747166Z       'host.name': '2facaf071c47',
+2026-12-06T22:16:18.429749498Z       'host.arch': 'amd64',
+2026-12-06T22:16:18.429751704Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:16:18.429754016Z       'service.version': '3.1.0',
+2026-12-06T22:16:18.429776625Z       'service.criticality': 'critical',
+2026-12-06T22:16:18.429779254Z       'service.name': 'payment'
+2026-12-06T22:16:18.429781680Z     }
+2026-12-06T22:16:18.429784139Z   },
+2026-12-06T22:16:18.429787097Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:16:18.429789926Z   timestamp: 1796595378424000,
+2026-12-06T22:16:18.429792280Z   traceId: '044c86dd1bf6b788f6f807938e48f9a2',
+2026-12-06T22:16:18.429794661Z   spanId: '0d420f6a39270638',
+2026-12-06T22:16:18.429797025Z   traceFlags: '01',
+2026-12-06T22:16:18.429799208Z   severityText: 'info',
+2026-12-06T22:16:18.429801492Z   severityNumber: 9,
+2026-12-06T22:16:18.429803674Z   eventName: undefined,
+2026-12-06T22:16:18.429806008Z   body: 'Transaction complete.',
+2026-12-06T22:16:18.429808381Z   attributes: {
+2026-12-06T22:16:18.429810800Z     transactionId: 'c9639d85-52c6-4ec1-9788-706003986ac9',
+2026-12-06T22:16:18.429813371Z     cardType: 'visa',
+2026-12-06T22:16:18.429815767Z     lastFourDigits: '1278',
+2026-12-06T22:16:18.429818081Z     amount: {
+2026-12-06T22:16:18.429820291Z       units: { low: 15508, high: 0, unsigned: false },
+2026-12-06T22:16:18.429822660Z       nanos: 779999996,
+2026-12-06T22:16:18.429824901Z       currencyCode: 'USD'
+2026-12-06T22:16:18.429827140Z     },
+2026-12-06T22:16:18.429829438Z     loyalty_level: 'gold'
+2026-12-06T22:16:18.429831736Z   }
+2026-12-06T22:16:18.429833989Z }
+2026-12-06T22:16:19.609624505Z {
+2026-12-06T22:16:19.609718253Z   resource: {
+2026-12-06T22:16:19.609734621Z     attributes: {
+2026-12-06T22:16:19.609745503Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:16:19.609755113Z       'process.pid': 1,
+2026-12-06T22:16:19.609763948Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:16:19.609772416Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:16:19.609780559Z       'process.command_args': [
+2026-12-06T22:16:19.609788680Z         '/nodejs/bin/node',
+2026-12-06T22:16:19.609797207Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:16:19.609805545Z       ],
+2026-12-06T22:16:19.609813786Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:16:19.609821901Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:16:19.609830085Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:16:19.609838335Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:16:19.609895096Z       'process.owner': 'nonroot',
+2026-12-06T22:16:19.609906370Z       'os.type': 'linux',
+2026-12-06T22:16:19.609915028Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:16:19.609923136Z       'host.name': '2facaf071c47',
+2026-12-06T22:16:19.609931170Z       'host.arch': 'amd64',
+2026-12-06T22:16:19.610516027Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:16:19.610532180Z       'service.version': '3.1.0',
+2026-12-06T22:16:19.610542226Z       'service.criticality': 'critical',
+2026-12-06T22:16:19.610551224Z       'service.name': 'payment'
+2026-12-06T22:16:19.610559923Z     }
+2026-12-06T22:16:19.610568006Z   },
+2026-12-06T22:16:19.610675852Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:16:19.610728420Z   timestamp: 1796595379596000,
+2026-12-06T22:16:19.610746413Z   traceId: '57059c5e8315226ea93c42b3bd9be50f',
+2026-12-06T22:16:19.610755462Z   spanId: '3695a8df0f1884d9',
+2026-12-06T22:16:19.610763869Z   traceFlags: '01',
+2026-12-06T22:16:19.610774625Z   severityText: 'info',
+2026-12-06T22:16:19.610783382Z   severityNumber: 9,
+2026-12-06T22:16:19.610791825Z   eventName: undefined,
+2026-12-06T22:16:19.610938017Z   body: 'Charge request received.',
+2026-12-06T22:16:19.610964140Z   attributes: {}
+2026-12-06T22:16:19.610976273Z }
+2026-12-06T22:16:19.611815611Z {
+2026-12-06T22:16:19.611866205Z   resource: {
+2026-12-06T22:16:19.611874924Z     attributes: {
+2026-12-06T22:16:19.611880071Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:16:19.611884811Z       'process.pid': 1,
+2026-12-06T22:16:19.611889630Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:16:19.611894856Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:16:19.611899327Z       'process.command_args': [
+2026-12-06T22:16:19.611903572Z         '/nodejs/bin/node',
+2026-12-06T22:16:19.611907554Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:16:19.611912206Z       ],
+2026-12-06T22:16:19.611915940Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:16:19.611919919Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:16:19.611924738Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:16:19.611928644Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:16:19.611933978Z       'process.owner': 'nonroot',
+2026-12-06T22:16:19.611938640Z       'os.type': 'linux',
+2026-12-06T22:16:19.611943751Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:16:19.611984640Z       'host.name': '2facaf071c47',
+2026-12-06T22:16:19.611989740Z       'host.arch': 'amd64',
+2026-12-06T22:16:19.611994923Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:16:19.611999850Z       'service.version': '3.1.0',
+2026-12-06T22:16:19.612006123Z       'service.criticality': 'critical',
+2026-12-06T22:16:19.612010506Z       'service.name': 'payment'
+2026-12-06T22:16:19.612015126Z     }
+2026-12-06T22:16:19.612019228Z   },
+2026-12-06T22:16:19.612023045Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:16:19.612027675Z   timestamp: 1796595379599000,
+2026-12-06T22:16:19.612031885Z   traceId: '57059c5e8315226ea93c42b3bd9be50f',
+2026-12-06T22:16:19.612035947Z   spanId: '3695a8df0f1884d9',
+2026-12-06T22:16:19.612040004Z   traceFlags: '01',
+2026-12-06T22:16:19.612044152Z   severityText: 'info',
+2026-12-06T22:16:19.612048710Z   severityNumber: 9,
+2026-12-06T22:16:19.612052566Z   eventName: undefined,
+2026-12-06T22:16:19.612056727Z   body: 'Transaction complete.',
+2026-12-06T22:16:19.612060640Z   attributes: {
+2026-12-06T22:16:19.612064984Z     transactionId: '18f3a8d1-ec93-43ea-aceb-1bbbe8d7e26a',
+2026-12-06T22:16:19.612069213Z     cardType: 'visa',
+2026-12-06T22:16:19.612073975Z     lastFourDigits: '8031',
+2026-12-06T22:16:19.612078674Z     amount: {
+2026-12-06T22:16:19.612083133Z       units: { low: 1467, high: 0, unsigned: false },
+2026-12-06T22:16:19.612088347Z       nanos: 676942944,
+2026-12-06T22:16:19.612093037Z       currencyCode: 'CAD'
+2026-12-06T22:16:19.612097458Z     },
+2026-12-06T22:16:19.612101538Z     loyalty_level: 'silver'
+2026-12-06T22:16:19.612105922Z   }
+2026-12-06T22:16:19.612110057Z }
+2026-12-06T22:16:28.212375753Z {
+2026-12-06T22:16:28.212441732Z   resource: {
+2026-12-06T22:16:28.212528591Z     attributes: {
+2026-12-06T22:16:28.212534736Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:16:28.212539608Z       'process.pid': 1,
+2026-12-06T22:16:28.212543292Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:16:28.212547226Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:16:28.212551240Z       'process.command_args': [
+2026-12-06T22:16:28.212555522Z         '/nodejs/bin/node',
+2026-12-06T22:16:28.212559642Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:16:28.212564161Z       ],
+2026-12-06T22:16:28.212716657Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:16:28.212722854Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:16:28.212727724Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:16:28.212732995Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:16:28.212737468Z       'process.owner': 'nonroot',
+2026-12-06T22:16:28.212741486Z       'os.type': 'linux',
+2026-12-06T22:16:28.212746638Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:16:28.212750581Z       'host.name': '2facaf071c47',
+2026-12-06T22:16:28.212754405Z       'host.arch': 'amd64',
+2026-12-06T22:16:28.212759894Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:16:28.212763872Z       'service.version': '3.1.0',
+2026-12-06T22:16:28.212768600Z       'service.criticality': 'critical',
+2026-12-06T22:16:28.212773039Z       'service.name': 'payment'
+2026-12-06T22:16:28.212777578Z     }
+2026-12-06T22:16:28.212781718Z   },
+2026-12-06T22:16:28.212785751Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:16:28.212790333Z   timestamp: 1796595388207000,
+2026-12-06T22:16:28.212794532Z   traceId: '17952e84e5f40a686981b20e549107eb',
+2026-12-06T22:16:28.212798739Z   spanId: '7af69f060eff4b96',
+2026-12-06T22:16:28.212802873Z   traceFlags: '01',
+2026-12-06T22:16:28.212807168Z   severityText: 'info',
+2026-12-06T22:16:28.212811521Z   severityNumber: 9,
+2026-12-06T22:16:28.212814827Z   eventName: undefined,
+2026-12-06T22:16:28.212819314Z   body: 'Charge request received.',
+2026-12-06T22:16:28.212824817Z   attributes: {}
+2026-12-06T22:16:28.212829143Z }
+2026-12-06T22:16:28.215293253Z {
+2026-12-06T22:16:28.215343516Z   resource: {
+2026-12-06T22:16:28.215355711Z     attributes: {
+2026-12-06T22:16:28.215364318Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:16:28.215372287Z       'process.pid': 1,
+2026-12-06T22:16:28.215379509Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:16:28.215387051Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:16:28.215394218Z       'process.command_args': [
+2026-12-06T22:16:28.215401699Z         '/nodejs/bin/node',
+2026-12-06T22:16:28.215408751Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:16:28.215416261Z       ],
+2026-12-06T22:16:28.215423316Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:16:28.215430508Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:16:28.215437494Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:16:28.215482965Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:16:28.215493448Z       'process.owner': 'nonroot',
+2026-12-06T22:16:28.215500323Z       'os.type': 'linux',
+2026-12-06T22:16:28.215507039Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:16:28.215513935Z       'host.name': '2facaf071c47',
+2026-12-06T22:16:28.215520697Z       'host.arch': 'amd64',
+2026-12-06T22:16:28.215527533Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:16:28.215534754Z       'service.version': '3.1.0',
+2026-12-06T22:16:28.215541558Z       'service.criticality': 'critical',
+2026-12-06T22:16:28.215557576Z       'service.name': 'payment'
+2026-12-06T22:16:28.215564547Z     }
+2026-12-06T22:16:28.215571553Z   },
+2026-12-06T22:16:28.215578366Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:16:28.215585665Z   timestamp: 1796595388208000,
+2026-12-06T22:16:28.215592616Z   traceId: '17952e84e5f40a686981b20e549107eb',
+2026-12-06T22:16:28.215686496Z   spanId: '7af69f060eff4b96',
+2026-12-06T22:16:28.215702749Z   traceFlags: '01',
+2026-12-06T22:16:28.215710786Z   severityText: 'info',
+2026-12-06T22:16:28.215717717Z   severityNumber: 9,
+2026-12-06T22:16:28.215724424Z   eventName: undefined,
+2026-12-06T22:16:28.215731111Z   body: 'Transaction complete.',
+2026-12-06T22:16:28.215738049Z   attributes: {
+2026-12-06T22:16:28.215744846Z     transactionId: '5071c695-9d05-4b28-ba41-b110658286a8',
+2026-12-06T22:16:28.215751530Z     cardType: 'visa',
+2026-12-06T22:16:28.215758618Z     lastFourDigits: '1278',
+2026-12-06T22:16:28.215765389Z     amount: {
+2026-12-06T22:16:28.215771871Z       units: { low: 1389, high: 0, unsigned: false },
+2026-12-06T22:16:28.215778616Z       nanos: 399999990,
+2026-12-06T22:16:28.215785369Z       currencyCode: 'USD'
+2026-12-06T22:16:28.215792065Z     },
+2026-12-06T22:16:28.215798886Z     loyalty_level: 'gold'
+2026-12-06T22:16:28.215805605Z   }
+2026-12-06T22:16:28.215812048Z }
+2026-12-06T22:17:04.039764787Z {
+2026-12-06T22:17:04.039801457Z   resource: {
+2026-12-06T22:17:04.039807362Z     attributes: {
+2026-12-06T22:17:04.039810904Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:17:04.039814577Z       'process.pid': 1,
+2026-12-06T22:17:04.039817612Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:17:04.039820687Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:17:04.039838618Z       'process.command_args': [
+2026-12-06T22:17:04.039841915Z         '/nodejs/bin/node',
+2026-12-06T22:17:04.039844079Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:17:04.039846263Z       ],
+2026-12-06T22:17:04.039848460Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:17:04.039850758Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:17:04.039852759Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:17:04.039854853Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:17:04.039857072Z       'process.owner': 'nonroot',
+2026-12-06T22:17:04.039859139Z       'os.type': 'linux',
+2026-12-06T22:17:04.039861140Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:17:04.039863270Z       'host.name': '2facaf071c47',
+2026-12-06T22:17:04.039865327Z       'host.arch': 'amd64',
+2026-12-06T22:17:04.039867341Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:17:04.039869384Z       'service.version': '3.1.0',
+2026-12-06T22:17:04.039871339Z       'service.criticality': 'critical',
+2026-12-06T22:17:04.039873432Z       'service.name': 'payment'
+2026-12-06T22:17:04.039875391Z     }
+2026-12-06T22:17:04.039877418Z   },
+2026-12-06T22:17:04.039879450Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:17:04.039881590Z   timestamp: 1796595424037000,
+2026-12-06T22:17:04.039883521Z   traceId: '8683db41c3a551a4395b796163ae5120',
+2026-12-06T22:17:04.039885620Z   spanId: 'ff239f02e4cd5e95',
+2026-12-06T22:17:04.039887596Z   traceFlags: '01',
+2026-12-06T22:17:04.039889774Z   severityText: 'info',
+2026-12-06T22:17:04.039891844Z   severityNumber: 9,
+2026-12-06T22:17:04.039893903Z   eventName: undefined,
+2026-12-06T22:17:04.039896315Z   body: 'Charge request received.',
+2026-12-06T22:17:04.039899053Z   attributes: {}
+2026-12-06T22:17:04.039901310Z }
+2026-12-06T22:17:04.040020979Z {
+2026-12-06T22:17:04.040032613Z   resource: {
+2026-12-06T22:17:04.040034511Z     attributes: {
+2026-12-06T22:17:04.040035922Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:17:04.040037121Z       'process.pid': 1,
+2026-12-06T22:17:04.040038208Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:17:04.040039331Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:17:04.040040395Z       'process.command_args': [
+2026-12-06T22:17:04.040041420Z         '/nodejs/bin/node',
+2026-12-06T22:17:04.040050911Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:17:04.040052241Z       ],
+2026-12-06T22:17:04.040053343Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:17:04.040054391Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:17:04.040055449Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:17:04.040056509Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:17:04.040057625Z       'process.owner': 'nonroot',
+2026-12-06T22:17:04.040058676Z       'os.type': 'linux',
+2026-12-06T22:17:04.040059682Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:17:04.040060739Z       'host.name': '2facaf071c47',
+2026-12-06T22:17:04.040061761Z       'host.arch': 'amd64',
+2026-12-06T22:17:04.040062748Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:17:04.040063811Z       'service.version': '3.1.0',
+2026-12-06T22:17:04.040064806Z       'service.criticality': 'critical',
+2026-12-06T22:17:04.040066365Z       'service.name': 'payment'
+2026-12-06T22:17:04.040067442Z     }
+2026-12-06T22:17:04.040068489Z   },
+2026-12-06T22:17:04.040069499Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:17:04.040070638Z   timestamp: 1796595424038000,
+2026-12-06T22:17:04.040071625Z   traceId: '8683db41c3a551a4395b796163ae5120',
+2026-12-06T22:17:04.040072662Z   spanId: 'ff239f02e4cd5e95',
+2026-12-06T22:17:04.040073723Z   traceFlags: '01',
+2026-12-06T22:17:04.040074736Z   severityText: 'info',
+2026-12-06T22:17:04.040075750Z   severityNumber: 9,
+2026-12-06T22:17:04.040076734Z   eventName: undefined,
+2026-12-06T22:17:04.040077748Z   body: 'Transaction complete.',
+2026-12-06T22:17:04.040078782Z   attributes: {
+2026-12-06T22:17:04.040079795Z     transactionId: 'ac4129d7-063f-464a-b89a-7df7626e8751',
+2026-12-06T22:17:04.040080862Z     cardType: 'visa',
+2026-12-06T22:17:04.040081833Z     lastFourDigits: '3547',
+2026-12-06T22:17:04.040082858Z     amount: {
+2026-12-06T22:17:04.040083850Z       units: { low: 18497, high: 0, unsigned: false },
+2026-12-06T22:17:04.040085155Z       nanos: 659999990,
+2026-12-06T22:17:04.040086129Z       currencyCode: 'USD'
+2026-12-06T22:17:04.040087130Z     },
+2026-12-06T22:17:04.040088144Z     loyalty_level: 'bronze'
+2026-12-06T22:17:04.040089195Z   }
+2026-12-06T22:17:04.040090195Z }
+2026-12-06T22:17:25.589913756Z {
+2026-12-06T22:17:25.589948802Z   resource: {
+2026-12-06T22:17:25.589967304Z     attributes: {
+2026-12-06T22:17:25.589970836Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:17:25.589973394Z       'process.pid': 1,
+2026-12-06T22:17:25.589975631Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:17:25.589977907Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:17:25.589980134Z       'process.command_args': [
+2026-12-06T22:17:25.589982315Z         '/nodejs/bin/node',
+2026-12-06T22:17:25.589984989Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:17:25.589987312Z       ],
+2026-12-06T22:17:25.589989575Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:17:25.589991730Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:17:25.589993978Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:17:25.589996124Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:17:25.589998264Z       'process.owner': 'nonroot',
+2026-12-06T22:17:25.590000285Z       'os.type': 'linux',
+2026-12-06T22:17:25.590002172Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:17:25.590004246Z       'host.name': '2facaf071c47',
+2026-12-06T22:17:25.590006276Z       'host.arch': 'amd64',
+2026-12-06T22:17:25.590008256Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:17:25.590010512Z       'service.version': '3.1.0',
+2026-12-06T22:17:25.590012603Z       'service.criticality': 'critical',
+2026-12-06T22:17:25.590014701Z       'service.name': 'payment'
+2026-12-06T22:17:25.590016890Z     }
+2026-12-06T22:17:25.590019150Z   },
+2026-12-06T22:17:25.590021176Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:17:25.590023450Z   timestamp: 1796595445587000,
+2026-12-06T22:17:25.590025360Z   traceId: '97f5143c1ee778fd44ef8ac6ddd92edf',
+2026-12-06T22:17:25.590027297Z   spanId: '588798bb93432c7e',
+2026-12-06T22:17:25.590029266Z   traceFlags: '01',
+2026-12-06T22:17:25.590031152Z   severityText: 'info',
+2026-12-06T22:17:25.590033075Z   severityNumber: 9,
+2026-12-06T22:17:25.590035006Z   eventName: undefined,
+2026-12-06T22:17:25.590036923Z   body: 'Charge request received.',
+2026-12-06T22:17:25.590038900Z   attributes: {}
+2026-12-06T22:17:25.590041121Z }
+2026-12-06T22:17:25.590049643Z {
+2026-12-06T22:17:25.590052226Z   resource: {
+2026-12-06T22:17:25.590054116Z     attributes: {
+2026-12-06T22:17:25.590056103Z       'service.instance.id': 'a3fb47b6-84e5-4aca-b22f-f876d5128e5c',
+2026-12-06T22:17:25.590058113Z       'process.pid': 1,
+2026-12-06T22:17:25.590064837Z       'process.executable.name': '/nodejs/bin/node',
+2026-12-06T22:17:25.590067178Z       'process.executable.path': '/nodejs/bin/node',
+2026-12-06T22:17:25.590069172Z       'process.command_args': [
+2026-12-06T22:17:25.590071156Z         '/nodejs/bin/node',
+2026-12-06T22:17:25.590073071Z         '/usr/src/app/node_modules/thread-stream/lib/worker.js'
+2026-12-06T22:17:25.590075019Z       ],
+2026-12-06T22:17:25.590076998Z       'process.runtime.version': '24.22.3',
+2026-12-06T22:17:25.590078896Z       'process.runtime.name': 'nodejs',
+2026-12-06T22:17:25.590080828Z       'process.runtime.description': 'Node.js',
+2026-12-06T22:17:25.590082893Z       'process.command': '/usr/src/app/node_modules/thread-stream/lib/worker.js',
+2026-12-06T22:17:25.590084928Z       'process.owner': 'nonroot',
+2026-12-06T22:17:25.590086996Z       'os.type': 'linux',
+2026-12-06T22:17:25.590088953Z       'os.version': '6.18.33.2-microsoft-standard-WSL2',
+2026-12-06T22:17:25.590090864Z       'host.name': '2facaf071c47',
+2026-12-06T22:17:25.590092776Z       'host.arch': 'amd64',
+2026-12-06T22:17:25.590094665Z       'service.namespace': 'opentelemetry-demo',
+2026-12-06T22:17:25.590096536Z       'service.version': '3.1.0',
+2026-12-06T22:17:25.590098411Z       'service.criticality': 'critical',
+2026-12-06T22:17:25.590100389Z       'service.name': 'payment'
+2026-12-06T22:17:25.590102305Z     }
+2026-12-06T22:17:25.590104217Z   },
+2026-12-06T22:17:25.590106226Z   instrumentationScope: { name: 'payment-logger', version: '1.0.0', schemaUrl: undefined },
+2026-12-06T22:17:25.590108391Z   timestamp: 1796595445588000,
+2026-12-06T22:17:25.590110353Z   traceId: '97f5143c1ee778fd44ef8ac6ddd92edf',
+2026-12-06T22:17:25.590112360Z   spanId: '588798bb93432c7e',
+2026-12-06T22:17:25.590114347Z   traceFlags: '01',
+2026-12-06T22:17:25.590116312Z   severityText: 'info',
+2026-12-06T22:17:25.590118376Z   severityNumber: 9,
+2026-12-06T22:17:25.590120676Z   eventName: undefined,
+2026-12-06T22:17:25.590122749Z   body: 'Transaction complete.',
+2026-12-06T22:17:25.590124864Z   attributes: {
+2026-12-06T22:17:25.590126788Z     transactionId: '77842eb5-ea93-4357-a333-84c9cf2544c2',
+2026-12-06T22:17:25.590128868Z     cardType: 'visa',
+2026-12-06T22:17:25.590131020Z     lastFourDigits: '8031',
+2026-12-06T22:17:25.590133053Z     amount: {
+2026-12-06T22:17:25.590135092Z       units: { low: 105, high: 0, unsigned: false },
+2026-12-06T22:17:25.590137202Z       nanos: 635057053,
+2026-12-06T22:17:25.590139168Z       currencyCode: 'CAD'
+2026-12-06T22:17:25.590145056Z     },
+2026-12-06T22:17:25.590147508Z     loyalty_level: 'silver'
+2026-12-06T22:17:25.590149850Z   }
+2026-12-06T22:17:25.590151854Z }

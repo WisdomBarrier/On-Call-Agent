@@ -1,0 +1,22 @@
+[
+  {
+    "id": "nightly-backup",
+    "services": [
+      "postgres-main"
+    ],
+    "cron": "0 1 * * *",
+    "timezone": "UTC",
+    "duration_minutes": 30,
+    "description": "pg_basebackup to S3"
+  },
+  {
+    "id": "weekly-reindex",
+    "services": [
+      "postgres-main"
+    ],
+    "cron": "30 2 * * 0",
+    "timezone": "UTC",
+    "duration_minutes": 45,
+    "description": "REINDEX CONCURRENTLY on large tables"
+  }
+]

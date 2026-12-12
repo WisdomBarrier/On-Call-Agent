@@ -1,0 +1,26 @@
+[
+  {
+    "id": "alr_0201",
+    "source": "grafana",
+    "service": "api-gateway",
+    "received_at": "2026-11-22T01:02:10Z",
+    "symptom": "זמן תגובה גבוה",
+    "metric": "latency_p95_ms",
+    "value": 900,
+    "threshold": 500,
+    "customer": null,
+    "incident_id": null,
+    "region": "us-east-1",
+    "hosts": [
+      "gw-use1-a",
+      "gw-use1-b"
+    ],
+    "raw": {
+      "labels": {
+        "alertname": "GatewayP95High",
+        "severity": "warning"
+      },
+      "for": "1m"
+    }
+  }
+]
