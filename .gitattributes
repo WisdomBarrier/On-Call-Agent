@@ -1,0 +1,4 @@
+# Store every file byte for byte. Recorded logs must never change, and Git on Windows converts line endings by default.
+* -text
+*.gz binary
+*.docx binary

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Agent answers, written on every run
+/outputs/
+
+# Secrets and personal settings
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Raw recordings (99MB). Kept in the team's Drive, see mock-data/sources/otel/README.md
+/mock-data/sources/otel/recordings/
+
+# Packed copies go stale
+*.zip
